@@ -194,5 +194,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46102514246"
+  },
+  {
+    "date": "2026-11-28",
+    "at": "2026-11-28T20:53:36Z",
+    "kind": "long",
+    "topic": "Why Does Your Nose Run When You Cry?",
+    "video_id": "TWI1NQgr0No",
+    "videos": [
+      {
+        "video_id": "TWI1NQgr0No",
+        "title": "Why Does Your Nose Run When You Cry?",
+        "question": "Why does your nose run when you cry?",
+        "category": "your body's weird habits (yawning, hiccups, goosebumps, sleep, senses)",
+        "words": 1362,
+        "scenes": 46,
+        "seconds": 483,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 12,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46188576408"
   }
 ]
