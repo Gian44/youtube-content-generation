@@ -3105,5 +3105,88 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×7)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46048491325"
+  },
+  {
+    "date": "2026-11-28",
+    "topic": "Galápagos Islands",
+    "category": "nature & animals",
+    "wiki_title": "Galápagos Islands",
+    "video_id": "cOtzHCoFfJM",
+    "title": "Galápagos Islands: How Volcanoes Formed the Galápagos Islands | Nature Facts for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-11-29T01:30:00Z",
+    "duration_seconds": 6595,
+    "words": 18760,
+    "images": 126,
+    "image_sources": {
+      "commons": 113,
+      "nasa": 0,
+      "pexels": 13,
+      "pixabay": 0
+    },
+    "story_format": "journey",
+    "title_variant": 0,
+    "timeline": {
+      "slots": 330,
+      "thing_slots": 164,
+      "cue_slots": 87,
+      "things_shown": 39,
+      "distinct_photos": 236,
+      "lag_median": 4.64,
+      "footage_slots": 20,
+      "footage_clips": 12
+    },
+    "short": {
+      "video_id": "z0hMkImhlBM",
+      "title": "Galápagos Seafloor Drops 3,400 Metres Near Floreana #Shorts",
+      "seconds": 28.1,
+      "publish_at": "2026-11-29T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "z0hMkImhlBM",
+        "title": "Galápagos Seafloor Drops 3,400 Metres Near Floreana #Shorts",
+        "seconds": 28.1,
+        "publish_at": "2026-11-29T02:30:00Z"
+      },
+      {
+        "video_id": "CqYbl9PhmYM",
+        "title": "A Bishop Found the Galápagos by Accident in 1535 #Shorts",
+        "seconds": 30.4,
+        "publish_at": "2026-11-29T10:30:00Z"
+      },
+      {
+        "video_id": "XEDfa0dWgxs",
+        "title": "Galápagos Marine Iguanas Are the Only Sea-Going Lizards #Shorts",
+        "seconds": 28.0,
+        "publish_at": "2026-11-29T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 44,
+      "after": 14,
+      "paragraphs": 283,
+      "rewritten": 29,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 10,
+        "robotic_rhythm": 3,
+        "rhetorical_setup": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 88,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 197,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46168209087"
   }
 ]
