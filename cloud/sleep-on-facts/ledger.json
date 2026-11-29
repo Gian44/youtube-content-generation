@@ -3271,5 +3271,22 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×11,gemini-3.8-flash-lite-tts×6)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46287212553"
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "marathon",
+    "topic": "Marathon: Jet Engine, Mechanical Watch, Suspension Bridge",
+    "category": "how things work (machines, materials, everyday engineering)",
+    "video_id": "y-P6-8mqprQ",
+    "title": "6 Hours of Science Facts to Fall Asleep To | Jet Engine, Mechanical Watch & Suspension Bridge",
+    "privacy": "public",
+    "publish_at": "2026-11-30T00:30:00Z",
+    "duration_seconds": 20110,
+    "segments": [
+      "cugzRz9dZsE",
+      "0RryNalySeo",
+      "OKx5bH4MZUQ"
+    ],
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46307419933"
   }
 ]
