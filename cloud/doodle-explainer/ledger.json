@@ -220,5 +220,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46188576408"
+  },
+  {
+    "date": "2026-11-29",
+    "at": "2026-11-29T02:20:09Z",
+    "kind": "short",
+    "topic": "Why your ears pop on a plane: a tube that's usually shut / Why the sky is blue and not violet",
+    "video_id": "-AvD1lEWmjA",
+    "videos": [
+      {
+        "video_id": "-AvD1lEWmjA",
+        "title": "Why your ears pop on a plane: a tube that's usually shut",
+        "question": "Why do your ears pop on a plane?",
+        "category": "your body's weird habits (yawning, hiccups, goosebumps, sleep, senses)",
+        "words": 140,
+        "scenes": 8,
+        "seconds": 49,
+        "publish_at": null
+      },
+      {
+        "video_id": "W6hTXQoQnLk",
+        "title": "Why the sky is blue and not violet",
+        "question": "Why is the sky blue, when violet light scatters even more?",
+        "category": "weird laws of nature (why the sky is blue, why ice floats)",
+        "words": 121,
+        "scenes": 9,
+        "seconds": 40,
+        "publish_at": "2026-11-29T10:20:09Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46215168069"
   }
 ]
