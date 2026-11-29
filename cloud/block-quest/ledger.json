@@ -1506,5 +1506,72 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46175034123"
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, would_you_rather, roleplay_comedy",
+    "video_id": "xz5ryc1p8og",
+    "stories": [
+      {
+        "video_id": "xz5ryc1p8og",
+        "title": "Roblox Pick One: Portal Gift Parade #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a portal: one, two, or three.",
+        "words": 66,
+        "seconds": 30,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_042.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "9CpS9JLl9Xg",
+        "title": "Roblox Would You Rather: Superpowers Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather fly over every obby like a superhero, or turn invisible during every round of hide and seek?",
+        "words": 89,
+        "seconds": 39,
+        "publish_at": "2026-11-30T02:49:45Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_013.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "ceRoJRB_OO4",
+        "title": "The Restaurant Where Waiters Walk Backward #roblox #Shorts",
+        "format": "story",
+        "category": "roleplay_comedy",
+        "persona": "sarcastic",
+        "hook": "The sign at Noodle Palace said all waiters must walk backward, and I was the only waiter.",
+        "words": 137,
+        "seconds": 47,
+        "publish_at": "2026-11-30T10:49:45Z",
+        "slop": {
+          "before": 0,
+          "after": 0,
+          "rewritten": 0
+        },
+        "gameplay": "wQ7WgNBpufo_029.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46296915768"
   }
 ]
