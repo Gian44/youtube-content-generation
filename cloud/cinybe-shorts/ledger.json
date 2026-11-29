@@ -1188,5 +1188,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46130403923"
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "video",
+    "film": "The Hitch-Hiker",
+    "year": 1953,
+    "theme": "Public domain classics",
+    "topic": "The Hitch-Hiker (1953)",
+    "video_id": "WhsWlJqI_Xk",
+    "title": "Two Friends on a Fishing Trip Pick Up a Hitchhiker Who Turns Out to Be a Wanted Killer",
+    "privacy": "public",
+    "uploaded_at": "2026-11-29T09:43:27+00:00",
+    "duration_seconds": 554,
+    "words": 2204,
+    "acts": 12,
+    "transcript": "archive-asr",
+    "cues": 455,
+    "plot_reference": true,
+    "beats": 82,
+    "shots": 223,
+    "film_file": "archive.org/Hitch_Hiker/Hitch-Hiker.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "6fJPq3YFBS8",
+        "title": "Two Fishermen Pick Up a Stranger Who Pulls a Gun and Ties Them Up #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-11-29T10:43:27Z",
+        "act_index": 1
+      },
+      {
+        "video_id": "fuUi2W52aik",
+        "title": "Hostages Hear a Radio Manhunt While the Killer Sits Beside Them #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-11-30T10:43:27Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "OHEEJYGP9ys",
+        "title": "A Killer Holding Two Hostages Is Cornered on a Pier by Police #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-01T10:43:27Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 3,
+        "after": 1,
+        "rewritten": 2
+      },
+      "shorts": {
+        "before": 2,
+        "after": 1,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46247212860"
   }
 ]
