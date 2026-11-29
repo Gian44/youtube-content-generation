@@ -3188,5 +3188,88 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46168209087"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Suspension Bridge",
+    "category": "how things work (machines, materials, everyday engineering)",
+    "wiki_title": "Suspension bridge",
+    "video_id": "OKx5bH4MZUQ",
+    "title": "How Suspension Bridges Balance Their Forces | 2-Hour Science Documentary for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-11-30T01:30:00Z",
+    "duration_seconds": 6466,
+    "words": 18911,
+    "images": 116,
+    "image_sources": {
+      "commons": 116,
+      "nasa": 0,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "story",
+    "title_variant": 1,
+    "timeline": {
+      "slots": 324,
+      "thing_slots": 55,
+      "cue_slots": 88,
+      "things_shown": 24,
+      "distinct_photos": 192,
+      "lag_median": 6.55,
+      "footage_slots": 69,
+      "footage_clips": 35
+    },
+    "short": {
+      "video_id": "Y0HFR51mkE4",
+      "title": "Çanakkale Bridge Spans 2,023 Meters Between Towers #Shorts",
+      "seconds": 37.5,
+      "publish_at": "2026-11-30T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "Y0HFR51mkE4",
+        "title": "Çanakkale Bridge Spans 2,023 Meters Between Towers #Shorts",
+        "seconds": 37.5,
+        "publish_at": "2026-11-30T02:30:00Z"
+      },
+      {
+        "video_id": "VtarGfrpMbg",
+        "title": "Thangtong Gyalpo Is Said to Build 108 Chain Bridges #Shorts",
+        "seconds": 28.9,
+        "publish_at": "2026-11-30T10:30:00Z"
+      },
+      {
+        "video_id": "bDhhGrcfAVI",
+        "title": "England's Union Bridge Opened in 1820 at 137 Meters #Shorts",
+        "seconds": 32.8,
+        "publish_at": "2026-11-30T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 55,
+      "after": 12,
+      "paragraphs": 273,
+      "rewritten": 39,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 10,
+        "metadiscourse": 1,
+        "robotic_rhythm": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 92,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 169,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×11,gemini-3.8-flash-lite-tts×6)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46287212553"
   }
 ]
