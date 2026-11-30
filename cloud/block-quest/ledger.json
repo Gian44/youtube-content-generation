@@ -1573,5 +1573,77 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46296915768"
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "shorts",
+    "topic": "3 shorts: lucky_hatch, would_you_rather, guess_the_game",
+    "video_id": "6LMeSNYckbA",
+    "stories": [
+      {
+        "video_id": "6LMeSNYckbA",
+        "title": "I Hatched a Sky Phoenix and Gave It Away #roblox #Shorts",
+        "format": "story",
+        "category": "lucky_hatch",
+        "persona": "excited",
+        "hook": "The last egg in my stack of fifty cracked, and a golden Sky Phoenix with a one-in-two-million tag floated up over my head.",
+        "words": 140,
+        "seconds": 44,
+        "publish_at": null,
+        "slop": {
+          "before": 0,
+          "after": 0,
+          "rewritten": 0
+        },
+        "gameplay": "wQ7WgNBpufo_000.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "JIuSinuXuEk",
+        "title": "Roblox Would You Rather: Server Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather join a server where everyone is a tiny pet, or join a server where gravity is super floaty?",
+        "words": 93,
+        "seconds": 41,
+        "publish_at": "2026-12-01T07:32:09Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_015.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "vDF5MsNx3is",
+        "title": "Name the Roblox Game From 3 Clues #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Brookhaven RP",
+          "Jailbreak",
+          "Theme Park Tycoon 2"
+        ],
+        "words": 94,
+        "seconds": 42,
+        "publish_at": "2026-12-01T15:32:09Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_031.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46536796484"
   }
 ]
