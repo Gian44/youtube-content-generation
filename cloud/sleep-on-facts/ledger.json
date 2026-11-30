@@ -3288,5 +3288,89 @@
       "OKx5bH4MZUQ"
     ],
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46307419933"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Mount Fuji",
+    "category": "earth & geology (volcanoes, caves, glaciers, deserts)",
+    "wiki_title": "Mount Fuji",
+    "video_id": "88Fhld-B1fw",
+    "title": "How Mount Fuji Builds Up Its Symmetrical Cone | Fall Asleep to 2 Hours of Earth Facts",
+    "privacy": "public",
+    "publish_at": "2026-12-01T01:30:00Z",
+    "duration_seconds": 6773,
+    "words": 19432,
+    "images": 150,
+    "image_sources": {
+      "commons": 91,
+      "nasa": 0,
+      "pexels": 59,
+      "pixabay": 0
+    },
+    "story_format": "day",
+    "title_variant": 2,
+    "timeline": {
+      "slots": 339,
+      "thing_slots": 177,
+      "cue_slots": 91,
+      "things_shown": 35,
+      "distinct_photos": 259,
+      "lag_median": 2.41,
+      "footage_slots": 105,
+      "footage_clips": 39
+    },
+    "short": {
+      "video_id": "A190tMdUXrg",
+      "title": "Mount Fuji Wears Snow About Five Months a Year #Shorts",
+      "seconds": 28.7,
+      "publish_at": "2026-12-01T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "A190tMdUXrg",
+        "title": "Mount Fuji Wears Snow About Five Months a Year #Shorts",
+        "seconds": 28.7,
+        "publish_at": "2026-12-01T02:30:00Z"
+      },
+      {
+        "video_id": "p2BXZ0ht_fc",
+        "title": "Mount Fuji Joined World Heritage in 2013 #Shorts",
+        "seconds": 27.8,
+        "publish_at": "2026-12-01T10:30:00Z"
+      },
+      {
+        "video_id": "oEz99hUzLgM",
+        "title": "Every Mount Fuji Route Ends at Station Ten #Shorts",
+        "seconds": 21.6,
+        "publish_at": "2026-12-01T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 50,
+      "after": 13,
+      "paragraphs": 267,
+      "rewritten": 36,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 8,
+        "banned_word": 3,
+        "metadiscourse": 1,
+        "rhetorical_setup": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 92,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 175,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×8,gemini-3.8-flash-lite-tts×5)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46517779754"
   }
 ]
