@@ -1254,5 +1254,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46247212860"
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "video",
+    "film": "Kansas City Confidential",
+    "year": 1952,
+    "theme": "Public domain classics",
+    "topic": "Kansas City Confidential (1952)",
+    "video_id": "jKggsATbzuw",
+    "title": "Masked Mastermind Frames an Innocent Deliveryman for a Heist, Then the Man Goes Undercover in His",
+    "privacy": "public",
+    "uploaded_at": "2026-11-30T10:51:32+00:00",
+    "duration_seconds": 573,
+    "words": 2257,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 613,
+    "plot_reference": true,
+    "beats": 88,
+    "shots": 237,
+    "film_file": "archive.org/kansascityconfidencial/kansascityconfidencial.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "r4p9Ult4aB8",
+        "title": "Innocent Man Is Framed for a Bank Robbery and Told to Confess #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-11-30T11:51:32Z",
+        "act_index": 2
+      },
+      {
+        "video_id": "KRGG67Av8DM",
+        "title": "He Steals a Dead Robber's Mask to Find the Boss Who Framed Him #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-01T11:51:32Z",
+        "act_index": 5
+      },
+      {
+        "video_id": "-2dhD2GVTX8",
+        "title": "Masked Boss Is Revealed When He Says One Line Too Many #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-02T11:51:32Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 26,
+        "after": 21,
+        "rewritten": 5
+      },
+      "shorts": {
+        "before": 6,
+        "after": 5,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46401152260"
   }
 ]
