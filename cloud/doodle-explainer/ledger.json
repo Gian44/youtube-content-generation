@@ -318,5 +318,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46570972673"
+  },
+  {
+    "date": "2026-12-01",
+    "at": "2026-12-01T10:04:35Z",
+    "kind": "short",
+    "topic": "Why the ocean is salty and rivers aren't / Why your fridge makes bread go stale faster",
+    "video_id": "m6bTKc7gthM",
+    "videos": [
+      {
+        "video_id": "m6bTKc7gthM",
+        "title": "Why the ocean is salty and rivers aren't",
+        "question": "Why is the ocean salty?",
+        "category": "the ocean and its extremes",
+        "words": 132,
+        "scenes": 9,
+        "seconds": 48,
+        "publish_at": null
+      },
+      {
+        "video_id": "UI2oxw7Npdo",
+        "title": "Why your fridge makes bread go stale faster",
+        "question": "Why does bread go stale faster in the fridge than on the counter?",
+        "category": "food and cooking science",
+        "words": 126,
+        "scenes": 9,
+        "seconds": 47,
+        "publish_at": "2026-12-01T18:04:35Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46622025135"
   }
 ]
