@@ -292,5 +292,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46342885254"
+  },
+  {
+    "date": "2026-12-01",
+    "at": "2026-12-01T03:48:08Z",
+    "kind": "long",
+    "topic": "What If You Fell Into the Mariana Trench?",
+    "video_id": "mHGkdF0b3GY",
+    "videos": [
+      {
+        "video_id": "mHGkdF0b3GY",
+        "title": "What If You Fell Into the Mariana Trench?",
+        "question": "What would happen if you fell into the Mariana Trench?",
+        "category": "the ocean and its extremes",
+        "words": 1372,
+        "scenes": 42,
+        "seconds": 546,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 11,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46570972673"
   }
 ]
