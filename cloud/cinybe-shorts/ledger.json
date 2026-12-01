@@ -1320,5 +1320,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46401152260"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "video",
+    "film": "Nothing Sacred",
+    "year": 1937,
+    "theme": "Public domain classics",
+    "topic": "Nothing Sacred (1937)",
+    "video_id": "_EPcOGq69g4",
+    "title": "Newspaper Turns a Healthy Girl Into America's Dying Heroine and Her Lie Spirals Out of Control",
+    "privacy": "public",
+    "uploaded_at": "2026-12-01T18:31:50+00:00",
+    "duration_seconds": 756,
+    "words": 2723,
+    "acts": 12,
+    "transcript": "srt",
+    "cues": 934,
+    "plot_reference": false,
+    "beats": 83,
+    "shots": 288,
+    "film_file": "archive.org/nothing-sacred-1937_202405/Nothing Sacred 1937.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "HyExLJto4GY",
+        "title": "She Fakes Her Own Drowning and Her Rescuer Nearly Dies #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-01T19:31:50Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "_Vnt3JxJDII",
+        "title": "He Starts a Brawl With His Fiancée to Fool the Doctors #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-02T19:31:50Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "yK8_CfPHzhs",
+        "title": "Her Dying Act Collapses in Front of the Whole City #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-03T19:31:50Z",
+        "act_index": 10
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 9,
+        "after": 2,
+        "rewritten": 7
+      },
+      "shorts": {
+        "before": 1,
+        "after": 0,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46710382358"
   }
 ]
