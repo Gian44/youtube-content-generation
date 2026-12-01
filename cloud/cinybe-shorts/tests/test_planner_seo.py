@@ -90,6 +90,17 @@ def test_validate_scripts_hook_title_word_band_and_shorts():
     # too short: the message says how many words each section had and how many are missing, so the retry can close it
     with pytest.raises(planner.PlanError, match=r"outside 210-390.*Your sections had \d+(, \d+)* words\. Write at least \d+ more words"):
         planner.validate_scripts(_scripts(acts, words_per=10), acts, film=FILM, target_words=300, shorts_per_film=3, short_max_words=80)
+    # a draft a few words under the floor is kept (3 % slack: 203-209 against a floor of 210); one word fewer is not
+    def _total(n):
+        d = _scripts(acts, words_per=30)
+        first = d["long_form"]["sections"][0]["beats"]
+        rest = sum(len(x["text"].split()) for sec in d["long_form"]["sections"][1:] for x in sec["beats"])
+        d["long_form"]["sections"][0]["beats"] = [dict(first[0], text="w " * 20), dict(first[1], text="w " * (n - rest - 20))]
+        return d
+    kept = planner.validate_scripts(_total(203), acts, film=FILM, target_words=300, shorts_per_film=3, short_max_words=80)
+    assert sum(len(s["text"].split()) for s in kept["long_form"]["sections"]) == 203
+    with pytest.raises(planner.PlanError, match=r"outside 210-390.*Write at least 8 more words"):
+        planner.validate_scripts(_total(202), acts, film=FILM, target_words=300, shorts_per_film=3, short_max_words=80)
     named = _scripts(acts)
     named["long_form"]["sections"][2]["beats"][0]["text"] = "Inception begins when Cobb " + "word " * 15
     planner.validate_scripts(named, acts, film=FILM, target_words=300, shorts_per_film=3, short_max_words=80)  # logged, kept

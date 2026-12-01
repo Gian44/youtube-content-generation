@@ -24,6 +24,8 @@ from cny import beats as beatmod
 
 log = logging.getLogger("cny.planner")
 LONG_FORM_TOLERANCE = (0.7, 1.3)
+LONG_FORM_FLOOR_SLACK = 0.03  # a draft up to 3 % under the floor is kept (logged): on 2026-11-27 two whole drafts of
+                             # The Terror were thrown away for 23 and 29 words of 2,088, about seven seconds of narration
 SHORT_SLACK = 2.0            # a Short up to twice the cap loses its last beats instead of failing the plan (147 of 110
                              # words failed the 2026-11-09 run)
 ACT_MIN_SECONDS = 20.0
@@ -415,6 +417,8 @@ def validate_scripts(data, acts: list[dict], *, film: str, target_words: int, sh
         errors.append(f"long_form total words {total} is over the maximum of {hi_w} (target {target_words}); the video "
                       f"must stay under 15 minutes. Your sections had {', '.join(map(str, counts))} words. Cut at least "
                       f"{total - hi_w} words: tighten the longest sections and merge or drop minor beats; keep every act")
+    elif int(lo_w * (1 - LONG_FORM_FLOOR_SLACK)) <= total < lo_w:
+        log.info("long_form total words %d is %d under the floor of %d; kept", total, lo_w - total, lo_w)
     elif total < lo_w:
         msg = (f"long_form total words {total} outside {lo_w}-{hi_w} (target {target_words}); aim for about "
                f"{target_words // max(1, len(acts))} words per section")
