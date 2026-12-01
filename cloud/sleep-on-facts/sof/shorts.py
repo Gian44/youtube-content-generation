@@ -46,8 +46,11 @@ What the long video covers, chapter by chapter (index: heading — how it opens)
 
 Write the Short's narration: {{words}} words at most, plain spoken English, present tense where natural.
 Rules:
+- Choose a fact a stranger with no interest in the subject would still stop for: how something works, why
+  something is the way it is, or what a person or an animal did. A bare measurement (a length, an area, a
+  date, a count) is not such a fact on its own; a number may support the fact, it is not the fact.
 - Line 1 is the hook and must work in the first two seconds: name the subject and state the
-  surprising number, scale or detail at once (a stranger decides to stay or swipe right there). Not a question, not "did you know", no hype words
+  surprising thing at once (a stranger decides to stay or swipe right there). Not a question, not "did you know", no hype words
   (insane, shocking, mind-blowing, secret), no exclamation marks, no emojis.
 - Then 3-5 short sentences that unfold that ONE fact with concrete detail taken from the chapters above.
   Stay on one thread; do not list unrelated facts.
@@ -59,7 +62,7 @@ Rules:
 
 Return JSON:
 {"section": <index of the chapter the fact comes from>,
- "hook_title": "<4-9 words, Title Case: the fact stated plainly so a scroller gets it in one second, with no context. Name the subject, and give the number or scale when there is one (digits are fine): 'Venice Stands on 10 Million Wooden Logs', 'The Moon Drifts 3.8 cm Further Every Year', 'One Hive Makes 25 kg of Honey a Year'. Never a cryptic fragment ('Males Begin Without Sperm', 'Four Kilometers Below The Surface'); no clickbait words, no question marks>",
+ "hook_title": "<4-9 words, Title Case: what the Short explains, worded so a scroller who has never thought about the subject wants the answer. Name the subject. Begin with How or Why when the fact is a mechanism or a cause, otherwise state the surprising thing plainly: 'How Venice Stays Up on Wooden Logs', 'Why the Moon Is Slowly Leaving Earth', 'Giant Pandas Live Alone on Six Mountains'. Never a bare measurement or date as the title ('Menkaure's Smallest Pyramid Has a 103.4 m Base', 'Machu Picchu Buildings Date to Around 1450'); a number belongs in the title only when the number itself is the surprise. Never a cryptic fragment ('Males Begin Without Sperm', 'Four Kilometers Below The Surface'); no clickbait words, no question marks>",
  "narration": "<the sentences, one paragraph>"}"""
 
 SHORTS_PROMPT = """You write 50-second YouTube Shorts for a calm "facts to fall asleep to" channel.
@@ -72,8 +75,11 @@ What the long video covers, chapter by chapter (index: heading — how it opens)
 
 Each Short's narration: {{words}} words at most, plain spoken English, present tense where natural.
 Rules for every Short:
+- Choose a fact a stranger with no interest in the subject would still stop for: how something works, why
+  something is the way it is, or what a person or an animal did. A bare measurement (a length, an area, a
+  date, a count) is not such a fact on its own; a number may support the fact, it is not the fact.
 - Line 1 is the hook and must work in the first two seconds: name the subject and state the
-  surprising number, scale or detail at once (a stranger decides to stay or swipe right there). Not a question, not "did you know", no hype words
+  surprising thing at once (a stranger decides to stay or swipe right there). Not a question, not "did you know", no hype words
   (insane, shocking, mind-blowing, secret), no exclamation marks, no emojis.
 - Then 3-5 short sentences that unfold that ONE fact with concrete detail taken from the chapters above.
   Stay on one thread; do not list unrelated facts.
@@ -83,11 +89,11 @@ Rules for every Short:
 - End on the fact's most concrete detail, not on a line that says why it matters or what it means.
 {{style}}
 Across the {{count}} Shorts: each comes from a DIFFERENT chapter and tells a DIFFERENT fact with a
-different hook shape (e.g. a number, a place, a person, a process). Best Short first.
+different hook shape (e.g. a mechanism, a cause, a person, an animal's habit). Best Short first.
 
 Return JSON:
 {"shorts": [{"section": <index of the chapter the fact comes from>,
-             "hook_title": "<4-9 words, Title Case: the fact stated plainly so a scroller gets it in one second, with no context. Name the subject, and give the number or scale when there is one (digits are fine): 'Venice Stands on 10 Million Wooden Logs', 'The Moon Drifts 3.8 cm Further Every Year', 'One Hive Makes 25 kg of Honey a Year'. Never a cryptic fragment ('Males Begin Without Sperm', 'Four Kilometers Below The Surface'); no clickbait words, no question marks>",
+             "hook_title": "<4-9 words, Title Case: what the Short explains, worded so a scroller who has never thought about the subject wants the answer. Name the subject. Begin with How or Why when the fact is a mechanism or a cause, otherwise state the surprising thing plainly: 'How Venice Stays Up on Wooden Logs', 'Why the Moon Is Slowly Leaving Earth', 'Giant Pandas Live Alone on Six Mountains'. Never a bare measurement or date as the title ('Menkaure's Smallest Pyramid Has a 103.4 m Base', 'Machu Picchu Buildings Date to Around 1450'); a number belongs in the title only when the number itself is the surprise. Never a cryptic fragment ('Males Begin Without Sperm', 'Four Kilometers Below The Surface'); no clickbait words, no question marks>",
              "narration": "<the sentences, one paragraph>"}, ...]}"""
 
 CTA_LINE = "The full, hours-long version is on the channel. Put it on tonight, and sleep well."
