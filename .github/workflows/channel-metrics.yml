@@ -1,0 +1,61 @@
+name: channel-metrics
+
+# Daily public numbers for the four channels (views, likes, comments per video; subscribers per channel),
+# committed as metrics/<channel>.json so the manager runs can read a video's views day by day from a clone.
+# Read-only on YouTube: channels.list, playlistItems.list, videos.list with each channel's own upload token.
+# Retention and click-through are not here (they need the yt-analytics.readonly scope). See cloud/metrics.
+on:
+  schedule:
+    - cron: "47 6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: channel-metrics
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python deps (the Google client only)
+        run: pip install -q "google-api-python-client>=2.100" "google-auth>=2.20" pytest
+      - name: Unit tests
+        working-directory: cloud/metrics
+        run: python -m pytest -q tests
+      - name: Pull the numbers
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CLIENT_ID_CINYBE: ${{ secrets.YT_CLIENT_ID_CINYBE }}
+          YT_CLIENT_SECRET_CINYBE: ${{ secrets.YT_CLIENT_SECRET_CINYBE }}
+          YT_REFRESH_TOKEN_CINYBE: ${{ secrets.YT_REFRESH_TOKEN_CINYBE }}
+          YT_CLIENT_ID_BLOCKQUEST: ${{ secrets.YT_CLIENT_ID_BLOCKQUEST }}
+          YT_CLIENT_SECRET_BLOCKQUEST: ${{ secrets.YT_CLIENT_SECRET_BLOCKQUEST }}
+          YT_REFRESH_TOKEN_BLOCKQUEST: ${{ secrets.YT_REFRESH_TOKEN_BLOCKQUEST }}
+          YT_CLIENT_ID_SYLUSNIX: ${{ secrets.YT_CLIENT_ID_SYLUSNIX }}
+          YT_CLIENT_SECRET_SYLUSNIX: ${{ secrets.YT_CLIENT_SECRET_SYLUSNIX }}
+          YT_REFRESH_TOKEN_SYLUSNIX: ${{ secrets.YT_REFRESH_TOKEN_SYLUSNIX }}
+        run: python cloud/metrics/pull.py
+      - name: Commit metrics/ (retry on a ledger push landing in between)
+        run: |
+          set -e
+          git config user.name "sleep-on-facts-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add metrics
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -q -m "metrics: $(date -u +%F) public numbers, 4 channels"
+          for try in 1 2 3 4; do
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then echo "pushed"; exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((try * 7))
+          done
+          echo "could not push metrics"; exit 1
