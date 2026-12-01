@@ -1,0 +1,25 @@
+{
+"channel":"doodle-why",
+"channel_id":"UCFZmrxksWQhbgGVhijABCGQ",
+"title":"Doodle Why",
+"updated":"2026-12-01",
+"note":"days rows are [date, views, likes, comments]; channel rows are [date, subscribers, views, videos]. A video has a row a day for 30 days after it went public; 'last' is always the newest reading. A video missing from a reading keeps its rows and gets gone_since.",
+"days":[["2026-12-01",0,15,16]],
+"videos":{
+"mHGkdF0b3GY":{"title":"What If You Fell Into the Mariana Trench?","published":"2026-12-01T04:05:17Z","privacy":"public","seconds":547,"kind":"long","public_since":"2026-12-01","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"HzdOaJiDYwk":{"title":"Your wrinkly fingers aren't what you think","published":"2026-11-30T10:47:34Z","privacy":"public","seconds":47,"kind":"short","public_since":"2026-11-30","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"V1gmkl5DrqQ":{"title":"Why You Can't Tickle Yourself (Your Brain Sees It Coming)","published":"2026-11-30T02:51:48Z","privacy":"public","seconds":41,"kind":"short","public_since":"2026-11-30","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"W6hTXQoQnLk":{"title":"Why the sky is blue and not violet","published":"2026-11-29T10:20:44Z","privacy":"public","seconds":41,"kind":"short","public_since":"2026-11-29","days":[["2026-12-01",2,0,0]],"last":["2026-12-01",2,0,0]},
+"-AvD1lEWmjA":{"title":"Why your ears pop on a plane: a tube that's usually shut","published":"2026-11-29T02:24:57Z","privacy":"public","seconds":49,"kind":"short","public_since":"2026-11-29","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"TWI1NQgr0No":{"title":"Why Does Your Nose Run When You Cry?","published":"2026-11-28T21:05:59Z","privacy":"public","seconds":483,"kind":"long","public_since":"2026-11-28","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"xEHFr6rEC4c":{"title":"Did Romans really rinse their mouths with urine?","published":"2026-11-28T11:23:51Z","privacy":"public","seconds":52,"kind":"short","public_since":"2026-11-28","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"oh5I4Y9ZyR8":{"title":"Why 1900 had no leap day but 2000 did","published":"2026-11-28T03:28:37Z","privacy":"public","seconds":59,"kind":"short","public_since":"2026-11-28","days":[["2026-12-01",8,0,0]],"last":["2026-12-01",8,0,0]},
+"bxOihN8y2S4":{"title":"Why Cold Ice Cream Hurts Your Forehead","published":"2026-11-27T11:43:02Z","privacy":"public","seconds":48,"kind":"short","public_since":"2026-11-27","days":[["2026-12-01",1,0,0]],"last":["2026-12-01",1,0,0]},
+"lxZxD_0euL4":{"title":"Why Lakes Freeze From the Top, Not the Bottom","published":"2026-11-27T03:46:52Z","privacy":"public","seconds":53,"kind":"short","public_since":"2026-11-27","days":[["2026-12-01",3,0,0]],"last":["2026-12-01",3,0,0]},
+"MB9XNAwQG7o":{"title":"Why You Yawn, and Why Everyone Else Does Too","published":"2026-11-26T22:32:33Z","privacy":"public","seconds":536,"kind":"long","public_since":"2026-11-26","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"3whtE7WTthc":{"title":"Why Cutting an Onion Makes You Cry","published":"2026-11-26T11:42:21Z","privacy":"public","seconds":53,"kind":"short","public_since":"2026-11-26","days":[["2026-12-01",1,0,0]],"last":["2026-12-01",1,0,0]},
+"tXoEY9YlvHs":{"title":"Why you can't tickle yourself","published":"2026-11-26T03:46:47Z","privacy":"public","seconds":41,"kind":"short","public_since":"2026-11-26","days":[["2026-12-01",1,0,0]],"last":["2026-12-01",1,0,0]},
+"F0O-l2JEXBU":{"title":"Why the Moon never shows us its other face","published":"2026-11-25T18:34:15Z","privacy":"public","seconds":44,"kind":"short","public_since":"2026-11-25","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"R6u-3lAUEG0":{"title":"Why Do We Get Goosebumps? A Fur Coat We Lost","published":"2026-11-25T10:46:29Z","privacy":"public","seconds":477,"kind":"long","public_since":"2026-11-25","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]},
+"gggpM1AraIM":{"title":"Why Do We Get Goosebumps? The Fur You Lost","published":"2026-11-25T10:39:06Z","privacy":"public","seconds":38,"kind":"short","public_since":"2026-11-25","days":[["2026-12-01",0,0,0]],"last":["2026-12-01",0,0,0]}
+}}
