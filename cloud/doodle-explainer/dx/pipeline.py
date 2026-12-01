@@ -59,6 +59,50 @@ def is_long_day(day: date, every: int) -> bool:
     return (day - START).days % max(1, every) == 0
 
 
+def long_due(rows: list[dict], *, now: datetime, every: int) -> bool:
+    """The long video is due when the last one is at least ``every`` days minus 10 hours old (none yet: due).
+    The age of the last long video, not the calendar date: GitHub starts the 13:11 UTC cron 6 to 15 hours late, so
+    a slot can start after midnight UTC, where the date rule called it an off day and skipped the video (2026-11-30)."""
+    last = None
+    for r in rows:
+        if r.get("kind") != "long":
+            continue
+        try:
+            t = datetime.fromisoformat(str(r.get("at") or f"{r.get('date')}T13:11:00Z").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=timezone.utc)
+        if last is None or t > last:
+            last = t
+    return last is None or now - last >= timedelta(days=max(1, every)) - timedelta(hours=10)
+
+
+_FILLER = set("""a an the and or but so of to in on at for from with by as is are was were be been do does did can cant
+could would will not no we us our ours ourselves you your yours yourself i me my it its they them their this that these
+those why what how when where which who if then than there here really actually always ever never just even more most
+get gets got make makes made have has had us isn up down out into onto off over instead""".split())
+
+
+def _key_words(q: str) -> frozenset[str]:
+    words = "".join(c if c.isalnum() else " " for c in q.lower().replace("'", "")).split()
+    return frozenset(w[:-1] if len(w) > 3 and w.endswith("s") else w for w in words if w not in _FILLER)
+
+
+def too_close(question: str, used: list[str]) -> str | None:
+    """The already-made question or title this one repeats, or None. Same subject = the words that carry the
+    meaning are the same set, or overlap by 60 % or more ("Why can't we tickle ourselves?" and "Why can't you tickle
+    yourself?" are both just {tickle}; the writer made that one twice, 2026-11-26 and 11-30)."""
+    kw = _key_words(question)
+    if not kw:
+        return None
+    for u in used:
+        ku = _key_words(u)
+        if ku and (kw == ku or len(kw & ku) / len(kw | ku) >= 0.6):
+            return u
+    return None
+
+
 def used_questions(rows: list[dict]) -> list[str]:
     out = []
     for r in rows:
@@ -171,8 +215,8 @@ def run(cfg: Config) -> int:
     rows = ledger.load_ledger(cfg.ledger_path)
     kind = cfg.kind
     if not cfg.smoke and not cfg.skip_upload and not cfg.force:
-        if kind == "long" and not is_long_day(today, cfg.long_every_days):
-            _say(f"{today}: not a long-video day (every {cfg.long_every_days} days from {START}); nothing to do")
+        if kind == "long" and not long_due(rows, now=now, every=cfg.long_every_days):
+            _say(f"{today}: the last long video is under {cfg.long_every_days} days old; nothing to do")
             return EXIT_OK
         if recent_run(rows, kind, now=now):
             _say(f"a {kind} run already published in the last {RECENT_HOURS} h; nothing to do")
@@ -206,8 +250,16 @@ def run(cfg: Config) -> int:
             elif cfg.question and k == 0:
                 q = {"question": cfg.question, "category": "forced"}
             else:
-                q = writer.pick_question(llm, kind=kind, categories=cats, used=used, seed=f"{today}|{k}",
-                                         fast_model=cfg.sof.fast_model)
+                for attempt in range(3):
+                    q = writer.pick_question(llm, kind=kind, categories=cats, used=used, seed=f"{today}|{k}|{attempt}"
+                                             if attempt else f"{today}|{k}", fast_model=cfg.sof.fast_model)
+                    twin = too_close(q["question"], used)
+                    if not twin:
+                        break
+                    _say(f"question repeats one already made, asking again: {q['question']} ~ {twin}")
+                    used.append(q["question"])
+                else:
+                    raise writer.WriterError("three questions in a row repeat ones already made")
             work.mkdir(parents=True, exist_ok=True)
             qp.write_text(json.dumps(q), encoding="utf-8")
             used.append(q["question"])

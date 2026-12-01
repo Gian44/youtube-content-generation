@@ -90,3 +90,24 @@ def test_recent_run_is_a_time_window():
     assert pipeline.recent_run([{"kind": "short", "date": "2026-11-25", "at": "2026-11-25T14:00:00Z"}], "short", now=now)
     assert not pipeline.recent_run([{"kind": "long", "date": "2026-11-25", "at": "2026-11-25T21:00:00Z"}], "short", now=now)
     assert pipeline.recent_run([{"kind": "short", "date": "2026-11-25"}], "short", now=now)
+
+
+def test_long_video_is_due_by_age_not_by_date():
+    from datetime import datetime, timezone
+    rows = [{"kind": "short", "at": "2026-11-30T02:47:18Z"}, {"kind": "long", "date": "2026-11-28", "at": "2026-11-28T20:51:00Z"}]
+    at = lambda s: datetime.fromisoformat(s).replace(tzinfo=timezone.utc)  # noqa: E731
+    assert not pipeline.long_due(rows, now=at("2026-11-29T21:14:00"), every=2)      # a day later: not yet
+    assert pipeline.long_due(rows, now=at("2026-11-30T21:00:00"), every=2)          # the slot, 8 h late
+    assert pipeline.long_due(rows, now=at("2026-12-01T04:00:00"), every=2)          # the slot, 15 h late, past midnight
+    assert pipeline.long_due([], now=at("2026-12-01T04:00:00"), every=2)
+    assert pipeline.long_due([{"kind": "long", "date": "2026-11-28"}], now=at("2026-11-30T13:11:00"), every=2)
+
+
+def test_a_repeated_question_is_caught():
+    used = ["Why can't we tickle ourselves?", "Why you can't tickle yourself", "Why is the sky blue, when violet light scatters even more?",
+            "Why do we yawn, and why is it contagious?"]
+    assert pipeline.too_close("Why can't you tickle yourself?", used)
+    assert pipeline.too_close("Why is the sky blue and not violet?", used)
+    assert pipeline.too_close("Why is the sunset red?", used) is None
+    assert pipeline.too_close("Why do cats purr?", used) is None
+    assert pipeline.too_close("Why do your fingers get wrinkly in the bath?", used) is None
