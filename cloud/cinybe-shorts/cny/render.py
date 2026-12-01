@@ -47,7 +47,7 @@ def build_long(cfg, *, work: Path, video: str, sections: list[dict], beat_second
 
 def beat_cues(beats: list[dict], durs: list[float]) -> list[tuple[float, float, str]]:
     """The Short's narration as timed cues, each beat's words inside that beat's own time (so they stay in step with the
-    voice). Never drawn as captions: the emphasis picker reads them."""
+    voice). Drawn as the Short's captions when ``cfg.shorts_captions``; otherwise only the emphasis picker reads them."""
     out, t = [], 0.0
     for b, d in zip(beats, durs):
         for s, e, txt in sof_shorts.caption_cues(b["text"], d):
@@ -127,9 +127,9 @@ def emphasis_cues(cues: list[tuple[float, float, str]], names: list[str]) -> lis
 
 def build_short(cfg, *, work: Path, name: str, video: str, short: dict, durs: list[float], cuts: list[float], crop: str | None,
                 end: float, film_end: float, audio: str, film_audio: bool = False, names: list[str] | None = None) -> str:
-    """Vertical Short: each beat's moment, 9:16, short cuts, under the Short's own voice; a few emphasis words timed per
-    beat (a key number or one of ``names``, the film's main people, at its first mention; never the narration word for
-    word). The hook as title band over the footage only when ``cfg.shorts_title_band`` (off: it covered the picture)."""
+    """Vertical Short: each beat's moment, 9:16, short cuts, under the Short's own voice; the narration as captions per
+    beat (``cfg.shorts_captions``, the default), or without it a few emphasis words timed per beat (a key number or one
+    of ``names``, the film's main people, at its first mention). The hook as title band over the footage only when ``cfg.shorts_title_band`` (off: it covered the picture)."""
     tmp = work / f"{name}_tmp"
     tmp.mkdir(parents=True, exist_ok=True)
     duration = tts.duration_seconds(audio)
@@ -149,10 +149,15 @@ def build_short(cfg, *, work: Path, name: str, video: str, short: dict, durs: li
             audio = mixed
         except Exception as exc:  # noqa: BLE001 — the Short still goes out with the voice alone
             log.warning("%s: film sound skipped (%s)", name, exc)
-    # Felix (Puello Media) 2026-11: no full captions — only the key number or a main character's name at its first
-    # mention, a few times a minute, timed to the beat that says it (sof.shorts.emphasis_overlays / cc.textbudget)
-    cues, pngs = sof_shorts.emphasis_overlays(emphasis_cues(beat_cues(short["beats"], durs), names or []), tmp, width=w,
-                                              height=h, duration=duration)
+    cues = beat_cues(short["beats"], durs)
+    if getattr(cfg, "shorts_captions", False):
+        # Gian 2026-12-01: the narration as captions again, each beat's words inside that beat's time (the look to 11-20)
+        pngs = [sof_shorts.caption_png(t, str(tmp / f"cue_{i:03d}.png"), width=w, height=h) for i, (_, _, t) in enumerate(cues)]
+        log.info("%s: full captions, %d cues", name, len(cues))
+    else:
+        # Felix (Puello Media) 2026-11: no full captions — only the key number or a main character's name at its first
+        # mention, a few times a minute, timed to the beat that says it (sof.shorts.emphasis_overlays / cc.textbudget)
+        cues, pngs = sof_shorts.emphasis_overlays(emphasis_cues(cues, names or []), tmp, width=w, height=h, duration=duration)
     tpng = (sof_shorts.title_png(str(short["title"]), cfg.brand, str(tmp / "title.png"), width=w, height=h)
             if getattr(cfg, "shorts_title_band", False) else None)
     out = str(work / f"{name}.mp4")

@@ -75,6 +75,9 @@ class Config:
     shorts_title_band: bool = False     # Gian 2026-11-16: "removing the title on top of the videos. It is covering the entire
                                         # short" — no hook title / channel name burned over the footage; since Felix
                                         # 2026-11 no captions either, only a few emphasis words (render.emphasis_cues)
+    shorts_captions: bool = True        # Gian 2026-12-01: full captions back on this channel's Shorts. The 17 Shorts with
+                                        # emphasis words only (11-21 to 11-29) had a median of 313 views against 789 for
+                                        # the 21 before them. False = the few emphasis words again
     shorts_delay_minutes: int = 60      # Short 1 an hour after the long video, then one a day
     shorts_spacing_hours: float = 24.0
     upload_check_seconds: int = 300

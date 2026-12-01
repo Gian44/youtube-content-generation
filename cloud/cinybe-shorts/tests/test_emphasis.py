@@ -1,5 +1,6 @@
-"""Felix (Puello Media) 2026-11: a Short shows a few emphasis words (a key number, a main character's name at its first
-mention), never the narration as captions; the long recap shows no words at all."""
+"""The Short's on-screen words. Default since 2026-12-01 (Gian): the narration as captions, beat by beat. With
+``shorts_captions`` off (Felix, Puello Media, 2026-11): a few emphasis words (a key number, a main character's name at
+its first mention), never the narration; the long recap shows no words at all."""
 import shutil
 import subprocess
 from pathlib import Path
@@ -39,14 +40,16 @@ def test_emphasis_cues_keep_timing_and_only_main_names_and_numbers():
     assert _picked(long_quote, [8.0], ["Wilson", "Mary"]) == ["Wilson"]          # from the narration, not the quote
 
 
-def _fake_short(monkeypatch, tmp_path):
+def _fake_short(monkeypatch, tmp_path, captions=False):
     seen = {"texts": []}
+    cfg = config.Config()
+    cfg.shorts_captions = captions
     monkeypatch.setattr(render.tts, "duration_seconds", lambda a: sum(DURS))
     monkeypatch.setattr(render.beatmod, "render", lambda *a, **k: (["b0.mp4"], []))
     monkeypatch.setattr(render.beatmod, "concat", lambda files, out, lst: out)
     monkeypatch.setattr(render.sof_shorts, "caption_png", lambda t, p, **k: seen["texts"].append(t) or p)
     monkeypatch.setattr(render.sof_render, "run", lambda cmd, timeout=0: seen.setdefault("cmd", cmd))
-    render.build_short(config.Config(), work=Path(tmp_path), name="s1", video="f.mkv", short={"title": "HOOK", "beats": BEATS},
+    render.build_short(cfg, work=Path(tmp_path), name="s1", video="f.mkv", short={"title": "HOOK", "beats": BEATS},
                        durs=DURS, cuts=[], crop=None, end=30.0, film_end=30.0, audio="a.wav", names=NAMES)
     return seen
 
@@ -58,6 +61,16 @@ def test_build_short_overlays_are_emphasis_words_not_beat_captions(monkeypatch, 
     assert not captions & set(seen["texts"]) and all(len(t.split()) <= 3 for t in seen["texts"])
     cmd = " ".join(seen["cmd"])
     assert cmd.count("enable='between(t,") == 2 and "title.png" not in cmd
+
+
+def test_build_short_shows_the_narration_as_captions_by_default(monkeypatch, tmp_path):
+    assert config.Config().shorts_captions is True
+    seen = _fake_short(monkeypatch, tmp_path, captions=True)
+    cues = render.beat_cues(BEATS, DURS)
+    assert seen["texts"] == [t for _, _, t in cues]          # every cue, in order, nothing picked out or dropped
+    assert " ".join(seen["texts"]).split() == " ".join(b["text"] for b in BEATS).split()
+    cmd = " ".join(seen["cmd"])
+    assert cmd.count("enable='between(t,") == len(cues) and "title.png" not in cmd
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")
@@ -72,6 +85,7 @@ def test_real_short_shows_words_only_at_the_emphasis_and_fills_the_frame(tmp_pat
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"sine=frequency=220:duration={sum(DURS)}", voice], check=True)
     cfg = config.Config()
     cfg.shorts_width, cfg.shorts_height, cfg.shorts_fps = 180, 320, 10
+    cfg.shorts_captions = False
     out = render.build_short(cfg, work=tmp_path, name="s1", video=film, short={"title": "HOOK", "beats": BEATS}, durs=DURS,
                              cuts=[], crop=None, end=30.0, film_end=30.0, audio=voice, names=NAMES)
     picks = tb.pick(tb.words_from_cues(render.emphasis_cues(render.beat_cues(BEATS, DURS), NAMES)), duration=sum(DURS))
