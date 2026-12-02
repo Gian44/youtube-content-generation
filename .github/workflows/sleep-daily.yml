@@ -8,7 +8,14 @@ on:
     # GitHub starts scheduled jobs late (3-5 h seen), and an off-the-hour minute helps; the video is
     # uploaded private and YouTube publishes it at 8:30 PM US Eastern, with its first Shorts teaser an
     # hour later and two more on the following days (2026-10-19).
+    # 2026-12-02: four triggers and a gate (cloud/common/daygate.py), as on cinybe. On 12-01 the single 08:23 trigger
+    # had not started 16 hours later and the day had no video. Only the first trigger that lands at 08:00 UTC or later
+    # (after the Gemini reset) on a day without a video goes on to render; the others end in seconds. Early triggers
+    # on purpose: started on time, 00:23/04:23 are held and 08:23 renders; started 8-15 h late, they render instead.
+    - cron: "23 0 * * *"
+    - cron: "23 4 * * *"
     - cron: "23 8 * * *"
+    - cron: "23 12 * * *"
   workflow_dispatch:
     inputs:
       minutes:
@@ -35,7 +42,25 @@ permissions:
   contents: write
 
 jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    outputs:
+      go: ${{ steps.gate.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}     # the branch head now, not the commit the trigger saw (a queued run must see today's row)
+          sparse-checkout: |
+            cloud/common
+            cloud/sleep-on-facts/ledger.json
+          sparse-checkout-cone-mode: false
+      - name: Today's video already up? (scheduled triggers only; manual runs always go on)
+        id: gate
+        run: python3 cloud/common/daygate.py --ledger cloud/sleep-on-facts/ledger.json --kind video --from-hour 8
+
   render:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-24.04  # pinned: ubuntu-latest moved to 26.04 (FFmpeg 8) on 2026-11-02 and broke the render tests
     timeout-minutes: 360          # GitHub's maximum; the Kokoro voice runs on this machine's CPU
     defaults:
@@ -43,6 +68,8 @@ jobs:
         working-directory: cloud/sleep-on-facts
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}     # latest ledger, for the same reason
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

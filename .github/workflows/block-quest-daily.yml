@@ -6,7 +6,13 @@ on:
     # 2026-11-19 kid-safe, all ages: one story + two interactive Shorts a day (would you rather / guess the game /
     # pick one), order shuffled by the date. Daily at 10:17 UTC (18:17 Manila): the first live at once, the others
     # 8 h and 16 h later (Gian, 2026-11-07). After the sleep (08:23) and cinybe (09:41) runs so none queue together.
+    # 2026-12-02: four triggers and a gate (cloud/common/daygate.py), as on cinybe. On 12-01 the single 10:17 trigger
+    # had not started 16 hours later and the day had no Shorts. Only the first trigger that lands at 10:00 UTC or
+    # later on a day without Shorts goes on to render; the others end in seconds.
+    - cron: "17 2 * * *"
+    - cron: "17 6 * * *"
     - cron: "17 10 * * *"
+    - cron: "17 14 * * *"
   workflow_dispatch:
     inputs:
       count:
@@ -36,7 +42,25 @@ permissions:
   contents: write
 
 jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    outputs:
+      go: ${{ steps.gate.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}     # the branch head now, not the commit the trigger saw (a queued run must see today's row)
+          sparse-checkout: |
+            cloud/common
+            cloud/block-quest/ledger.json
+          sparse-checkout-cone-mode: false
+      - name: Today's Shorts already up? (scheduled triggers only; manual runs always go on)
+        id: gate
+        run: python3 cloud/common/daygate.py --ledger cloud/block-quest/ledger.json --kind shorts --from-hour 10
+
   render:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-24.04  # pinned like the sleep workflow: ubuntu-latest (26.04, FFmpeg 8) broke the render tests
     timeout-minutes: 120
     defaults:
@@ -44,6 +68,8 @@ jobs:
         working-directory: cloud/block-quest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}     # latest ledger, for the same reason
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
