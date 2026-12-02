@@ -1386,5 +1386,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46710382358"
+  },
+  {
+    "date": "2026-12-02",
+    "kind": "video",
+    "film": "Of Human Bondage",
+    "year": 1934,
+    "theme": "Public domain classics",
+    "topic": "Of Human Bondage (1934)",
+    "video_id": "ZlwhU-U7jgw",
+    "title": "Art Student with a Clubfoot Falls for a Cruel Waitress and Lets Her Wreck His Life Again and Again",
+    "privacy": "public",
+    "uploaded_at": "2026-12-02T12:37:06+00:00",
+    "duration_seconds": 603,
+    "words": 2407,
+    "acts": 12,
+    "transcript": "archive-asr",
+    "cues": 544,
+    "plot_reference": true,
+    "beats": 106,
+    "shots": 250,
+    "film_file": "archive.org/humanbondage/HUMANBONDAGE.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "HYelrYCxoec",
+        "title": "He Begs Her to Marry Him and Gets a Cruel Answer #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-02T13:37:06Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "_OXUHuUvrqU",
+        "title": "His Friend Steals the Woman He Paid For #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-03T13:37:06Z",
+        "act_index": 7
+      },
+      {
+        "video_id": "N-RSbK6IlxI",
+        "title": "Free After the Woman Who Ruined Him Dies #Shorts",
+        "seconds": 19,
+        "publish_at": "2026-12-04T13:37:06Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 3,
+        "after": 1,
+        "rewritten": 2
+      },
+      "shorts": {
+        "before": 1,
+        "after": 0,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 5,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46876415725"
   }
 ]
