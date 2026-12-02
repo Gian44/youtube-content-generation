@@ -1645,5 +1645,77 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46536796484"
+  },
+  {
+    "date": "2026-12-02",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, best_friend_duo, guess_the_game",
+    "video_id": "1QPBTOjsHDg",
+    "stories": [
+      {
+        "video_id": "1QPBTOjsHDg",
+        "title": "Roblox Pick One: Egg and Portal Rumble #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick an egg: one, two, or three.",
+        "words": 58,
+        "seconds": 27,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_022.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "Ez7mf-vDTg4",
+        "title": "The Cold Soup Joke Found Me Again #roblox #Shorts",
+        "format": "story",
+        "category": "best_friend_duo",
+        "persona": "warm",
+        "hook": "A player in an orange traffic cone hat stopped beside my oven in a bakery tycoon and typed, \"The soup is cold.\"",
+        "words": 132,
+        "seconds": 40,
+        "publish_at": "2026-12-02T10:21:57Z",
+        "slop": {
+          "before": 0,
+          "after": 0,
+          "rewritten": 0
+        },
+        "gameplay": "oeT-HdpkHYM_011.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "I5dC_0LlENM",
+        "title": "Guess the Roblox Game Before the Timer #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Epic Minigames",
+          "Dress to Impress",
+          "Grow a Garden"
+        ],
+        "words": 94,
+        "seconds": 41,
+        "publish_at": "2026-12-02T18:21:57Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_013.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46793679682"
   }
 ]
