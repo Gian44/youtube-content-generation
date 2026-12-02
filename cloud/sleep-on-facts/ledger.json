@@ -3372,5 +3372,88 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×8,gemini-3.8-flash-lite-tts×5)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46517779754"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Hubble Space Telescope",
+    "category": "space & astronomy",
+    "wiki_title": "Hubble Space Telescope",
+    "video_id": "Be-_t5D7O18",
+    "title": "Hubble Space Telescope: Why Hubble Waited Seven Years to Reach Orbit | Space Facts for Sleep",
+    "privacy": "public",
+    "publish_at": null,
+    "duration_seconds": 7037,
+    "words": 19379,
+    "images": 105,
+    "image_sources": {
+      "commons": 77,
+      "nasa": 28,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "parts",
+    "title_variant": 3,
+    "timeline": {
+      "slots": 352,
+      "thing_slots": 209,
+      "cue_slots": 63,
+      "things_shown": 56,
+      "distinct_photos": 287,
+      "lag_median": 0.96,
+      "footage_slots": 38,
+      "footage_clips": 16
+    },
+    "short": {
+      "video_id": "p6U2iRQJBso",
+      "title": "How Hubble Keeps Its Aim Steady in Orbit #Shorts",
+      "seconds": 35.4,
+      "publish_at": null
+    },
+    "shorts": [
+      {
+        "video_id": "p6U2iRQJBso",
+        "title": "How Hubble Keeps Its Aim Steady in Orbit #Shorts",
+        "seconds": 35.4,
+        "publish_at": null
+      },
+      {
+        "video_id": "-v-ETxYjaVo",
+        "title": "Why Every Hubble Picture Starts Out in Grayscale #Shorts",
+        "seconds": 34.6,
+        "publish_at": "2026-12-02T12:33:00Z"
+      },
+      {
+        "video_id": "qxfkFMAjPD8",
+        "title": "How Hubble Found Galaxies in Sky That Looked Empty #Shorts",
+        "seconds": 33.1,
+        "publish_at": "2026-12-02T20:33:00Z"
+      }
+    ],
+    "slop": {
+      "before": 36,
+      "after": 7,
+      "paragraphs": 278,
+      "rewritten": 29,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 4,
+        "summary_ending": 2,
+        "robotic_rhythm": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 87,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 244,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×5)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46793672843"
   }
 ]
