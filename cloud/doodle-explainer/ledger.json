@@ -354,5 +354,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46622025135"
+  },
+  {
+    "date": "2026-12-02",
+    "at": "2026-12-02T16:54:56Z",
+    "kind": "short",
+    "topic": "Why Do Old Eggs Float? The Air Pocket Explained / Why your recorded voice sounds so wrong to you",
+    "video_id": "uodOOcIsGhg",
+    "videos": [
+      {
+        "video_id": "uodOOcIsGhg",
+        "title": "Why Do Old Eggs Float? The Air Pocket Explained",
+        "question": "Why does a bad egg float in water?",
+        "category": "food and cooking science",
+        "words": 141,
+        "scenes": 9,
+        "seconds": 48,
+        "publish_at": null
+      },
+      {
+        "video_id": "oqH0z8eMTuA",
+        "title": "Why your recorded voice sounds so wrong to you",
+        "question": "Why can't you hear your own voice the way others hear it?",
+        "category": "your body's weird habits (yawning, hiccups, goosebumps, sleep, senses)",
+        "words": 128,
+        "scenes": 9,
+        "seconds": 43,
+        "publish_at": "2026-12-03T00:54:56Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46929556992"
   }
 ]
