@@ -1717,5 +1717,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46793679682"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "shorts",
+    "topic": "3 shorts: would_you_rather, pick_one, guess_the_game",
+    "video_id": "nTRDVWPdtx8",
+    "stories": [
+      {
+        "video_id": "nTRDVWPdtx8",
+        "title": "Roblox Would You Rather: Server Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather join a server where every door is a trampoline, or join a server where every chair is a tiny rocket?",
+        "words": 96,
+        "seconds": 41,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_015.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "ksx4eknf_ZU",
+        "title": "Roblox Pick One: Chest and Egg Jackpot #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a chest: one, two, or three.",
+        "words": 61,
+        "seconds": 28,
+        "publish_at": "2026-12-03T20:47:03Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_016.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "BEwNNhU-gUY",
+        "title": "Guess the Roblox Game Before the Timer #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Adopt Me!",
+          "Natural Disaster Survival",
+          "Bee Swarm Simulator"
+        ],
+        "words": 93,
+        "seconds": 40,
+        "publish_at": "2026-12-04T04:47:03Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_007.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47108087483"
   }
 ]
