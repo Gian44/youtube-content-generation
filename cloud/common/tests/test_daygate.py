@@ -33,6 +33,20 @@ def test_hold_before_the_hour_and_after_todays_row():
     assert daygate.load_rows("/nonexistent/ledger.json") == []
 
 
+def test_hold_by_age_for_a_pipeline_whose_triggers_start_a_day_late():
+    short = {"date": "2026-12-02", "at": "2026-12-02T16:54:56Z", "kind": "short", "video_id": "s"}
+    long_ = {"date": "2026-12-01", "at": "2026-12-01T03:48:08Z", "kind": "long", "video_id": "l"}
+    rows = [long_, short]
+    assert "under 20 h" in daygate.hold(rows, kind="short", from_hour=0, now=at(3, day=3), min_age_hours=20)   # 10.6 h
+    assert daygate.hold(rows, kind="short", from_hour=0, now=at(13, day=3), min_age_hours=20) is None        # 20.6 h
+    assert "under 38 h" in daygate.hold(rows, kind="long", from_hour=0, now=at(13, day=2), min_age_hours=38)  # 33.7 h
+    assert daygate.hold(rows, kind="long", from_hour=0, now=at(19, day=2), min_age_hours=38) is None         # 39.7 h
+    assert daygate.hold([], kind="short", from_hour=0, now=at(3), min_age_hours=20) is None                  # none yet
+    assert daygate.hold(rows, kind="short", from_hour=0, now=at(3, day=3), min_age_hours=20, scheduled=False) is None
+    assert daygate.hold([{"date": "2026-12-02", "kind": "short"}], kind="short", from_hour=0, now=at(13, day=2),
+                        min_age_hours=20)                                  # no time on the row: noon of its date
+
+
 def run_gate(tmp_path, event, rows):
     ledger = tmp_path / "ledger.json"
     ledger.write_text(json.dumps(rows), encoding="utf-8")
@@ -48,3 +62,12 @@ def test_gate_script_runs_without_dependencies(tmp_path):
     assert run_gate(tmp_path, "workflow_dispatch", [{"date": today, "video_id": "x"}]) == "go=true"
     assert run_gate(tmp_path, "schedule", [{"date": today, "video_id": "x"}]).endswith("go=false")
     assert run_gate(tmp_path, "schedule", [{"date": "2020-01-01", "video_id": "x"}]).endswith("go=true")
+    ledger, out = tmp_path / "dx.json", tmp_path / "dx.txt"
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    ledger.write_text(json.dumps([{"date": str(now.date()), "at": now.isoformat(), "kind": "short"}]), encoding="utf-8")
+    for event, want in (("schedule", "go=false"), ("workflow_dispatch", "go=true")):
+        out.write_text("")
+        r = subprocess.run([sys.executable, "-I", "-S", str(GATE), "--ledger", str(ledger), "--kind", "short",
+                            "--min-age-hours", "20"], env=dict(os.environ, GITHUB_EVENT_NAME=event, GITHUB_OUTPUT=str(out)),
+                           check=True, capture_output=True, text=True)
+        assert out.read_text().strip() == want, r.stdout

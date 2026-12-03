@@ -2,11 +2,22 @@ name: sylusnix explainers
 
 # sylusnix re-launched 2026-11-26 (Gian, 2026-11-25: "Do that instead ... long form and short form ... start
 # tomorrow"): original stick-figure explainers, cloud/doodle-explainer. Replaces the Twitch-clip lane.
-# 13:11 UTC = the long video (the code makes one every second day from 2026-11-26 and skips the other days);
-# 21:23 UTC = 2 Shorts, the first public at once (afternoon in the US), the second 8 h later.
+# Minute 11 = the long video (one every second day), minute 23 = 2 Shorts, the first public at once, the second
+# 8 h later. The kind is read from the cron's minute, so a new line must keep that.
+# 2026-12-03: four triggers a day for each kind and a gate (cloud/common/daygate.py --min-age-hours), as on the
+# other three workflows. GitHub started the single 13:11 and 21:23 triggers of 12-01 22.6 and 19.5 hours late, the
+# Shorts slipped about 7 hours a day (02:47, 10:04, 16:54 UTC) and a trigger that had nothing to do still installed
+# everything for 13 minutes. A scheduled trigger goes on only when the last Shorts are 20 h old or older (long
+# video: 38 h, the same rule as dx.pipeline.long_due); the others end in seconds. Manual runs always go on.
 on:
   schedule:
+    - cron: "11 1 * * *"
+    - cron: "11 7 * * *"
     - cron: "11 13 * * *"
+    - cron: "11 19 * * *"
+    - cron: "23 3 * * *"
+    - cron: "23 9 * * *"
+    - cron: "23 15 * * *"
     - cron: "23 21 * * *"
   workflow_dispatch:
     inputs:
@@ -30,14 +41,36 @@ on:
         default: "false"
 
 concurrency:
-  group: sylusnix-explainers-${{ github.event.inputs.kind || (github.event.schedule == '11 13 * * *' && 'long' || 'short') }}
+  group: sylusnix-explainers-${{ github.event.inputs.kind || (startsWith(github.event.schedule, '11 ') && 'long' || 'short') }}
   cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    outputs:
+      go: ${{ steps.gate.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}     # the branch head now, not the commit the trigger saw (a queued run must see the last row)
+          sparse-checkout: |
+            cloud/common
+            cloud/doodle-explainer/ledger.json
+          sparse-checkout-cone-mode: false
+      - name: Is the next one due? (scheduled triggers only; manual runs always go on)
+        id: gate
+        env:
+          KIND: ${{ github.event.inputs.kind || (startsWith(github.event.schedule, '11 ') && 'long' || 'short') }}
+        run: |
+          if [ "$KIND" = "long" ]; then AGE=38; else AGE=20; fi
+          python3 cloud/common/daygate.py --ledger cloud/doodle-explainer/ledger.json --kind "$KIND" --min-age-hours "$AGE"
+
   make:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 240
     defaults:
@@ -45,6 +78,8 @@ jobs:
         working-directory: cloud/doodle-explainer
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}     # latest ledger, for the same reason
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -81,7 +116,7 @@ jobs:
           YT_CLIENT_ID_SYLUSNIX: ${{ secrets.YT_CLIENT_ID_SYLUSNIX }}
           YT_CLIENT_SECRET_SYLUSNIX: ${{ secrets.YT_CLIENT_SECRET_SYLUSNIX }}
           YT_REFRESH_TOKEN_SYLUSNIX: ${{ secrets.YT_REFRESH_TOKEN_SYLUSNIX }}
-          IN_KIND: ${{ github.event.inputs.kind || (github.event.schedule == '11 13 * * *' && 'long' || 'short') }}
+          IN_KIND: ${{ github.event.inputs.kind || (startsWith(github.event.schedule, '11 ') && 'long' || 'short') }}
           IN_COUNT: ${{ github.event.inputs.count || '2' }}
           IN_QUESTION: ${{ github.event.inputs.question || '' }}
           IN_FORCE: ${{ github.event.inputs.force || 'false' }}
