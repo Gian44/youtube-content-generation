@@ -29,7 +29,7 @@ class Config:
     # Gian 2026-11-19: one story + two interactive Shorts a day; after two weeks the views decide the mix. The order
     # of the day's three is shuffled by the date so each format takes each time slot in turn.
     # 2026-12-03, the two weeks read: the story was the least viewed Short of its day on 9 of 11 days (median 327
-    # views on 10 stories against 643 on 21 interactive Shorts, 11-21 to 12-01) and held 25 % of the viewers shown it
+    # views on 10 stories against 591 on 20 interactive Shorts, 11-21 to 12-01) and held 25 % of the viewers shown it
     # against 33 to 38 %. So the day is the three interactive formats, one each; ("story", "interactive",
     # "interactive") brings the story back.
     mix: tuple = ("interactive", "interactive", "interactive")
