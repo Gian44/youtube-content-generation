@@ -416,5 +416,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47018938346"
+  },
+  {
+    "date": "2026-12-03",
+    "at": "2026-12-03T21:05:10Z",
+    "kind": "short",
+    "topic": "Why the ocean is blue but your water glass isn't / Why popcorn pops: a pressure cooker losing",
+    "video_id": "Uukp1RkASQQ",
+    "videos": [
+      {
+        "video_id": "Uukp1RkASQQ",
+        "title": "Why the ocean is blue but your water glass isn't",
+        "question": "Why is the ocean blue when a glass of water looks clear?",
+        "category": "the ocean and its extremes",
+        "words": 115,
+        "scenes": 9,
+        "seconds": 41,
+        "publish_at": null
+      },
+      {
+        "video_id": "yc3ohbIheh4",
+        "title": "Why popcorn pops: a pressure cooker losing",
+        "question": "Why does popcorn pop instead of just getting hot?",
+        "category": "food and cooking science",
+        "words": 134,
+        "scenes": 9,
+        "seconds": 46,
+        "publish_at": "2026-12-04T05:05:10Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47202364578"
   }
 ]
