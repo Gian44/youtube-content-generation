@@ -309,7 +309,7 @@ def test_pipeline_writes_the_days_mix(tmp_path):
     work = tmp_path / "w"
     work.mkdir()
     out = pipeline.write_stories(cfg, FakeLLM([answers[s] for s in slots]), [], today="2026-11-19", work=work)
-    assert [s.format for s in out] == slots and slots.count("story") == 1
+    assert [s.format for s in out] == slots and sorted(slots) == sorted(interactive.FORMATS)   # 2026-12-03: one of each
 
 
 def test_story_writer_rejects_creepy_and_scam_stories():

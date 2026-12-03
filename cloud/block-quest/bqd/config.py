@@ -28,7 +28,11 @@ class Config:
     format: str | None = None           # force one format for every slot: story | would_you_rather | guess_the_game | pick_one
     # Gian 2026-11-19: one story + two interactive Shorts a day; after two weeks the views decide the mix. The order
     # of the day's three is shuffled by the date so each format takes each time slot in turn.
-    mix: tuple = ("story", "interactive", "interactive")
+    # 2026-12-03, the two weeks read: the story was the least viewed Short of its day on 9 of 11 days (median 327
+    # views on 10 stories against 643 on 21 interactive Shorts, 11-21 to 12-01) and held 25 % of the viewers shown it
+    # against 33 to 38 %. So the day is the three interactive formats, one each; ("story", "interactive",
+    # "interactive") brings the story back.
+    mix: tuple = ("interactive", "interactive", "interactive")
     hold_seconds: int = 3               # the countdown after each interactive question
     words_min: int = 100
     words_max: int = 150                # ≈ 65 s at voice F's pace
