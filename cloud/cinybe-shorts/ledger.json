@@ -1452,5 +1452,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46876415725"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "video",
+    "film": "Dressed to Kill",
+    "year": 1946,
+    "theme": "Public domain classics",
+    "topic": "Dressed to Kill (1946)",
+    "video_id": "dTzOWmg-H7U",
+    "title": "Three Music Boxes Hide a Convict's Secret and a Master of Disguise Will Kill to Own Them",
+    "privacy": "public",
+    "uploaded_at": "2026-12-03T12:23:29+00:00",
+    "duration_seconds": 628,
+    "words": 2340,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 672,
+    "plot_reference": true,
+    "beats": 98,
+    "shots": 258,
+    "film_file": "archive.org/dressed_to_kill/dressed_to_kill.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "FqMXmuUKP5E",
+        "title": "He Refused to Sell a Cheap Music Box, and It Cost Him Everything #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-03T13:23:29Z",
+        "act_index": 2
+      },
+      {
+        "video_id": "ofkQrHmoXFg",
+        "title": "The Detective Is Hung Up and Left to Die in Poison Gas #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-04T13:23:29Z",
+        "act_index": 8
+      },
+      {
+        "video_id": "RbrcGVQhWCM",
+        "title": "Master of Disguise Is Caught With the Plates, Her Own Words Used Against Her #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-05T13:23:29Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 1,
+        "after": 0,
+        "rewritten": 1
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47101359655"
   }
 ]
