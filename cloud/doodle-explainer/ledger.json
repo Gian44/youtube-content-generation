@@ -390,5 +390,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/46929556992"
+  },
+  {
+    "date": "2026-12-03",
+    "at": "2026-12-03T02:22:50Z",
+    "kind": "long",
+    "topic": "How Do Cats Flip Midair Without Pushing Off?",
+    "video_id": "2_xxeGf8atM",
+    "videos": [
+      {
+        "video_id": "2_xxeGf8atM",
+        "title": "How Do Cats Flip Midair Without Pushing Off?",
+        "question": "Why do cats always land on their feet?",
+        "category": "animals that break the rules",
+        "words": 1447,
+        "scenes": 50,
+        "seconds": 537,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 13,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47018938346"
   }
 ]
