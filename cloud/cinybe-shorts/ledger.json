@@ -1518,5 +1518,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47101359655"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "video",
+    "film": "Terror by Night",
+    "year": 1946,
+    "theme": "Public domain classics",
+    "topic": "Terror by Night (1946)",
+    "video_id": "E_bCy-2UZeM",
+    "title": "Detective Guards a Priceless Diamond on a Night Train But a Dead Man and a Hidden Killer Appear",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T18:41:01+00:00",
+    "duration_seconds": 625,
+    "words": 2279,
+    "acts": 11,
+    "transcript": "archive-asr",
+    "cues": 512,
+    "plot_reference": true,
+    "beats": 98,
+    "shots": 263,
+    "film_file": "archive.org/TerrorByNight1946/TerrorByNight.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "EeH_xwZ6KnQ",
+        "title": "A Guarded Diamond Vanishes and the Guard's Client Is Dead #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-04T19:41:01Z",
+        "act_index": 2
+      },
+      {
+        "video_id": "cgzzkpOkIbM",
+        "title": "A Coffin on a Night Train Hides a Secret Compartment #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-05T19:41:01Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "iFWGVpBSzlg",
+        "title": "Fake Police Board the Train to Free a Jewel Thief in the Dark #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-06T19:41:01Z",
+        "act_index": 10
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 5,
+        "after": 2,
+        "rewritten": 2
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47395986634"
   }
 ]
