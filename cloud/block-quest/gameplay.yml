@@ -20,6 +20,18 @@ sources:
     title: "ROBLOX Mega Obby Parkour, 300 Stages"
     url: https://www.youtube.com/watch?v=oeT-HdpkHYM
     licence: CC BY
+  # second batch, licence line and the maker's "give proper credit to this channel" read on the video pages 2026-12-04;
+  # cut with get2.bat. Other genres than obstacle courses: a collecting game and a delivery-driving game.
+  ZqFgDAwthUM:
+    channel: "Dope Gameplays"
+    title: "Steal a Brainrot Roblox Gameplay, No Commentary"
+    url: https://www.youtube.com/watch?v=ZqFgDAwthUM
+    licence: CC BY
+  Ig0r4CZ-IpM:
+    channel: "Dope Gameplays"
+    title: "ROBLOX Delivery Rush Gameplay, Part 1"
+    url: https://www.youtube.com/watch?v=Ig0r4CZ-IpM
+    licence: CC BY
 
 clips:
   - {file: wQ7WgNBpufo_000.mp4, source: wQ7WgNBpufo, seconds: 76}
@@ -109,3 +121,56 @@ clips:
   - {file: oeT-HdpkHYM_031.mp4, source: oeT-HdpkHYM, seconds: 75}
   - {file: oeT-HdpkHYM_032.mp4, source: oeT-HdpkHYM, seconds: 75}
   - {file: oeT-HdpkHYM_033.mp4, source: oeT-HdpkHYM, seconds: 61}
+  - {file: ZqFgDAwthUM_000.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_001.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_002.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_003.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_004.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_005.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_006.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_007.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_008.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_009.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_010.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_011.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_012.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_013.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_014.mp4, source: ZqFgDAwthUM, seconds: 77}
+  - {file: ZqFgDAwthUM_015.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_016.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_017.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_018.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_019.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_020.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_021.mp4, source: ZqFgDAwthUM, seconds: 77}
+  - {file: ZqFgDAwthUM_022.mp4, source: ZqFgDAwthUM, seconds: 73}
+  - {file: ZqFgDAwthUM_023.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_024.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_025.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_026.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_027.mp4, source: ZqFgDAwthUM, seconds: 75}
+  - {file: ZqFgDAwthUM_028.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_029.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_030.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_031.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: ZqFgDAwthUM_032.mp4, source: ZqFgDAwthUM, seconds: 76}
+  - {file: ZqFgDAwthUM_033.mp4, source: ZqFgDAwthUM, seconds: 74}
+  - {file: Ig0r4CZ-IpM_000.mp4, source: Ig0r4CZ-IpM, seconds: 76}
+  - {file: Ig0r4CZ-IpM_001.mp4, source: Ig0r4CZ-IpM, seconds: 74}
+  - {file: Ig0r4CZ-IpM_002.mp4, source: Ig0r4CZ-IpM, seconds: 75}
+  - {file: Ig0r4CZ-IpM_003.mp4, source: Ig0r4CZ-IpM, seconds: 75}
+  - {file: Ig0r4CZ-IpM_004.mp4, source: Ig0r4CZ-IpM, seconds: 76}
+  - {file: Ig0r4CZ-IpM_005.mp4, source: Ig0r4CZ-IpM, seconds: 75}
+  - {file: Ig0r4CZ-IpM_006.mp4, source: Ig0r4CZ-IpM, seconds: 74}
+  - {file: Ig0r4CZ-IpM_007.mp4, source: Ig0r4CZ-IpM, seconds: 76}
+  - {file: Ig0r4CZ-IpM_008.mp4, source: Ig0r4CZ-IpM, seconds: 76}
+  - {file: Ig0r4CZ-IpM_009.mp4, source: Ig0r4CZ-IpM, seconds: 74}
+  - {file: Ig0r4CZ-IpM_010.mp4, source: Ig0r4CZ-IpM, seconds: 74}
+  - {file: Ig0r4CZ-IpM_011.mp4, source: Ig0r4CZ-IpM, seconds: 76}
+  - {file: Ig0r4CZ-IpM_012.mp4, source: Ig0r4CZ-IpM, seconds: 75}
+  - {file: Ig0r4CZ-IpM_013.mp4, source: Ig0r4CZ-IpM, seconds: 75}
+  - {file: Ig0r4CZ-IpM_014.mp4, source: Ig0r4CZ-IpM, seconds: 74}
+  - {file: Ig0r4CZ-IpM_015.mp4, source: Ig0r4CZ-IpM, seconds: 74}
+  - {file: Ig0r4CZ-IpM_016.mp4, source: Ig0r4CZ-IpM, seconds: 76}
+  - {file: Ig0r4CZ-IpM_017.mp4, source: Ig0r4CZ-IpM, seconds: 75}
+  - {file: Ig0r4CZ-IpM_018.mp4, source: Ig0r4CZ-IpM, seconds: 76}
