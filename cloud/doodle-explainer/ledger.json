@@ -478,5 +478,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47395185127"
+  },
+  {
+    "date": "2026-12-04",
+    "at": "2026-12-04T21:29:18Z",
+    "kind": "long",
+    "topic": "What If You Dug a Tunnel Through the Earth?",
+    "video_id": "7BKi6-gIqzM",
+    "videos": [
+      {
+        "video_id": "7BKi6-gIqzM",
+        "title": "What If You Dug a Tunnel Through the Earth?",
+        "question": "What-if scenarios with surprisingly solid answers",
+        "category": "what would happen if...",
+        "words": 1880,
+        "scenes": 63,
+        "seconds": 743,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 14,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47428715213"
   }
 ]
