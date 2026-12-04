@@ -452,5 +452,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47202364578"
+  },
+  {
+    "date": "2026-12-04",
+    "at": "2026-12-04T18:14:33Z",
+    "kind": "short",
+    "topic": "Why Ice Floats When Almost Nothing Else Does",
+    "video_id": "OEbQjclZAoA",
+    "videos": [
+      {
+        "video_id": "OEbQjclZAoA",
+        "title": "Why Ice Floats When Almost Nothing Else Does",
+        "question": "Why does ice float?",
+        "category": "weird laws of nature (why the sky is blue, why ice floats)",
+        "words": 135,
+        "scenes": 8,
+        "seconds": 52,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 8,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47395185127"
   }
 ]
