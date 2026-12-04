@@ -26,7 +26,13 @@ class Config:
     ledger_path: str = "ledger.json"
     topics_path: str = "topics.yml"
     question: str | None = None         # force the question
-    long_words: tuple = (1350, 1700)    # ≈ 8-10 min at ~170 wpm
+    # 2026-12-05 (weekly review): the long video is a LIST of 6 to 8 items at 12-15 min. The first six long videos
+    # (one question each, 8-9 min, 11-25 to 12-03) had 0 views each while the Shorts reached 200 to 1,070; the two
+    # leaders of the niche post only lists of 12 to 18 min (ThePaintExplainer 42k-2.4M, EverythingProfessor 14k-210k
+    # a video), the single-question channel read beside them 3.6k-7.5k. (1350, 1700) + long_format "question"
+    # brings the old shape back.
+    long_words: tuple = (2000, 2500)    # ≈ 12-15 min at ~165 wpm with the breaths
+    long_format: str = "list"           # "list" | "question"
     short_words: tuple = (105, 140)     # ≈ 40-50 s
     batch_long: int = 7                 # scenes per drawing request
     batch_short: int = 9

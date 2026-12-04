@@ -6,7 +6,7 @@ narrated by Kokoro `af_bella`. No footage of anyone else: the channel replaced t
 2026-10-01 Shorts originality change held at zero views.
 
 - `python run.py --kind short` — 2 Shorts (first public at once, second 8 h later)
-- `python run.py --kind long` — one 8-10 min video every second day from 2026-11-26 (`--force` ignores the rule)
+- `python run.py --kind long` — one 12-15 min list video (6 to 8 items; since 2026-12-05) every second day (`--force` ignores the rule)
 - `--skip-upload` renders only; `--smoke` uploads unlisted and leaves the ledger alone.
 
 Workflow: `.github/workflows/sylusnix-explainers.yml`. Design notes: project doc `claude/sylusnix-niche-pivot.md`.

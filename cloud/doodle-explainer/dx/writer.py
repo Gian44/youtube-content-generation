@@ -108,31 +108,70 @@ def style_guide(kind: str) -> str:
 
 # ------------------------------------------------------------------ question
 
-def pick_question(llm, *, kind: str, categories: list[str], used: list[str], seed: str, fast_model: str | None = None) -> dict:
+def pick_questions(llm, *, kind: str, categories: list[str], used: list[str], seed: str, fast_model: str | None = None,
+                   long_format: str = "list", n: int = 6) -> list[dict]:
+    """``n`` candidate questions, best first; the caller takes the first that repeats nothing already made.
+    Several at once, and no ready-made example in the prompt: asked for one question with examples, the writer kept
+    handing back the examples and its own old ones (the tickle question twice in November; on 2026-12-04 three
+    repeats in a row cost the day's second Short)."""
     rng = random.Random(f"{seed}|{kind}")
     cats = rng.sample(categories, k=min(3, len(categories)))
-    want = "a 9-minute explainer" if kind == "long" else "a 45-second Short"
-    prompt = f"""Pick ONE question for {want} on the channel.
+    if kind == "short":
+        want = "a 45-second Short"
+        shape = "A Short is ONE narrow question with one clear payoff."
+    elif long_format == "list":
+        want = "a 13-minute list video"
+        shape = ("The video is a LIST: 6 to 8 separate items that share one frame a viewer wants to click, each item a"
+                 " small story with a surprising, solid answer. Give the frame as a plain phrase of 4 to 9 words that"
+                 " names the kind of thing and what is surprising about all of them (things invented by accident,"
+                 " beliefs that turned out true, places nobody may enter: that kind of frame, in your own words, on"
+                 " today's categories). Broad enough for eight strong items, narrow enough that the title promises"
+                 " something. Not a single question, and no number in it.")
+    else:
+        want = "a 9-minute explainer"
+        shape = "One deep question, enough for nine minutes."
+    prompt = f"""Propose {n} DIFFERENT {"list frames" if kind == "long" and long_format == "list" else "questions"} for {want} on the channel, best first.
 
 Categories to draw from today: {", ".join(cats)}.
-Good questions are ones millions of people have idly wondered about, with a surprising, solid answer
-(e.g. "Why do we get goosebumps?", "What if you fell into the Mariana Trench?", "Why can't we tickle ourselves?",
-"Ancient myths that turned out to be true"). {"A long video can be a list (5 to 8 items) or one deep question." if kind == "long" else "A Short is ONE narrow question with one clear payoff."}
-Never one of these (already made):
-{chr(10).join("- " + u for u in used[-120:]) or "- (none yet)"}
+Good ones are things millions of people have idly wondered about, with a surprising, solid answer.
+{shape}
+Every one must be about a different subject from the others and from everything in this list (already made; a new
+angle on the same subject counts as a repeat):
+{chr(10).join("- " + u for u in used[-160:]) or "- (none yet)"}
 
-Return JSON: {{"question": "...", "category": "one of the categories", "why_it_works": "one line"}}"""
-    out = llm.generate_json(prompt, system=CHANNEL_VOICE, max_tokens=400, model=fast_model)
-    q = str(out.get("question") or "").strip()
-    if not q:
+Return JSON: {{"questions": [{{"question": "...", "category": "one of the categories"}}]}}"""
+    out = llm.generate_json(prompt, system=CHANNEL_VOICE, max_tokens=900, model=fast_model)
+    got = []
+    for d in out.get("questions") or []:
+        q = str((d or {}).get("question") or "").strip() if isinstance(d, dict) else str(d).strip()
+        if q:
+            got.append({"question": q, "category": str(d.get("category") or cats[0]) if isinstance(d, dict) else cats[0]})
+    if not got and out.get("question"):                 # the old one-question answer
+        got.append({"question": str(out["question"]).strip(), "category": str(out.get("category") or cats[0])})
+    if not got:
         raise WriterError("no question returned")
-    return {"question": q, "category": str(out.get("category") or cats[0])}
+    return got
+
+
+def pick_question(llm, **kw) -> dict:
+    return pick_questions(llm, **kw)[0]
 
 
 # ------------------------------------------------------------------ script
 
-def write_script(llm, *, kind: str, question: str, words_min: int, words_max: int) -> dict:
-    if kind == "long":
+def write_script(llm, *, kind: str, question: str, words_min: int, words_max: int, long_format: str = "list") -> dict:
+    if kind == "long" and long_format == "list":
+        shape = f"""A {words_min // 165}-{words_max // 165} minute narrated LIST video, {words_min}-{words_max} words in total: 6 to 8 items, each
+item its own section. A section's heading is the item's name (2-5 words, used as a YouTube chapter) and it has 7 to 11
+scenes: what the thing is, the surprising part, the evidence or the story behind it, one concrete detail a viewer
+will repeat to someone. Items must be really different from each other, each one well established and checkable.
+Each scene = 1 to 3 sentences of narration (15-40 words) that one drawing can show.
+Order: open on the second strongest item, end on the strongest. The very first scene is the hook: the most surprising
+single fact of the whole list in under 12 seconds, then straight into item one. No introduction section, no
+"number seven", no recap between items; one short bridging line at most. The last section ends on its payoff, then
+one line inviting a comment (a question to the viewer, not "like and subscribe")."""
+        schema = '{"title": "...", "hook": "...", "sections": [{"heading": "...", "scenes": [{"say": "..."}]}]}'
+    elif kind == "long":
         shape = f"""A 8-10 minute narrated video, {words_min}-{words_max} words in total, in 5 to 8 sections.
 Each section has a short heading (2-5 words, used as a YouTube chapter) and 5 to 9 scenes.
 Each scene = 1 to 3 sentences of narration (15-40 words) that one drawing can show. The first scene is the hook
@@ -144,12 +183,12 @@ inviting a comment (a question to the viewer, not "like and subscribe")."""
 Scene 1 is the hook: the question or the surprising answer in under 3 seconds of speech. Build to one clear payoff;
 the last line lands the answer or a twist (no "follow for more")."""
         schema = '{"title": "...", "hook": "...", "sections": [{"heading": "", "scenes": [{"say": "..."}]}]}'
-    prompt = f"""Write the narration for: {question}
+    prompt = f"""{"Write the narration for a list video on: " if kind == "long" and long_format == "list" else "Write the narration for: "}{question}
 
 {shape}
 Title: under 60 characters, curiosity without lying, no clickbait caps, no emoji, no hashtags.
 Return JSON exactly in this shape: {schema}"""
-    out = llm.generate_json(prompt, system=CHANNEL_VOICE, max_tokens=8000)
+    out = llm.generate_json(prompt, system=CHANNEL_VOICE, max_tokens=12000 if kind == "long" else 8000)
     if not out.get("sections"):
         raise WriterError("script has no sections")
     return out

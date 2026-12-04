@@ -103,6 +103,16 @@ def too_close(question: str, used: list[str]) -> str | None:
     return None
 
 
+def first_new(cands: list[dict], used: list[str]) -> dict | None:
+    """The first candidate that repeats nothing already made; the repeats are said in the log."""
+    for c in cands:
+        twin = too_close(c["question"], used)
+        if not twin:
+            return c
+        _say(f"question repeats one already made, next: {c['question']} ~ {twin}")
+    return None
+
+
 def used_questions(rows: list[dict]) -> list[str]:
     out = []
     for r in rows:
@@ -138,7 +148,8 @@ def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work:
         script = writer.Script.from_dict(json.loads(sp.read_text(encoding="utf-8")))
     else:
         lo, hi = cfg.long_words if kind == "long" else cfg.short_words
-        raw = writer.write_script(llm, kind=kind, question=question, words_min=lo, words_max=hi)
+        raw = writer.write_script(llm, kind=kind, question=question, words_min=lo, words_max=hi,
+                                  long_format=cfg.long_format)
         raw = writer.fact_check(llm, raw)
         script = writer.build(kind, question, raw, category)
         _say(f"{kind}: \"{script.title}\" · {script.words} words · {len(script.scenes)} scenes · {raw.get('_fact_fixes', 0)} fact fixes")
@@ -250,16 +261,17 @@ def run(cfg: Config) -> int:
             elif cfg.question and k == 0:
                 q = {"question": cfg.question, "category": "forced"}
             else:
+                q = None
                 for attempt in range(3):
-                    q = writer.pick_question(llm, kind=kind, categories=cats, used=used, seed=f"{today}|{k}|{attempt}"
-                                             if attempt else f"{today}|{k}", fast_model=cfg.sof.fast_model)
-                    twin = too_close(q["question"], used)
-                    if not twin:
+                    cands = writer.pick_questions(llm, kind=kind, categories=cats, used=used, seed=f"{today}|{k}|{attempt}"
+                                                  if attempt else f"{today}|{k}", fast_model=cfg.sof.fast_model,
+                                                  long_format=cfg.long_format)
+                    q = first_new(cands, used)
+                    if q:
                         break
-                    _say(f"question repeats one already made, asking again: {q['question']} ~ {twin}")
-                    used.append(q["question"])
-                else:
-                    raise writer.WriterError("three questions in a row repeat ones already made")
+                    _say(f"all {len(cands)} proposed questions repeat ones already made, asking again")
+                if not q:
+                    raise writer.WriterError("three rounds of questions all repeat ones already made")
             work.mkdir(parents=True, exist_ok=True)
             qp.write_text(json.dumps(q), encoding="utf-8")
             used.append(q["question"])

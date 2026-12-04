@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import dx  # noqa: E402,F401
 from dx import figures, pipeline, scenes, video, writer  # noqa: E402
+from dx.config import Config  # noqa: E402
 
 
 def test_every_pose_and_face_renders(tmp_path):
@@ -111,3 +112,52 @@ def test_a_repeated_question_is_caught():
     assert pipeline.too_close("Why is the sunset red?", used) is None
     assert pipeline.too_close("Why do cats purr?", used) is None
     assert pipeline.too_close("Why do your fingers get wrinkly in the bath?", used) is None
+
+
+class _FakeLLM:
+    def __init__(self, answers):
+        self.answers, self.prompts = list(answers), []
+
+    def generate_json(self, prompt, **kw):
+        self.prompts.append((prompt, kw))
+        return self.answers.pop(0)
+
+
+def test_question_picker_offers_several_and_names_no_ready_made_question():
+    llm = _FakeLLM([{"questions": [{"question": "Why do your ears pop on a plane?", "category": "a"},
+                                   {"question": "Why does ice float?", "category": "b"}, "Why is the sky dark at night?"]}])
+    got = writer.pick_questions(llm, kind="short", categories=["a", "b", "c"], used=["Why do we yawn?"], seed="s")
+    assert [g["question"] for g in got] == ["Why do your ears pop on a plane?", "Why does ice float?", "Why is the sky dark at night?"]
+    prompt = llm.prompts[0][0]
+    assert "Why do we yawn?" in prompt
+    for old in ("goosebumps", "Mariana", "tickle"):
+        assert old not in prompt
+    # the old single answer still works
+    assert writer.pick_questions(_FakeLLM([{"question": "Why X?", "category": "a"}]), kind="short", categories=["a"], used=[], seed="s")[0]["question"] == "Why X?"
+
+
+def test_first_new_skips_repeats():
+    used = ["Why do your ears pop on a plane?", "What would happen if you fell into the Mariana Trench?"]
+    cands = [{"question": "Why do your ears pop when you go up or down a mountain, not just on a plane?", "category": "a"},
+             {"question": "What would happen if you fell into the Mariana Trench?", "category": "a"},
+             {"question": "Why does ice float?", "category": "b"}]
+    assert pipeline.first_new(cands, used)["question"] == "Why does ice float?"
+    assert pipeline.first_new(cands[:2], used) is None
+
+
+def test_long_video_is_a_list_of_twelve_minutes_or_more():
+    cfg = Config()
+    assert cfg.long_format == "list" and cfg.long_words[0] >= 2000
+    llm = _FakeLLM([{"questions": [{"question": "Everyday things invented by accident", "category": "a"}]}])
+    writer.pick_questions(llm, kind="long", categories=["a"], used=[], seed="s", long_format=cfg.long_format)
+    assert "LIST" in llm.prompts[0][0] and "list frames" in llm.prompts[0][0]
+    llm = _FakeLLM([{"sections": [{"heading": "x", "scenes": [{"say": "y"}]}]}])
+    writer.write_script(llm, kind="long", question="Everyday things invented by accident", words_min=2000, words_max=2500, long_format="list")
+    p, kw = llm.prompts[0]
+    assert "6 to 8 items" in p and "2000-2500 words" in p and "12-15 minute" in p and kw["max_tokens"] == 12000
+    llm = _FakeLLM([{"sections": [{"heading": "x", "scenes": [{"say": "y"}]}]}])
+    writer.write_script(llm, kind="long", question="Why?", words_min=1350, words_max=1700, long_format="question")
+    assert "8-10 minute" in llm.prompts[0][0]
+    llm = _FakeLLM([{"sections": [{"heading": "", "scenes": [{"say": "y"}]}]}])
+    writer.write_script(llm, kind="short", question="Why?", words_min=105, words_max=140)
+    assert "YouTube Short" in llm.prompts[0][0] and llm.prompts[0][1]["max_tokens"] == 8000
