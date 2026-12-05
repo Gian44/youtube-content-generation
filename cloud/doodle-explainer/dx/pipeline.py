@@ -171,8 +171,13 @@ def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work:
     pads: list[str] = []
     starts: list[float] = []
     t = 0.0
+    durs = [tts.duration_seconds(mp3) for mp3 in clips]
+    # an unverified channel's upload over 15:00 is abandoned by YouTube: play a slightly long one a little faster
+    squeeze = video.squeeze_factor(sum(durs) + gap * len(durs), cfg.max_long_seconds, cfg.max_squeeze) if kind == "long" else 1.0
+    if squeeze > 1.0:
+        _say(f"narration is {(sum(durs) + gap * len(durs)) / 60:.1f} min, over {cfg.max_long_seconds / 60:.2f}: playing it {squeeze:.3f}x faster")
     for i, (sc, mp3) in enumerate(zip(script.scenes, clips)):
-        length = tts.duration_seconds(mp3) + gap
+        length = (durs[i] + gap) / squeeze
         starts.append(t)
         t += length
         try:
@@ -182,7 +187,7 @@ def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work:
             sc.svg = writer.fallback_svg(kind, i)
             states = scenes.render_scene(sc.svg, work / "frames" / f"{i:03d}b", width=w, height=h, seed=f"{seed}|{i}")
         plan += video.frame_plan(states, length)
-        pads.append(video.pad_audio(mp3, str(work / "tts" / f"pad{i:03d}.wav"), length))
+        pads.append(video.pad_audio(mp3, str(work / "tts" / f"pad{i:03d}.wav"), length, tempo=squeeze))
     frames_list = video.concat_file(plan, str(work / "frames.txt"))
     audio_list = work / "audio.txt"
     audio_list.write_text("ffconcat version 1.0\n" + "".join(f"file '{Path(p).resolve()}'\n" for p in pads), encoding="utf-8")
@@ -278,7 +283,7 @@ def run(cfg: Config) -> int:
             _say(f"── {kind} {k + 1}/{n}: {q['question']} [{q['category']}]")
             script, path, secs, starts = make_one(cfg, llm, kind=kind, question=q["question"], category=q["category"],
                                                    work=work, seed=f"{today}|{kind}|{k}")
-            meta = writer.metadata(llm, script, fast_model=cfg.sof.fast_model)
+            meta = writer.metadata(llm, script, fast_model=cfg.sof.fast_model, long_format=cfg.long_format)
         except Exception as exc:  # noqa: BLE001 — one failed Short must not cost the other
             log.exception("%s %d failed", kind, k + 1)
             _say(f"! {kind} {k + 1} failed: {exc}")

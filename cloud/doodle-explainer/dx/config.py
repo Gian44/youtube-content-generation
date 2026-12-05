@@ -31,7 +31,12 @@ class Config:
     # leaders of the niche post only lists of 12 to 18 min (ThePaintExplainer 42k-2.4M, EverythingProfessor 14k-210k
     # a video), the single-question channel read beside them 3.6k-7.5k. (1350, 1700) + long_format "question"
     # brings the old shape back.
-    long_words: tuple = (2000, 2500)    # ≈ 12-15 min at ~165 wpm with the breaths
+    # 2026-12-05: measured on the first two lists, the voice with its breaths runs at 143-152 wpm, not 165: 2,246
+    # words came out at 15.7 min and YouTube abandoned the upload ("Video is too long": the channel is not
+    # phone-verified, so 15:00 is the limit; run 47423176401). 1,880 words gave 12.4 min.
+    long_words: tuple = (1800, 2100)    # ≈ 12-14.5 min at ~148 wpm with the breaths
+    max_long_seconds: float = 885.0     # hard stop under YouTube's 15:00 for unverified channels (0 = no limit)
+    max_squeeze: float = 1.12           # a longer narration is sped up by at most this much to fit, else the run fails
     long_format: str = "list"           # "list" | "question"
     short_words: tuple = (105, 140)     # ≈ 40-50 s
     batch_long: int = 7                 # scenes per drawing request

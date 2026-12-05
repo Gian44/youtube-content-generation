@@ -40,10 +40,24 @@ def concat_file(plan: list[tuple[str, float]], path: str) -> str:
     return path
 
 
-def pad_audio(mp3: str, out: str, length: float) -> str:
-    _run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"apad=whole_dur={length:.3f}", "-t", f"{length:.3f}",
+def pad_audio(mp3: str, out: str, length: float, *, tempo: float = 1.0) -> str:
+    """The clip padded with silence to ``length`` seconds; ``tempo`` above 1 speeds the speech up first (same pitch)."""
+    af = (f"atempo={tempo:.4f}," if tempo > 1.0005 else "") + f"apad=whole_dur={length:.3f}"
+    _run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", af, "-t", f"{length:.3f}",
           "-ar", "48000", "-ac", "2", out], 600)
     return out
+
+
+def squeeze_factor(total: float, limit: float, most: float) -> float:
+    """How much faster a video of ``total`` seconds must play to end by ``limit`` (1.0 = as it is).
+    Raises when that is more than ``most``: a video YouTube would abandon is not rendered or uploaded."""
+    if not limit or total <= limit:
+        return 1.0
+    f = total / limit
+    if f > most:
+        raise RuntimeError(f"the video would be {total / 60:.1f} min, over the {limit / 60:.2f} min limit even at "
+                           f"{most:.2f}x speed")
+    return f
 
 
 def assemble(*, frames_list: str, audio_list: str, out: str, width: int, height: int, fps: int = 30,

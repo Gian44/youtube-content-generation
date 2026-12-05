@@ -1,6 +1,9 @@
+import subprocess
 import sys
 from datetime import date
 from pathlib import Path
+
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import dx  # noqa: E402,F401
@@ -147,17 +150,47 @@ def test_first_new_skips_repeats():
 
 def test_long_video_is_a_list_of_twelve_minutes_or_more():
     cfg = Config()
-    assert cfg.long_format == "list" and cfg.long_words[0] >= 2000
+    assert cfg.long_format == "list" and cfg.long_words[0] >= 1800 and cfg.long_words[1] <= 2100 and 0 < cfg.max_long_seconds < 900
     llm = _FakeLLM([{"questions": [{"question": "Everyday things invented by accident", "category": "a"}]}])
     writer.pick_questions(llm, kind="long", categories=["a"], used=[], seed="s", long_format=cfg.long_format)
     assert "LIST" in llm.prompts[0][0] and "list frames" in llm.prompts[0][0]
     llm = _FakeLLM([{"sections": [{"heading": "x", "scenes": [{"say": "y"}]}]}])
-    writer.write_script(llm, kind="long", question="Everyday things invented by accident", words_min=2000, words_max=2500, long_format="list")
+    writer.write_script(llm, kind="long", question="Everyday things invented by accident", words_min=1800, words_max=2100, long_format="list")
     p, kw = llm.prompts[0]
-    assert "6 to 8 items" in p and "2000-2500 words" in p and "12-15 minute" in p and kw["max_tokens"] == 12000
+    assert "6 to 8 items" in p and "1800-2100 words" in p and "12-14 minute" in p and kw["max_tokens"] == 12000
     llm = _FakeLLM([{"sections": [{"heading": "x", "scenes": [{"say": "y"}]}]}])
     writer.write_script(llm, kind="long", question="Why?", words_min=1350, words_max=1700, long_format="question")
     assert "8-10 minute" in llm.prompts[0][0]
     llm = _FakeLLM([{"sections": [{"heading": "", "scenes": [{"say": "y"}]}]}])
     writer.write_script(llm, kind="short", question="Why?", words_min=105, words_max=140)
     assert "YouTube Short" in llm.prompts[0][0] and llm.prompts[0][1]["max_tokens"] == 8000
+
+
+def test_a_list_video_is_titled_as_the_list():
+    sc = [writer.Scene(say="x", section=k) for k in range(6)]
+    script = writer.Script(kind="long", question="What-if scenarios with surprisingly solid answers", title="What If You Dug a Tunnel Through the Earth?",
+                           hook="h", scenes=sc, sections=["A tunnel through Earth", "No Moon", "Earth stops", "Everyone jumps", "Oceans vanish", "The Sun goes out"])
+    llm = _FakeLLM([{"title": "t", "description": "d", "tags": []}])
+    writer.metadata(llm, script, long_format="list")
+    p = llm.prompts[0][0]
+    assert "LIST video" in p and "What-if scenarios" in p and "No Moon; Earth stops" in p and "never\none item alone" in p
+    llm = _FakeLLM([{"title": "t", "description": "d", "tags": []}])
+    short = writer.Script(kind="short", question="Why?", title="Why?", hook="h", scenes=sc[:4], sections=[""])
+    writer.metadata(llm, short)
+    assert "LIST" not in llm.prompts[0][0]
+
+
+def test_a_long_video_never_goes_over_the_fifteen_minute_upload_limit(tmp_path):
+    # 2026-12-04, run 47423176401: 2,246 words came out at 15.7 min and YouTube abandoned the upload
+    assert video.squeeze_factor(743.0, 885.0, 1.12) == 1.0
+    f = video.squeeze_factor(942.0, 885.0, 1.12)
+    assert 1.06 < f < 1.07 and 942.0 / f <= 885.0 + 1e-6
+    with pytest.raises(RuntimeError):
+        video.squeeze_factor(1100.0, 885.0, 1.12)
+    assert video.squeeze_factor(5000.0, 0, 1.12) == 1.0
+    src = tmp_path / "a.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=frequency=220:duration=4", str(src)], check=True)
+    out = video.pad_audio(str(src), str(tmp_path / "p.wav"), 4.35 / 1.1, tempo=1.1)
+    got = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
+                               capture_output=True, text=True).stdout)
+    assert abs(got - 4.35 / 1.1) < 0.02

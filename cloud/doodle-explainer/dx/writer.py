@@ -161,7 +161,7 @@ def pick_question(llm, **kw) -> dict:
 
 def write_script(llm, *, kind: str, question: str, words_min: int, words_max: int, long_format: str = "list") -> dict:
     if kind == "long" and long_format == "list":
-        shape = f"""A {words_min // 165}-{words_max // 165} minute narrated LIST video, {words_min}-{words_max} words in total: 6 to 8 items, each
+        shape = f"""A {words_min // 150}-{words_max // 150} minute narrated LIST video, {words_min}-{words_max} words in total: 6 to 8 items, each
 item its own section. A section's heading is the item's name (2-5 words, used as a YouTube chapter) and it has 7 to 11
 scenes: what the thing is, the surprising part, the evidence or the story behind it, one concrete detail a viewer
 will repeat to someone. Items must be really different from each other, each one well established and checkable.
@@ -186,7 +186,7 @@ the last line lands the answer or a twist (no "follow for more")."""
     prompt = f"""{"Write the narration for a list video on: " if kind == "long" and long_format == "list" else "Write the narration for: "}{question}
 
 {shape}
-Title: under 60 characters, curiosity without lying, no clickbait caps, no emoji, no hashtags.
+Title: under 60 characters, curiosity without lying, no clickbait caps, no emoji, no hashtags.{" It names the whole list, never one item alone." if kind == "long" and long_format == "list" else ""}
 Return JSON exactly in this shape: {schema}"""
     out = llm.generate_json(prompt, system=CHANNEL_VOICE, max_tokens=12000 if kind == "long" else 8000)
     if not out.get("sections"):
@@ -297,10 +297,18 @@ Return JSON: {{"svg": "..."}}"""
 
 # ------------------------------------------------------------------ metadata
 
-def metadata(llm, script: Script, *, fast_model: str | None = None) -> dict:
+def metadata(llm, script: Script, *, fast_model: str | None = None, long_format: str = "list") -> dict:
     text = " ".join(s.say for s in script.scenes)[:3500]
+    heads = [h for h in script.sections if h]
+    is_list = script.kind == "long" and long_format == "list" and len(heads) >= 4
+    # the first list video (2026-12-04, 7BKi6-gIqzM) was titled after its first item alone
+    about = (f"""This is a LIST video. The list: {script.question}
+Its {len(heads)} items: {"; ".join(heads)}
+The title must name the whole list (what kind of things they are and what is surprising about all of them), never
+one item alone; it may carry the count.
+""" if is_list else "")
     prompt = f"""Write YouTube metadata for this {"video" if script.kind == "long" else "Short"}.
-Title idea: {script.title}
+{about}Title idea: {script.title}
 Narration: {text}
 
 Return JSON: {{"title": "under 60 chars, curiosity, no clickbait caps, no emoji",
