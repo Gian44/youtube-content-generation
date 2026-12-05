@@ -73,7 +73,7 @@ class Config:
         for name in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
             if os.environ.get(f"{name}_SYLUSNIX"):
                 os.environ[name] = os.environ[f"{name}_SYLUSNIX"]
-        cfg.eleven_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+        cfg.eleven_key = os.environ.get("ELEVENLABS_API_KEY", "").strip().lstrip("\ufeff")
         if os.environ.get("DX_ELEVEN_SHORTS", "").lower() in ("0", "false", "no"):
             cfg.eleven_shorts = False
         cfg.sof = SofConfig.from_env(minutes=150, skip_upload=cfg.skip_upload, work_dir=cfg.work_dir)

@@ -177,6 +177,7 @@ def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work:
     if not clips:
         clips = tts.speak(texts, str(work / "tts"), cfg.sof, short=(kind == "short"))
         cfg.voice_used = tts.voice_label(cfg.sof)
+    (work / "tts").mkdir(parents=True, exist_ok=True)       # the padded clips go here whichever voice spoke
     gap = cfg.gap_long if kind == "long" else cfg.gap_short
     plan: list[tuple[str, float]] = []
     pads: list[str] = []
