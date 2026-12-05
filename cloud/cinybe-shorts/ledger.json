@@ -1584,5 +1584,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47395986634"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "video",
+    "film": "Cyrano de Bergerac",
+    "year": 1950,
+    "theme": "Public domain classics",
+    "topic": "Cyrano de Bergerac (1950)",
+    "video_id": "eSKFTyEeZv0",
+    "title": "Poet With a Giant Nose Writes Love Letters for a Rival and Loses the Woman Forever",
+    "privacy": "public",
+    "uploaded_at": "2026-12-05T10:08:44+00:00",
+    "duration_seconds": 766,
+    "words": 2791,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 905,
+    "plot_reference": true,
+    "beats": 98,
+    "shots": 308,
+    "film_file": "archive.org/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "ozbfgRsfmPo",
+        "title": "He Mocks a Man's Nose, and the Reply Starts a Duel #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-05T11:08:44Z",
+        "act_index": 1
+      },
+      {
+        "video_id": "YGfcIE-osKg",
+        "title": "A Tongue-Tied Soldier Borrows a Poet's Words to Win Her #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-06T11:08:44Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "joYwRN9SboA",
+        "title": "A Dying Man Reads a Letter in the Dark and She Finally Knows #Shorts",
+        "seconds": 30,
+        "publish_at": "2026-12-07T11:08:44Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 1,
+        "after": 0,
+        "rewritten": 1
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47505877425"
   }
 ]
