@@ -504,5 +504,28 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47428715213"
+  },
+  {
+    "date": "2026-12-05",
+    "at": "2026-12-05T04:10:00Z",
+    "kind": "short",
+    "topic": "Why a Venus day is longer than its year",
+    "video_id": "qdOF4R5St4Q",
+    "videos": [
+      {
+        "video_id": "qdOF4R5St4Q",
+        "title": "Why a Venus day is longer than its year",
+        "question": "Why is a day on Venus longer than its year?",
+        "category": "space and planets in human terms",
+        "words": 113,
+        "scenes": 8,
+        "seconds": 45,
+        "publish_at": null
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {},
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47476002639",
+    "note": "smoke run approved by Gian and made public by hand (first ElevenLabs Charlie Short)"
   }
 ]
