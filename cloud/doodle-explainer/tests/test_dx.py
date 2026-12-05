@@ -194,3 +194,63 @@ def test_a_long_video_never_goes_over_the_fifteen_minute_upload_limit(tmp_path):
     got = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
                                capture_output=True, text=True).stdout)
     assert abs(got - 4.35 / 1.1) < 0.02
+
+
+# --- ElevenLabs Shorts voice (2026-12-05) -------------------------------------------------------------------
+
+class _Resp:
+    def __init__(self, status=200, js=None, content=b""):
+        self.status_code, self._js, self.content, self.text = status, js, content, ""
+
+    def json(self):
+        return self._js
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise RuntimeError(self.status_code)
+
+
+class _Client:
+    def __init__(self, left, fail_at=None):
+        self.left, self.fail_at, self.posts = left, fail_at, []
+
+    def get(self, url, **kw):
+        return _Resp(js={"character_limit": 60000, "character_count": 60000 - self.left})
+
+    def post(self, url, **kw):
+        self.posts.append(kw["json"])
+        if self.fail_at is not None and len(self.posts) > self.fail_at:
+            return _Resp(status=401)
+        return _Resp(content=b"ID3fake")
+
+
+def _eleven(tmp_path, client, floor=1000):
+    from dx import eleven
+    return eleven.synthesize(["One two.", "Three four.", "Five."], str(tmp_path / "e"), key="k", voice_id="v",
+                             model="m", settings={"speed": 1.0}, floor=floor, client=client)
+
+
+def test_eleven_speaks_every_scene_with_context(tmp_path):
+    c = _Client(left=50000)
+    paths, note = _eleven(tmp_path, c)
+    assert paths and len(paths) == 3 and all(Path(p).read_bytes() == b"ID3fake" for p in paths)
+    assert c.posts[1]["previous_text"] == "One two." and c.posts[1]["next_text"] == "Five."
+    assert "next_text" not in c.posts[2]
+
+
+def test_eleven_respects_the_floor(tmp_path):
+    c = _Client(left=1010)
+    paths, note = _eleven(tmp_path, c, floor=1000)
+    assert paths is None and "floor" in note and not c.posts
+
+
+def test_eleven_failure_leaves_no_half_voice(tmp_path):
+    c = _Client(left=50000, fail_at=1)
+    paths, note = _eleven(tmp_path, c)
+    assert paths is None and not list((tmp_path / "e").glob("*.mp3"))
+
+
+def test_eleven_without_key_falls_back(tmp_path):
+    from dx import eleven
+    paths, note = eleven.synthesize(["a"], str(tmp_path), key="", voice_id="v", model="m", settings={}, floor=0)
+    assert paths is None and "ELEVENLABS_API_KEY" in note

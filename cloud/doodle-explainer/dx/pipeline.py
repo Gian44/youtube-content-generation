@@ -17,7 +17,7 @@ from pathlib import Path
 import yaml
 from sof import ledger, tts, upload
 
-from dx import scenes, video, writer
+from dx import eleven, scenes, video, writer
 from dx.config import BRAND, Config
 
 log = logging.getLogger("dx.pipeline")
@@ -165,7 +165,18 @@ def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work:
         sp.write_text(writer.dump(script), encoding="utf-8")
 
     # voice: one clip per scene, so each drawing lasts exactly as long as its words
-    clips = tts.speak([sc.say for sc in script.scenes], str(work / "tts"), cfg.sof, short=(kind == "short"))
+    texts = [sc.say for sc in script.scenes]
+    clips, pre = None, tts.post_filter(cfg.sof)
+    if kind == "short" and cfg.eleven_shorts:
+        clips, note = eleven.synthesize(texts, str(work / "tts_eleven"), key=cfg.eleven_key, voice_id=cfg.eleven_voice_id,
+                                        model=cfg.eleven_model, settings=cfg.eleven_settings, floor=cfg.eleven_floor)
+        if clips:
+            pre = ""
+            cfg.voice_used = f"elevenlabs charlie ({cfg.eleven_model})"
+        _say(("voice: ElevenLabs Charlie · " if clips else "voice: Kokoro (ElevenLabs skipped: ") + note + ("" if clips else ")"))
+    if not clips:
+        clips = tts.speak(texts, str(work / "tts"), cfg.sof, short=(kind == "short"))
+        cfg.voice_used = tts.voice_label(cfg.sof)
     gap = cfg.gap_long if kind == "long" else cfg.gap_short
     plan: list[tuple[str, float]] = []
     pads: list[str] = []
@@ -194,7 +205,7 @@ def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work:
     out = work / ("video.mp4" if kind == "long" else "short.mp4")
     if not out.exists():
         video.assemble(frames_list=frames_list, audio_list=str(audio_list), out=str(out), width=w, height=h,
-                       loudness=-16.0 if kind == "long" else -14.0, pre_filter=tts.post_filter(cfg.sof))
+                       loudness=-16.0 if kind == "long" else -14.0, pre_filter=pre)
     _say(f"rendered {out.name}: {t / 60:.1f} min" if kind == "long" else f"rendered {out.name}: {t:.0f} s")
     return script, str(out), t, starts
 
@@ -323,7 +334,7 @@ def run(cfg: Config) -> int:
     if not entries:
         return EXIT_FAIL
     entry = {"date": str(today), "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "kind": kind, "topic": " / ".join(e["title"] for e in entries),
-             "video_id": entries[0]["video_id"], "videos": entries, "voice": tts.voice_label(cfg.sof),
+             "video_id": entries[0]["video_id"], "videos": entries, "voice": getattr(cfg, "voice_used", "") or tts.voice_label(cfg.sof),
              "llm_calls": dict(getattr(llm, "stats", {}) or {}), "run_url": _run_url()}
     if cfg.smoke:
         _say(f"smoke run: {len(entries)} unlisted; ledger not written")

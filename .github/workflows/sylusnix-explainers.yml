@@ -113,6 +113,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}   # Shorts voice (Charlie); shared key, guarded by a credit floor
           YT_CLIENT_ID_SYLUSNIX: ${{ secrets.YT_CLIENT_ID_SYLUSNIX }}
           YT_CLIENT_SECRET_SYLUSNIX: ${{ secrets.YT_CLIENT_SECRET_SYLUSNIX }}
           YT_REFRESH_TOKEN_SYLUSNIX: ${{ secrets.YT_REFRESH_TOKEN_SYLUSNIX }}

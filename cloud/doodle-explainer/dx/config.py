@@ -50,6 +50,17 @@ class Config:
     speed_short: float = 1.05
     gap_long: float = 0.35              # breath after each scene
     gap_short: float = 0.12
+    # Gian 2026-12-05: the Shorts in ElevenLabs "Charlie" (deep, confident, energetic, Australian) on the expressive
+    # model; the long videos stay on Kokoro. The key is shared (Starter plan, no overage billing): a Short uses it
+    # only when the account keeps eleven_floor credits afterwards, else the whole Short is Kokoro.
+    eleven_shorts: bool = True
+    eleven_voice_id: str = "IKne3meq5aSn9XLyUdCD"     # Charlie
+    eleven_model: str = "eleven_multilingual_v2"
+    eleven_floor: int = 26000
+    eleven_settings: dict = field(default_factory=lambda: {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3,
+                                                           "use_speaker_boost": True, "speed": 1.05})
+    eleven_key: str = ""
+    voice_used: str = ""                 # what actually spoke the last video (for the ledger)
     upload_check_seconds: int = 240
     sof: SofConfig = field(default_factory=SofConfig)
 
@@ -62,6 +73,9 @@ class Config:
         for name in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
             if os.environ.get(f"{name}_SYLUSNIX"):
                 os.environ[name] = os.environ[f"{name}_SYLUSNIX"]
+        cfg.eleven_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+        if os.environ.get("DX_ELEVEN_SHORTS", "").lower() in ("0", "false", "no"):
+            cfg.eleven_shorts = False
         cfg.sof = SofConfig.from_env(minutes=150, skip_upload=cfg.skip_upload, work_dir=cfg.work_dir)
         cfg.sof.tts_backend = "kokoro"
         cfg.sof.kokoro_voice = cfg.voice
