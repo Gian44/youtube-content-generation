@@ -3621,5 +3621,88 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×7,gemini-3.8-flash-lite-tts×7)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47384255119"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Gray Wolf",
+    "category": "nature & animals",
+    "wiki_title": "Wolf",
+    "video_id": "XgI4PnrB83E",
+    "title": "Gray Wolf: Where Gray Wolves Live Across Two Continents | Fall Asleep to 2 Hours of Nature Facts",
+    "privacy": "public",
+    "publish_at": "2026-12-06T01:30:00Z",
+    "duration_seconds": 6583,
+    "words": 18869,
+    "images": 150,
+    "image_sources": {
+      "commons": 150,
+      "nasa": 0,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "day",
+    "title_variant": 2,
+    "timeline": {
+      "slots": 330,
+      "thing_slots": 151,
+      "cue_slots": 93,
+      "things_shown": 42,
+      "distinct_photos": 275,
+      "lag_median": 4.72,
+      "footage_slots": 94,
+      "footage_clips": 48
+    },
+    "short": {
+      "video_id": "QEOJO83yjbI",
+      "title": "Why Wolves and Coyotes Can Have Fertile Young #Shorts",
+      "seconds": 32.3,
+      "publish_at": "2026-12-06T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "QEOJO83yjbI",
+        "title": "Why Wolves and Coyotes Can Have Fertile Young #Shorts",
+        "seconds": 32.3,
+        "publish_at": "2026-12-06T02:30:00Z"
+      },
+      {
+        "video_id": "gvowsjZnAh0",
+        "title": "How Wolves Read Scent From Ground and Air #Shorts",
+        "seconds": 31.0,
+        "publish_at": "2026-12-06T10:30:00Z"
+      },
+      {
+        "video_id": "dBWNb8jBgX8",
+        "title": "Wolf Packs Are Built Around One Mated Pair #Shorts",
+        "seconds": 27.7,
+        "publish_at": "2026-12-06T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 58,
+      "after": 12,
+      "paragraphs": 269,
+      "rewritten": 41,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 10,
+        "robotic_rhythm": 1,
+        "metadiscourse": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 93,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 200,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×5)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47525304009"
   }
 ]
