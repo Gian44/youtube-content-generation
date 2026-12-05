@@ -1853,5 +1853,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47358400134"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "shorts",
+    "topic": "3 shorts: would_you_rather, guess_the_game, pick_one",
+    "video_id": "vg2-VzcuOsc",
+    "stories": [
+      {
+        "video_id": "vg2-VzcuOsc",
+        "title": "Roblox Would You Rather: Avatar Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather wear giant bunny ears that wiggle when you walk, or wear sneakers that leave rainbow footprints everywhere?",
+        "words": 95,
+        "seconds": 42,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_019.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "zhEjOrElU20",
+        "title": "Guess the Roblox Game Before the Timer #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Lumber Tycoon 2",
+          "Welcome to Bloxburg",
+          "Blox Fruits"
+        ],
+        "words": 90,
+        "seconds": 37,
+        "publish_at": "2026-12-05T18:55:12Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_047.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "ssW8S1ry-HA",
+        "title": "Roblox Pick One: Cosmic Hatch Party #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick an egg: one, two, or three.",
+        "words": 62,
+        "seconds": 28,
+        "publish_at": "2026-12-06T02:55:12Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_032.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47511371088"
   }
 ]
