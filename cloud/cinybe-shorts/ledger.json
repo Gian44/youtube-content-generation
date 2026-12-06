@@ -1650,5 +1650,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47505877425"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "video",
+    "film": "Made for Each Other",
+    "year": 1939,
+    "theme": "Public domain classics",
+    "topic": "Made for Each Other (1939)",
+    "video_id": "si-Zp9-m7M0",
+    "title": "Meek Lawyer Marries a Stranger Within Hours, Then Risks Everything to Save His Sick Baby",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T09:47:56+00:00",
+    "duration_seconds": 595,
+    "words": 2267,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 808,
+    "plot_reference": true,
+    "beats": 97,
+    "shots": 244,
+    "film_file": "archive.org/made_for_each_other_film/made_for_each_other.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "7mQnfVYuC8U",
+        "title": "He Rehearsed All Night to Demand a Raise and Got a Pay Cut #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-06T10:47:56Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "kVUd2o1Xit8",
+        "title": "A Phone Call at Night, a Dying Baby, and One Last Hope #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-07T10:47:56Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "z2w1wg9RVoI",
+        "title": "Months After Nearly Losing His Baby, He Finally Stands Up to His Bosses #Shorts",
+        "seconds": 30,
+        "publish_at": "2026-12-08T10:47:56Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 4,
+        "after": 1,
+        "rewritten": 3
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47633155712"
   }
 ]
