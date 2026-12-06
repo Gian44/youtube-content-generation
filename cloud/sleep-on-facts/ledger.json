@@ -3787,5 +3787,22 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×7,gemini-3.8-flash-lite-tts×6)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47656575315"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "marathon",
+    "topic": "Marathon: Halley's Comet, Hubble Space Telescope, Orion Nebula",
+    "category": "space & astronomy",
+    "video_id": "cWiOhj5Wc60",
+    "title": "6 Hours of Space Facts to Fall Asleep To | Halley's Comet, Hubble Space Telescope & Orion Nebula",
+    "privacy": "public",
+    "publish_at": "2026-12-07T00:30:00Z",
+    "duration_seconds": 21495,
+    "segments": [
+      "j4CjaOAfcYU",
+      "Be-_t5D7O18",
+      "7R-LNeJe-VA"
+    ],
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47698677154"
   }
 ]
