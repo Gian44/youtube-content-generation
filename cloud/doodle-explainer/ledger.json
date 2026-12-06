@@ -527,5 +527,41 @@
     "llm_calls": {},
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47476002639",
     "note": "smoke run approved by Gian and made public by hand (first ElevenLabs Charlie Short)"
+  },
+  {
+    "date": "2026-12-06",
+    "at": "2026-12-06T02:29:32Z",
+    "kind": "short",
+    "topic": "Could Saturn Actually Float in a Bathtub? / Can You Really See the Great Wall from Space?",
+    "video_id": "YE6Lq1NQu9o",
+    "videos": [
+      {
+        "video_id": "YE6Lq1NQu9o",
+        "title": "Could Saturn Actually Float in a Bathtub?",
+        "question": "Could Saturn float in a bathtub?",
+        "category": "space and planets in human terms",
+        "words": 128,
+        "scenes": 8,
+        "seconds": 49,
+        "publish_at": null
+      },
+      {
+        "video_id": "onaOw3p4rqk",
+        "title": "Can You Really See the Great Wall from Space?",
+        "question": "Can you see the Great Wall of China from space?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 130,
+        "scenes": 8,
+        "seconds": 53,
+        "publish_at": "2026-12-06T10:29:32Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47598313312"
   }
 ]
