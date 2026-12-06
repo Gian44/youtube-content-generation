@@ -3704,5 +3704,88 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×5)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47525304009"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Orion Nebula",
+    "category": "space & astronomy",
+    "wiki_title": "Orion Nebula",
+    "video_id": "7R-LNeJe-VA",
+    "title": "How Stars Form Inside the Orion Nebula | Space Facts for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-12-07T01:30:00Z",
+    "duration_seconds": 6653,
+    "words": 18646,
+    "images": 150,
+    "image_sources": {
+      "commons": 142,
+      "nasa": 8,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "parts",
+    "title_variant": 3,
+    "timeline": {
+      "slots": 333,
+      "thing_slots": 164,
+      "cue_slots": 111,
+      "things_shown": 41,
+      "distinct_photos": 248,
+      "lag_median": 4.35,
+      "footage_slots": 61,
+      "footage_clips": 21
+    },
+    "short": {
+      "video_id": "ZR_fa_-hkSA",
+      "title": "How Orion's Young Stars Grow Planet-Forming Disks #Shorts",
+      "seconds": 31.3,
+      "publish_at": "2026-12-07T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "ZR_fa_-hkSA",
+        "title": "How Orion's Young Stars Grow Planet-Forming Disks #Shorts",
+        "seconds": 31.3,
+        "publish_at": "2026-12-07T02:30:00Z"
+      },
+      {
+        "video_id": "aSL1kTZ82bQ",
+        "title": "A Surprising Fact About Orion Nebula #Shorts",
+        "seconds": 28.6,
+        "publish_at": "2026-12-07T10:30:00Z"
+      },
+      {
+        "video_id": "ED1BRlS3Y9M",
+        "title": "Why Dust Lanes Cut Dark Bands Through Orion's Glow #Shorts",
+        "seconds": 25.5,
+        "publish_at": "2026-12-07T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 39,
+      "after": 7,
+      "paragraphs": 258,
+      "rewritten": 28,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 5,
+        "empty_phrase": 1,
+        "summary_ending": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 86,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 202,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×7,gemini-3.8-flash-lite-tts×6)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47656575315"
   }
 ]
