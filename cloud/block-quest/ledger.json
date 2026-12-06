@@ -1921,5 +1921,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47511371088"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, would_you_rather, pick_one",
+    "video_id": "zDKQ_bK13_M",
+    "stories": [
+      {
+        "video_id": "zDKQ_bK13_M",
+        "title": "Only Real Roblox Players Get All 3 #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Brookhaven RP",
+          "Jailbreak",
+          "Theme Park Tycoon 2"
+        ],
+        "words": 94,
+        "seconds": 40,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_023.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "Gh0eonu5aR0",
+        "title": "Roblox Would You Rather: Server Showdown Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather join a server where every floor is a giant piano, or join a server where every wall is a climbing slide?",
+        "words": 102,
+        "seconds": 43,
+        "publish_at": "2026-12-06T18:33:46Z",
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_015.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      },
+      {
+        "video_id": "OhaawhVAM04",
+        "title": "Roblox Pick One: Bubbly Gift Mix #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a gift box: one, two, or three.",
+        "words": 65,
+        "seconds": 30,
+        "publish_at": "2026-12-07T02:33:46Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_044.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47638692062"
   }
 ]
