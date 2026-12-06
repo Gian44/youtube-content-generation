@@ -563,5 +563,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47598313312"
+  },
+  {
+    "date": "2026-12-06",
+    "at": "2026-12-06T16:22:13Z",
+    "kind": "long",
+    "topic": "Seven Animals That Broke Rules Science Called Impossible",
+    "video_id": "fSv45SpWJ3g",
+    "videos": [
+      {
+        "video_id": "fSv45SpWJ3g",
+        "title": "Seven Animals That Broke Rules Science Called Impossible",
+        "question": "Animals that broke rules scientists swore were impossible",
+        "category": "animals that break the rules",
+        "words": 1941,
+        "scenes": 64,
+        "seconds": 780,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 15,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47672374159"
   }
 ]
