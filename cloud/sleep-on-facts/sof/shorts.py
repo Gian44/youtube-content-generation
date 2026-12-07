@@ -101,7 +101,10 @@ CTA_LINES = (CTA_LINE,
              "There is a long version of this on the channel, made for falling asleep to.",
              "The long, slow version is on the channel, for when you want to drift off.")
 FALLBACK_TITLES = ("One Strange Fact About {s}", "A Surprising Fact About {s}", "An Odd Detail About {s}")
-HOOK_BANNED = re.compile(r"[!?#@\"“”]|\b(shocking|secrets?|insane|unbelievable|incredible|mind|blow\w*|you won't)\b", re.I)
+# 2026-12-07: "blow" and "mind" alone are ordinary words ("How Starlight Will Blow Orion's Gas Away" was thrown
+# away for a fallback title); only the hype phrase is banned.
+HOOK_BANNED = re.compile(r"[!?#@\"“”]|\b(shocking|secrets?|insane|unbelievable|incredible|mind[- ]?blow\w*|"
+                         r"blow\w*[- ](?:your|my|the)[- ]mind|you won't)\b", re.I)
 _SENT = re.compile(r"(?<=[.!?])\s+")
 STYLE_BLOCK = noslop.style_block("sleep", voice=False)      # the Shorts narrator is brighter; the rules are the same
 
@@ -147,6 +150,9 @@ def clean_narration(text: str, *, max_words: int) -> str:
 def clean_hook_title(title: str, topic: str, *, fallback: int = 0) -> str:
     t = re.sub(r"\s+", " ", seo._clean(title)).strip(" .,:;-–—")
     if not 3 <= len(t.split()) <= 9 or len(t) > 60 or HOOK_BANNED.search(t):
+        hit = HOOK_BANNED.search(t)
+        log.warning("short title %r rejected (%s); using a fallback title", t,
+                    f"banned: {hit.group(0)!r}" if hit else f"{len(t.split())} words, {len(t)} characters")
         return FALLBACK_TITLES[fallback % len(FALLBACK_TITLES)].format(s=seo.subject_phrase(topic))
     return t
 

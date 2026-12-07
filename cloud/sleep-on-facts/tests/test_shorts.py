@@ -410,3 +410,19 @@ def test_build_video_draws_no_title_band_by_default(tmp_path, monkeypatch):
     shorts.build_video(photos=["a.jpg"], narration="One fact.", audio="a.wav", work=tmp_path, title="A Hook", brand="B",
                        width=1080, height=1920, fps=30, title_band=True)
     assert "title.png" in " ".join(seen["cmd"])
+
+
+def test_blow_and_mind_are_ordinary_words_in_a_title_and_only_the_hype_phrase_is_banned(caplog):
+    from sof import seo
+    # 2026-12-06: the Orion Nebula Short about starlight driving the gas away went out as a fallback title.
+    for ok in ("How Starlight Will Blow Orion's Gas Away", "Why Trade Winds Blow Toward the Equator",
+               "How the Sleeping Mind Sorts the Day"):
+        assert shorts.clean_hook_title(ok, "Orion Nebula") == ok
+        assert seo.clean_hook(ok) == ok
+    with caplog.at_level("WARNING", logger="sof.shorts"):
+        for hype in ("Mind-Blowing Facts About the Orion Nebula", "This Nebula Will Blow Your Mind Tonight",
+                     "Mindblowing Size of the Orion Nebula"):
+            assert shorts.clean_hook_title(hype, "Orion Nebula") in [t.format(s=seo.subject_phrase("Orion Nebula"))
+                                                                      for t in shorts.FALLBACK_TITLES]
+            assert seo.clean_hook(hype) == ""
+    assert "rejected (banned:" in caplog.text

@@ -74,7 +74,7 @@ def hours_label(hours: float | int) -> str:
 
 
 _HOOK_BANNED = re.compile(r"[!#@\"“”]|\?(?=.)|\b(shocking|secrets?|insane|unbelievable|incredible|you|your|must|best|worst|"
-                          r"top|ultimate|mind|blow\w*|amazing|scar(?:y|ier|iest)|terrif\w*|horrif\w*|disturbing|creepy|"
+                          r"top|ultimate|mind[- ]?blow\w*|blow\w*[- ](?:your|my|the)[- ]mind|amazing|scar(?:y|ier|iest)|terrif\w*|horrif\w*|disturbing|creepy|"
                           r"deadl\w*|dangerous|nightmare\w*|evil|killer\w*|exposed|truth)\b", re.I)
 _ARTICLE_NOUNS = re.compile(r"\b(reef|rainforest|forest|civili[sz]ation|engine|river|desert|ocean|sea|mountains|valley|canyon|"
                             r"islands|wall|pyramids|alps|andes|himalayas|sahara|nile|amazon|arctic|antarctic|moon|sun|"
