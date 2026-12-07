@@ -589,5 +589,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47672374159"
+  },
+  {
+    "date": "2026-12-07",
+    "at": "2026-12-07T02:43:17Z",
+    "kind": "short",
+    "topic": "Does lightning really never strike twice? / If the Sun vanished, you'd have 8 minutes",
+    "video_id": "FXGk6KKov20",
+    "videos": [
+      {
+        "video_id": "FXGk6KKov20",
+        "title": "Does lightning really never strike twice?",
+        "question": "Does lightning really never strike the same place twice?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 119,
+        "scenes": 8,
+        "seconds": 50,
+        "publish_at": null
+      },
+      {
+        "video_id": "WWCX8Rg_83c",
+        "title": "If the Sun vanished, you'd have 8 minutes",
+        "question": "What would happen if the Sun vanished tomorrow?",
+        "category": "what would happen if... (physics and survival thought experiments)",
+        "words": 119,
+        "scenes": 8,
+        "seconds": 43,
+        "publish_at": "2026-12-07T10:43:17Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47737275098"
   }
 ]
