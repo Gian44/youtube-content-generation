@@ -1716,5 +1716,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47633155712"
+  },
+  {
+    "date": "2026-12-07",
+    "kind": "video",
+    "film": "Santa Claus Conquers the Martians",
+    "year": 1964,
+    "theme": "Public domain classics",
+    "topic": "Santa Claus Conquers the Martians (1964)",
+    "video_id": "O_bN-tbPgNE",
+    "title": "Martian Leader Kidnaps Christmas's Jolly Gift Giver to Cure His Children's Misery But One Man Wants",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T10:53:35+00:00",
+    "duration_seconds": 697,
+    "words": 2539,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 581,
+    "plot_reference": true,
+    "beats": 107,
+    "shots": 284,
+    "film_file": "archive.org/SantaClausConquerstheMartians1964/SantaClausConquerstheMartians1964.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "AZB68Q89G9M",
+        "title": "Martians Freeze Santa's Workshop and Steal Him Before Christmas #Shorts",
+        "seconds": 29,
+        "publish_at": "2026-12-07T11:53:35Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "8lh6vDlZIIU",
+        "title": "Martian Hardliner Tries to Ship the Jolly Gift Giver and Two Kids Away #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-08T11:53:35Z",
+        "act_index": 8
+      },
+      {
+        "video_id": "N9GtvSIYNzY",
+        "title": "Martian Kidnaps the Wrong Gift Giver and Demands Mars Destroy Christmas #Shorts",
+        "seconds": 32,
+        "publish_at": "2026-12-09T11:53:35Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 3,
+        "after": 0,
+        "rewritten": 3
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47800774539"
   }
 ]
