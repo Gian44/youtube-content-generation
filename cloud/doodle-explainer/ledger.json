@@ -625,5 +625,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47737275098"
+  },
+  {
+    "date": "2026-12-07",
+    "at": "2026-12-07T23:07:39Z",
+    "kind": "short",
+    "topic": "Bulls Don't Hate Red. Movement Sets Them Off. / Could a Penny Dropped From the Empire State Building Kill?",
+    "video_id": "qFPKjvvBpnA",
+    "videos": [
+      {
+        "video_id": "qFPKjvvBpnA",
+        "title": "Bulls Don't Hate Red. Movement Sets Them Off.",
+        "question": "Why do bulls charge at red capes?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 128,
+        "scenes": 8,
+        "seconds": 47,
+        "publish_at": null
+      },
+      {
+        "video_id": "uxqRbJEVf8c",
+        "title": "Could a Penny Dropped From the Empire State Building Kill?",
+        "question": "What would happen if you dropped a penny off the Empire State Building?",
+        "category": "What-if scenarios with surprisingly solid answers",
+        "words": 131,
+        "scenes": 9,
+        "seconds": 47,
+        "publish_at": "2026-12-08T07:07:39Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47940806478"
   }
 ]
