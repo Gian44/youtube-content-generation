@@ -661,5 +661,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47940806478"
+  },
+  {
+    "date": "2026-12-08",
+    "at": "2026-12-08T06:26:40Z",
+    "kind": "long",
+    "topic": "Six Ancient Habits That Were Smarter Than They Looked",
+    "video_id": "sG6R35m51R0",
+    "videos": [
+      {
+        "video_id": "sG6R35m51R0",
+        "title": "Six Ancient Habits That Were Smarter Than They Looked",
+        "question": "Ancient habits that were smarter than they looked",
+        "category": "ancient people and how they actually lived",
+        "words": 1860,
+        "scenes": 59,
+        "seconds": 747,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 14,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48002106673"
   }
 ]
