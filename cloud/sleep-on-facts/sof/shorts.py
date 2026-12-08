@@ -147,9 +147,13 @@ def clean_narration(text: str, *, max_words: int) -> str:
     return " ".join(out)
 
 
+HOOK_TITLE_MAX_WORDS = 12
+
+
 def clean_hook_title(title: str, topic: str, *, fallback: int = 0) -> str:
     t = re.sub(r"\s+", " ", seo._clean(title)).strip(" .,:;-–—")
-    if not 3 <= len(t.split()) <= 9 or len(t) > 60 or HOOK_BANNED.search(t):
+    # the prompt asks for 4-9 words; the hard limit is the 60 characters, so a tenth or eleventh short word is kept
+    if not 3 <= len(t.split()) <= HOOK_TITLE_MAX_WORDS or len(t) > 60 or HOOK_BANNED.search(t):
         hit = HOOK_BANNED.search(t)
         log.warning("short title %r rejected (%s); using a fallback title", t,
                     f"banned: {hit.group(0)!r}" if hit else f"{len(t.split())} words, {len(t)} characters")

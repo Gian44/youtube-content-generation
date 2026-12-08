@@ -426,3 +426,13 @@ def test_blow_and_mind_are_ordinary_words_in_a_title_and_only_the_hype_phrase_is
                                                                       for t in shorts.FALLBACK_TITLES]
             assert seo.clean_hook(hype) == ""
     assert "rejected (banned:" in caplog.text
+
+
+def test_a_ten_word_title_under_sixty_characters_is_kept():
+    # Hagia Sophia, 2026-12-07: a 10-word, 51-character title was replaced by "One Strange Fact About Hagia Sophia"
+    from sof import seo
+    ok = "How Hagia Sophia's Round Dome Sits on a Square Room"
+    assert shorts.clean_hook_title(ok, "Hagia Sophia") == ok
+    fallbacks = [t.format(s=seo.subject_phrase("Hagia Sophia")) for t in shorts.FALLBACK_TITLES]
+    assert shorts.clean_hook_title("How the Great Round Dome of Hagia Sophia Sits on a Square Room Below", "Hagia Sophia") in fallbacks
+    assert shorts.clean_hook_title("A B C D E F G H I J K L M", "Hagia Sophia") in fallbacks

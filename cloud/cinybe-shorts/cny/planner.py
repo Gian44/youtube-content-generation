@@ -404,8 +404,8 @@ def validate_scripts(data, acts: list[dict], *, film: str, target_words: int, sh
     elif named:
         name, word = _person_word(title, people or [])
         title_errors.append(f'long_form.title must not use a person\'s name ("{word}", from {name}); say who they are instead')
-    elif not (40 <= len(title) <= 110):
-        title_errors.append(f"long_form.title is {len(title)} characters; aim for 60-100")
+    elif not (40 <= len(title) <= 100):               # over 100 YouTube refuses it and seo.long_title cuts it mid-sentence
+        title_errors.append(f"long_form.title is {len(title)} characters; it must be 60-100, a whole sentence")
     if len(sections) != len(acts):
         errors.append(f"long_form.sections must have {len(acts)} entries (one per act), got {len(sections)}")
     total = sum(len(str(s.get("text", "")).split()) for s in sections if isinstance(s, dict))

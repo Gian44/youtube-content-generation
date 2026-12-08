@@ -311,3 +311,15 @@ def test_wrong_titles_alone_are_rewritten_and_the_draft_is_kept():
     plan = planner.plan_film(llm, title="The Terror", year=1963, transcript="t", duration=4000, target_words=300,
                              acts_range=(4, 6), shorts_per_film=3, short_max_words=80, noslop_rounds=0)
     assert len(llm.prompts) == 5 and "Validation errors" in llm.prompts[4][0] and len(plan.sections) == 5
+
+
+def test_a_long_title_over_100_characters_is_a_title_error_not_a_cut():
+    # Santa Claus Conquers the Martians, 2026-12-07: a title over 100 went up as "... But One Man Wants"
+    acts = _acts(5)
+    long = "Martian Leader Kidnaps a Jolly Gift Giver to Cure His Children's Misery But One Man Wants Him Gone Now"
+    assert 100 < len(long) <= 110
+    with pytest.raises(planner.PlanError) as err:
+        planner.validate_scripts(_scripts(acts, title=long), acts, film=FILM, target_words=300, shorts_per_film=3, short_max_words=80)
+    assert "it must be 60-100" in str(err.value) and err.value.data is not None      # the draft is kept, the title rewritten
+    ok = long[:100].rsplit(" ", 1)[0]
+    planner.validate_scripts(_scripts(acts, title=ok), acts, film=FILM, target_words=300, shorts_per_film=3, short_max_words=80)
