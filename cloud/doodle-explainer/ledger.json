@@ -687,5 +687,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48002106673"
+  },
+  {
+    "date": "2026-12-08",
+    "at": "2026-12-08T21:31:10Z",
+    "kind": "short",
+    "topic": "Why Coins Have Ridges on the Edge (It Was About Cheating) / Does the Bermuda Triangle Really Swallow Ships?",
+    "video_id": "w1nfjibOZ7U",
+    "videos": [
+      {
+        "video_id": "w1nfjibOZ7U",
+        "title": "Why Coins Have Ridges on the Edge (It Was About Cheating)",
+        "question": "Why do coins have ridges on their edges?",
+        "category": "everyday things with surprising histories (forks, money, calendars, toilets)",
+        "words": 139,
+        "scenes": 9,
+        "seconds": 54,
+        "publish_at": null
+      },
+      {
+        "video_id": "zzSLFNwWeBM",
+        "title": "Does the Bermuda Triangle Really Swallow Ships?",
+        "question": "Does the Bermuda Triangle really swallow ships?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 134,
+        "scenes": 8,
+        "seconds": 59,
+        "publish_at": "2026-12-09T05:31:10Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48165651570"
   }
 ]
