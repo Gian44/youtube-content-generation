@@ -1782,5 +1782,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/47800774539"
+  },
+  {
+    "date": "2026-12-08",
+    "kind": "video",
+    "film": "Teenagers from Outer Space",
+    "year": 1959,
+    "theme": "Public domain classics",
+    "topic": "Teenagers from Outer Space (1959)",
+    "video_id": "h2q_TnKl-A0",
+    "title": "Alien Crew Scouts Earth as a Farm for Giant Monsters, But One Defector Chooses to Stay and Fight",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T12:45:07+00:00",
+    "duration_seconds": 769,
+    "words": 2942,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 642,
+    "plot_reference": true,
+    "beats": 114,
+    "shots": 314,
+    "film_file": "archive.org/teenagers_from_outerspace/Teenagers_from_Outer_Space.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "-lkbaWLK14U",
+        "title": "A Crewman's Hidden Book Gets Him Sentenced to Death #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-08T13:45:07Z",
+        "act_index": 1
+      },
+      {
+        "video_id": "mcBL-fF_too",
+        "title": "A Killer Hunts a Man Through a College Science Office #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-09T13:45:07Z",
+        "act_index": 5
+      },
+      {
+        "video_id": "ME8fzMb6p_I",
+        "title": "He Leads an Invasion Fleet Straight Into a Trap #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-10T13:45:07Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 5,
+        "after": 2,
+        "rewritten": 3
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48058756620"
   }
 ]
