@@ -152,3 +152,18 @@ def test_dumps_is_json_with_one_video_per_line():
     assert json.loads(text) == d
     assert sum(1 for line in text.splitlines() if line.startswith('"a":') or line.startswith('"b":')) == 2
     assert json.loads(pull.dumps(pull.merge(None, "s", "UC1", CH, [], "2026-12-01")))["videos"] == {}
+
+
+def test_a_video_left_out_of_the_uploads_list_is_asked_for_by_id_and_not_marked_gone(tmp_path, monkeypatch):
+    # 2026-12-07: five public videos on three channels dropped out of playlistItems and were marked gone
+    yt = FakeYT()
+    _, videos = pull.fetch(yt, "UC1", known=["b", "old"])
+    assert yt.video_calls == ["a,b,c,old"] and [v["id"] for v in videos] == ["a", "b", "c", "old"]
+    monkeypatch.setattr(pull, "CHANNELS", [("one", "UC1", "")])
+    env = {"YT_CLIENT_ID": "a", "YT_CLIENT_SECRET": "b", "YT_REFRESH_TOKEN": "t"}
+    first = pull.merge(None, "one", "UC1", CH, [vid("old", 5)], "2026-12-01")
+    first["videos"]["old"]["gone_since"] = "2026-12-01"
+    (tmp_path / "one.json").write_text(pull.dumps(first))
+    assert pull.run(env, str(tmp_path), "2026-12-02", client=lambda *a: FakeYT("UC1")) == 0
+    data = json.loads((tmp_path / "one.json").read_text())
+    assert "gone_since" not in data["videos"]["old"] and data["videos"]["old"]["last"][0] == "2026-12-02"

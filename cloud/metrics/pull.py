@@ -68,8 +68,11 @@ def _int(value) -> int | None:
         return None
 
 
-def fetch(yt, expected_id: str) -> tuple[dict, list[dict]]:
-    """(channel row, video rows) for the channel this token belongs to. Raises if it is not ``expected_id``."""
+def fetch(yt, expected_id: str, known=()) -> tuple[dict, list[dict]]:
+    """(channel row, video rows) for the channel this token belongs to. Raises if it is not ``expected_id``.
+    ``known``: ids already in the stored file. The uploads list sometimes leaves a video out for days while it is
+    still public (five on three channels, 2026-12-07), so those are asked for by id as well; only a video the
+    API no longer returns is treated as gone."""
     resp = yt.channels().list(part="snippet,statistics,contentDetails", mine=True).execute()
     items = resp.get("items") or []
     if not items:
@@ -94,12 +97,16 @@ def fetch(yt, expected_id: str) -> tuple[dict, list[dict]]:
         if not page:
             break
     ids = [i for i in dict.fromkeys(ids) if i]
+    listed = len(ids)
+    ids += [i for i in dict.fromkeys(known) if i and i not in set(ids)]
     videos: list[dict] = []
     for start in range(0, len(ids), 50):
         r = yt.videos().list(part="snippet,statistics,status,contentDetails", id=",".join(ids[start:start + 50]),
                              maxResults=50).execute()
         for v in r.get("items") or []:
             sn, st, status = v.get("snippet") or {}, v.get("statistics") or {}, v.get("status") or {}
+            if sn.get("channelId") not in (None, "", expected_id):        # a known id that is not this channel's
+                continue
             seconds = iso_seconds((v.get("contentDetails") or {}).get("duration") or "")
             videos.append({
                 "id": v.get("id"),
@@ -112,6 +119,9 @@ def fetch(yt, expected_id: str) -> tuple[dict, list[dict]]:
                 "views": _int(st.get("viewCount")), "likes": _int(st.get("likeCount")),
                 "comments": _int(st.get("commentCount")),
             })
+    back = [v["id"] for v in videos if v["id"] in set(ids[listed:])]
+    if back:
+        log.info("%d video(s) missing from the uploads list but still there: %s", len(back), ", ".join(back))
     return channel, videos
 
 
@@ -185,8 +195,15 @@ def run(env: dict, out_dir: str, today: str, client=build_client) -> int:
             failed += 1
             continue
         path = os.path.join(out_dir, f"{slug}.json")
+        known: list[str] = []
         try:
-            channel, videos = fetch(client(*cred), channel_id)
+            if os.path.exists(path):
+                with open(path, encoding="utf-8") as f:
+                    known = list((json.load(f).get("videos") or {}))
+        except (OSError, ValueError):
+            known = []
+        try:
+            channel, videos = fetch(client(*cred), channel_id, known)
         except Exception as exc:  # one dead token must not cost the other three channels their day
             log.error("%s: %s: %s", slug, type(exc).__name__, str(exc)[:300])
             failed += 1
