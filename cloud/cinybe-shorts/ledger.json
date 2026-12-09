@@ -1848,5 +1848,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48058756620"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "video",
+    "film": "Reefer Madness",
+    "year": 1936,
+    "theme": "Public domain classics",
+    "topic": "Reefer Madness (1936)",
+    "video_id": "hyupZcqBVa0",
+    "title": "A Principal Warns Parents About a Deadly Drug and a Clean-Cut Student Ends Up on Trial for Murder",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T14:00:55+00:00",
+    "duration_seconds": 587,
+    "words": 2317,
+    "acts": 13,
+    "transcript": "whisper",
+    "cues": 323,
+    "plot_reference": true,
+    "beats": 119,
+    "shots": 253,
+    "film_file": "archive.org/reefer-madness-1936-by-louis-j.-gasnier/Reefer.Madness.1936.1080p.WEBRip.x264-[YTS.AM].mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "lKER-weIZeo",
+        "title": "The Dealer Who Refused to Sell to Kids Is Told to Retire #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-09T15:00:55Z",
+        "act_index": 5
+      },
+      {
+        "video_id": "OT7kdImyn5s",
+        "title": "A Hit-and-Run Leaves a Man Dead and the Police Come for Her Car #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-10T15:00:55Z",
+        "act_index": 8
+      },
+      {
+        "video_id": "CasL8WkGsqs",
+        "title": "Judge Calls a Murder Verdict a Miscarriage of Justice #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-11T15:00:55Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 1,
+        "after": 1,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48314016217"
   }
 ]
