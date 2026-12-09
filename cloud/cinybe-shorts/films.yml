@@ -91,6 +91,26 @@ themes:
       - {title: "Gulliver's Travels", year: 1939, archive: gullivers_travels1939}
       - {title: "The Brain That Wouldn't Die", year: 1962, archive: the_brain_that_wouldnt_die}
       - {title: The Big Combo, year: 1955, archive: The_Big_Combo_1955}
+      # Added 2026-12-10 (manager): the queue above had three films left before the higher-risk block. Each of these is
+      # on Wikipedia's "List of films in the public domain in the United States" (read 12-10), a US production of an
+      # independent or a defunct distributor, and its Archive item is an old 480p transfer in the Feature Films
+      # collection (no Blu-ray, WEB or scene rip; file names read 12-10). Add more here, before the block below.
+      - {title: Quicksand, year: 1950, archive: Quicksand_clear}
+      - {title: White Zombie, year: 1932, archive: white_zombie}
+      - {title: The Red House, year: 1947, archive: TheRedHouse}
+      - {title: The Bat, year: 1959, archive: The_Bat.mpeg}
+      - {title: Woman on the Run, year: 1950, archive: Woman_on_the_Run}
+      - {title: Africa Screams, year: 1949, archive: AfricaScreams}
+      - {title: The Chase, year: 1946, archive: TheChase_}
+      - {title: The Screaming Skull, year: 1958, archive: TheScreamingSkull}
+      - {title: Too Late for Tears, year: 1949, archive: TooLateForTears1949}
+      - {title: Indestructible Man, year: 1956, archive: indestructible_man}
+      - {title: The Amazing Mr. X, year: 1948, archive: TheAmazingMr.X1948Avi}
+      - {title: Blood on the Sun, year: 1945, archive: BloodontheSun}
+      - {title: The Great Flamarion, year: 1945, archive: Great_Flamarion_1945}
+      - {title: Attack of the Giant Leeches, year: 1959, archive: AttackOfTheGiantLeeches}
+      - {title: The Wasp Woman, year: 1959, archive: The_Wasp_Women}
+      - {title: A Bucket of Blood, year: 1959, archive: ABucketofBlood}
       # Higher claim risk, run last (2026-11-25): studios that still own these outside the US and claim on YouTube
       # (Columbia/Sony, Warner incl. the MGM library, Batjac) or a non-US co-production. His Girl Friday (Columbia) drew
       # a Sony Pictures claim; the 11 unclaimed recaps so far were independents or small/defunct distributors.
