@@ -3971,5 +3971,87 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×7,gemini-3.8-flash-lite-tts×7)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48045323252"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Mesopotamia",
+    "category": "history & ancient civilisations",
+    "wiki_title": "Mesopotamia",
+    "video_id": "OUvZYq50VH4",
+    "title": "Why Mesopotamia Counted in Sixties | Fall Asleep to 2 Hours of History",
+    "privacy": "public",
+    "publish_at": "2026-12-10T01:30:00Z",
+    "duration_seconds": 6776,
+    "words": 19270,
+    "images": 150,
+    "image_sources": {
+      "commons": 150,
+      "nasa": 0,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "day",
+    "title_variant": 2,
+    "timeline": {
+      "slots": 339,
+      "thing_slots": 222,
+      "cue_slots": 73,
+      "things_shown": 56,
+      "distinct_photos": 254,
+      "lag_median": 4.15,
+      "footage_slots": 15,
+      "footage_clips": 7
+    },
+    "short": {
+      "video_id": "v4ZDFZx0QN4",
+      "title": "Mesopotamian Families Buried Their Dead Beneath Their Homes #Shorts",
+      "seconds": 26.7,
+      "publish_at": "2026-12-10T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "v4ZDFZx0QN4",
+        "title": "Mesopotamian Families Buried Their Dead Beneath Their Homes #Shorts",
+        "seconds": 26.7,
+        "publish_at": "2026-12-10T02:30:00Z"
+      },
+      {
+        "video_id": "RpHuZ7n7gRg",
+        "title": "How Mesopotamian Scribes Wrote Wedges With a Reed #Shorts",
+        "seconds": 43.3,
+        "publish_at": "2026-12-10T10:30:00Z"
+      },
+      {
+        "video_id": "nQyfc2qm9S8",
+        "title": "How Barley Worked as Money in Mesopotamia #Shorts",
+        "seconds": 27.3,
+        "publish_at": "2026-12-10T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 53,
+      "after": 6,
+      "paragraphs": 278,
+      "rewritten": 44,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 5,
+        "robotic_rhythm": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 91,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 192,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×13,gemini-3.8-flash-lite-tts×4)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48293744719"
   }
 ]
