@@ -723,5 +723,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48165651570"
+  },
+  {
+    "date": "2026-12-09",
+    "at": "2026-12-09T22:24:19Z",
+    "kind": "long",
+    "topic": "7 Places Most People Are Never Allowed to Enter",
+    "video_id": "cZ-jqbjqqNs",
+    "videos": [
+      {
+        "video_id": "cZ-jqbjqqNs",
+        "title": "7 Places Most People Are Never Allowed to Enter",
+        "question": "Places most people are never allowed to enter",
+        "category": "ancient people and how they actually lived",
+        "words": 1742,
+        "scenes": 65,
+        "seconds": 717,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 15,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48419577302"
   }
 ]
