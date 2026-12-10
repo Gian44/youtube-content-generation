@@ -2193,5 +2193,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48330351297"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, would_you_rather, guess_the_game",
+    "video_id": "VdKqWhgkgHU",
+    "stories": [
+      {
+        "video_id": "VdKqWhgkgHU",
+        "title": "Roblox Pick One: Potion Chest Cheer #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a potion: one, two, or three.",
+        "words": 57,
+        "seconds": 28,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_001.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "zxBZ0mgFlp4",
+        "title": "Roblox Would You Rather: Robux Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather find 500 Robux hidden inside a secret obby, or win a rare pet from your very first egg hatch?",
+        "words": 104,
+        "seconds": 45,
+        "publish_at": "2026-12-11T01:03:33Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_004.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "QMZP5QvB8iI",
+        "title": "Guess the Roblox Game in 3 Clues #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Lumber Tycoon 2",
+          "Welcome to Bloxburg",
+          "Blox Fruits"
+        ],
+        "words": 89,
+        "seconds": 38,
+        "publish_at": "2026-12-11T09:03:33Z",
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_010.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48599117208"
   }
 ]
