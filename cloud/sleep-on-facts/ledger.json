@@ -4053,5 +4053,89 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×13,gemini-3.8-flash-lite-tts×4)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48293744719"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "Hydrothermal Vents",
+    "category": "oceans & the deep sea",
+    "wiki_title": "Hydrothermal vent",
+    "video_id": "WlStxFvrcKk",
+    "title": "How Hydrothermal Vents Support Life Without Sunlight | Ocean Facts for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-12-11T01:30:00Z",
+    "duration_seconds": 6994,
+    "words": 19149,
+    "images": 83,
+    "image_sources": {
+      "commons": 73,
+      "nasa": 0,
+      "pexels": 8,
+      "pixabay": 2
+    },
+    "story_format": "parts",
+    "title_variant": 3,
+    "timeline": {
+      "slots": 350,
+      "thing_slots": 78,
+      "cue_slots": 56,
+      "things_shown": 13,
+      "distinct_photos": 133,
+      "lag_median": 4.24,
+      "footage_slots": 19,
+      "footage_clips": 13
+    },
+    "short": {
+      "video_id": "7vG8d_rrwgI",
+      "title": "Why Black Smoker Water Does Not Boil #Shorts",
+      "seconds": 36.5,
+      "publish_at": "2026-12-11T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "7vG8d_rrwgI",
+        "title": "Why Black Smoker Water Does Not Boil #Shorts",
+        "seconds": 36.5,
+        "publish_at": "2026-12-11T02:30:00Z"
+      },
+      {
+        "video_id": "AQ2QYl7JO6o",
+        "title": "How Vent Animals Grow Their Own Food in Gills #Shorts",
+        "seconds": 26.1,
+        "publish_at": "2026-12-11T10:30:00Z"
+      },
+      {
+        "video_id": "MvIQ0uwLvSA",
+        "title": "How Scientists Found Magma Beneath Hydrothermal Vents #Shorts",
+        "seconds": 35.8,
+        "publish_at": "2026-12-11T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 37,
+      "after": 15,
+      "paragraphs": 271,
+      "rewritten": 20,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 10,
+        "binary_contrast": 2,
+        "weasel": 2,
+        "robotic_rhythm": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 84,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 139,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48569506585"
   }
 ]
