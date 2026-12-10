@@ -1914,5 +1914,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48314016217"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "video",
+    "film": "Gulliver's Travels",
+    "year": 1939,
+    "theme": "Public domain classics",
+    "topic": "Gulliver's Travels (1939)",
+    "video_id": "Mmw49uvQUq0",
+    "title": "Tiny Kingdoms Go to War Over a Wedding Song Until a Shipwrecked Giant Washes Ashore",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T16:20:46+00:00",
+    "duration_seconds": 577,
+    "words": 2196,
+    "acts": 14,
+    "transcript": "archive-asr",
+    "cues": 339,
+    "plot_reference": true,
+    "beats": 97,
+    "shots": 236,
+    "film_file": "archive.org/gullivers_travels1939/gullivers_travels1939.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "Pnlf8kkuGCc",
+        "title": "Giant Breaks Free as Enemy Fleet Attacks #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-10T17:20:46Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "aslTso7oeqA",
+        "title": "Giant Ties an Entire Fleet Together #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-11T17:20:46Z",
+        "act_index": 12
+      },
+      {
+        "video_id": "UGVfJQBxXT4",
+        "title": "A Giant Washes Up on a Tiny Kingdom's Beach #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-12T17:20:46Z",
+        "act_index": 0
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48586690420"
   }
 ]
