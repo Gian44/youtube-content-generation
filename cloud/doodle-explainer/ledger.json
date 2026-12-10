@@ -749,5 +749,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48419577302"
+  },
+  {
+    "date": "2026-12-10",
+    "at": "2026-12-10T00:16:57Z",
+    "kind": "short",
+    "topic": "Is Everest Really the Tallest Mountain on Earth? / Why Hiccups Happen and Why You Can't Stop Them",
+    "video_id": "sbsmp-2Xq4c",
+    "videos": [
+      {
+        "video_id": "sbsmp-2Xq4c",
+        "title": "Is Everest Really the Tallest Mountain on Earth?",
+        "question": "Is Mount Everest really the tallest mountain on Earth?",
+        "category": "the ocean and its extremes",
+        "words": 117,
+        "scenes": 9,
+        "seconds": 51,
+        "publish_at": null
+      },
+      {
+        "video_id": "OwV7YIcRqCw",
+        "title": "Why Hiccups Happen and Why You Can't Stop Them",
+        "question": "Why do we hiccup, and why can't we just stop them?",
+        "category": "your body's weird habits",
+        "words": 128,
+        "scenes": 9,
+        "seconds": 54,
+        "publish_at": "2026-12-10T08:16:57Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48437919865"
   }
 ]
