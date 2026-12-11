@@ -68,7 +68,7 @@ def write_stories(cfg: Config, llm, rows: list[dict], *, today: str, work: Path)
             else:
                 recent = interactive.recent_used(rows, slot)
                 s = interactive.write(llm, slot, seed=today, used=recent, recent_games=interactive.recent_games(rows),
-                                      hold=cfg.hold_seconds)
+                                      hold=cfg.hold_seconds, taken=interactive.recent_titles(rows, slot))
         except stories.StoryError as exc:
             print(f"! {slot}: {exc}", flush=True)
             continue

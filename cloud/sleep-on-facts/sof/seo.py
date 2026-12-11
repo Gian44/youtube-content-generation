@@ -180,6 +180,12 @@ def chapter_lines(chapters: list[dict], *, min_gap: float = 10.0) -> list[str]:
     return [f"{fmt_ts(s)} {t}" for s, t in out] if len(out) >= 3 else []
 
 
+# The second paragraph of every long video's description (manager, 2026-12-12): 98 % of the viewers are new and
+# arrive from browse and suggested; the spoken ask comes once, in the welcome. This says the channel is a nightly
+# series, which is the reason to subscribe. Plain words, no link (Gian, 2026-10-11). "" switches it off.
+SERIES_LINE = "A new calm episode goes up every night. Subscribe, and tomorrow's will be waiting when you lie down."
+
+
 def build_description(*, subject: str, category: str, hours: float | int, blurb: str = "", chapters: list[dict] | None = None,
                       footer: str = "", photos: str = "", extra: str = "", limit_bytes: int = 4900) -> str:
     """Keyword-first opening line → blurb → chapters → sources footer → photo/licence line → extra → hashtags.
@@ -189,7 +195,7 @@ def build_description(*, subject: str, category: str, hours: float | int, blurb:
     """
     p = profile(category)
     opening = f"Fall asleep to {hours_label(hours).lower()} of calm {p.phrase.lower()}: {_clean(subject)}."
-    head = "\n\n".join(x for x in [opening + (" " + _clean(blurb) if blurb else ""),
+    head = "\n\n".join(x for x in [opening + (" " + _clean(blurb) if blurb else ""), SERIES_LINE,
                                    ("Chapters\n" + "\n".join(chapter_lines(chapters or []))) if chapter_lines(chapters or []) else ""] if x)
     tail_parts = []
     if photos:

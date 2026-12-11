@@ -42,6 +42,7 @@ def test_description_is_keyword_first_with_chapters_footer_photo_line_and_hashta
                               extra="Thumbnail photo: Someone, CC BY 2.0, via Wikimedia Commons")
     assert d.startswith("Fall asleep to 3 hours of calm space facts: Saturn. Rings and moons.")
     assert "Chapters\n0:00 One\n11:40 Two\n25:00 Three" in d
+    assert d.split("\n\n")[1] == seo.SERIES_LINE and "Subscribe" in seo.SERIES_LINE and "http" not in seo.SERIES_LINE
     assert "Facts in this video are drawn from" in d and "Photos: Wikimedia Commons contributors" in d
     assert d.index("Photos:") < d.index("Thumbnail photo:") < d.index("#sleep")
     assert d.rstrip().endswith("#sleep #spacefacts #Saturn")

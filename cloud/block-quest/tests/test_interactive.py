@@ -121,6 +121,26 @@ def test_write_retries_once_and_returns_a_story():
     assert d.format == "would_you_rather" and d.script["rounds"][0]["a"].startswith("get")
 
 
+def test_a_title_used_lately_is_not_used_again():
+    taken = [t + " #roblox #Shorts" for t in interactive.GTG_TITLES[:20]]
+    for day in range(1, 9):
+        g = interactive.write(FakeLLM([GTG_OK]), "guess_the_game", seed=f"2026-12-{day:02d}", used=[], recent_games=[], taken=taken)
+        assert g.title in interactive.GTG_TITLES[20:]
+    assert len(interactive.GTG_TITLES) == len({interactive._norm_title(t) for t in interactive.GTG_TITLES}) >= 21
+    assert all(len(t) <= 45 for t in interactive.GTG_TITLES)
+    assert interactive.pick_gtg_title("x", interactive.GTG_TITLES) in interactive.GTG_TITLES          # all taken: any
+    other = json.loads(json.dumps(WYR)); other["title"] = "Obby Edition"
+    llm = FakeLLM([WYR, other])
+    s = interactive.write(llm, "would_you_rather", seed="2026-12-12", used=[],
+                          taken=["Roblox Would You Rather: Pets Edition #roblox #Shorts"])
+    assert s.title == "Roblox Would You Rather: Obby Edition" and "used on a recent video" in llm.prompts[1]
+    kept = interactive.write(FakeLLM([WYR, WYR]), "would_you_rather", seed="2026-12-12", used=[],
+                             taken=["Roblox Would You Rather: Pets Edition"])
+    assert kept.title == "Roblox Would You Rather: Pets Edition"                                    # never lose the Short
+    rows = [{"stories": [{"format": "pick_one", "title": "A"}, {"format": "guess_the_game", "title": "B"}]}]
+    assert interactive.recent_titles(rows, "guess_the_game") == ["B"]
+
+
 def test_timeline_places_the_countdown_after_each_question():
     beats = [interactive.Beat("Would you rather a, or b?", {"kind": "wyr"}, 3), interactive.Beat("Comment!", {"kind": "cta"})]
     cues, total = interactive.timeline(beats, [2.0, 1.0], gap=0.25)

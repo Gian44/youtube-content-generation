@@ -56,8 +56,29 @@ GENERIC_NAME_WORDS = {"simulator", "tycoon", "the", "for", "to", "a", "at"}
 WYR_THEMES = ["Pets Edition", "Obby Edition", "Robux Edition", "Avatar Edition", "Superpowers Edition", "Roleplay Edition",
               "Tycoon Edition", "Server Edition", "Hard Mode", "Impossible Choices", "Trading Edition", "Lucky Edition"]
 PICK_THINGS = ["egg", "chest", "door", "gift box", "portal", "potion"]
+# 24 titles for a format that posts once a day: with five, one title ran four days in a row (12-02 to 12-05) and a
+# Short that shared its title, clip and format with an earlier one was never shown (12-08). ``pick_gtg_title`` takes
+# one that none of the last 20 guess-the-game Shorts carried.
 GTG_TITLES = ["Guess the Roblox Game in 3 Clues", "Can You Guess These 3 Roblox Games", "Name the Roblox Game From 3 Clues",
-              "Only Real Roblox Players Get All 3", "Guess the Roblox Game Before the Timer"]
+              "Only Real Roblox Players Get All 3", "Guess the Roblox Game Before the Timer",
+              "3 Clues, 1 Roblox Game: Can You Name It", "Which Roblox Game Is This", "Roblox Game Quiz: 3 Rounds, 3 Clues Each",
+              "How Fast Can You Name These Roblox Games", "Bet You Miss the Last Roblox Game", "Roblox Clue Challenge: Name All 3",
+              "Name That Roblox Game in 3 Seconds", "Can You Beat the Timer on These Roblox Games",
+              "Roblox Mystery Game Challenge", "Three Roblox Games, Nine Clues", "Nobody Gets the Third Roblox Game",
+              "Roblox Players: Name These 3 Games", "Guess the Roblox Game From the First Clue",
+              "The Roblox Game Guessing Round", "Do You Know These 3 Roblox Games", "Spot the Roblox Game Before the Answer",
+              "Roblox Game Riddles: Round of 3", "One Clue at a Time: Guess the Roblox Game", "Score 3 out of 3 on This Roblox Quiz"]
+
+
+def _norm_title(t: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", str(t).lower().replace("#roblox", "").replace("#shorts", "")).strip()
+
+
+def pick_gtg_title(seed: str, taken: list[str] | None = None) -> str:
+    """A guess-the-game title for ``seed`` that is not among ``taken`` (recent titles); any, if all are taken."""
+    used = {_norm_title(t) for t in (taken or [])}
+    pool = [t for t in GTG_TITLES if _norm_title(t) not in used] or list(GTG_TITLES)
+    return _rng("gtg-title|" + seed).choice(pool)
 NUM_WORDS = ["one", "two", "three", "four", "five"]
 TICK_GAP = 0.25            # breathing room after each spoken line
 # Felix 2026-11: "the pings were too loud". The countdown tick (cc.sfx woodblock) sits 8 dB under the shared effect
@@ -443,8 +464,11 @@ def make_beats(fmt: str, script: dict, *, hold: int = 3) -> list[Beat]:
     return beats
 
 
-def write(llm, fmt: str, *, seed: str, used: list[str], recent_games: list[str] | None = None, hold: int = 3) -> Story:
-    """One interactive Short as a ``Story`` (format, script, the spoken lines joined as the body)."""
+def write(llm, fmt: str, *, seed: str, used: list[str], recent_games: list[str] | None = None, hold: int = 3,
+          taken: list[str] | None = None) -> Story:
+    """One interactive Short as a ``Story`` (format, script, the spoken lines joined as the body). ``taken``: titles
+    of recent Shorts of this format; the new title is not one of them (the writer is asked once more for another
+    edition name; a title that still repeats is kept and logged, a Short is not lost over it)."""
     prompt, params = prompt_for(fmt, seed=seed, used=used, recent_games=recent_games)
     try:
         try:
@@ -455,15 +479,34 @@ def write(llm, fmt: str, *, seed: str, used: list[str], recent_games: list[str] 
             data = validate(fmt, llm.generate_json(retry, system=SYSTEM, temperature=0.9, max_tokens=1500), params)
     except LLMError as exc:
         raise StoryError(f"writer call failed: {exc}") from exc
+    label = FORMATS[fmt]["label"]
+    used_titles = {_norm_title(t) for t in (taken or [])}
     if fmt == "guess_the_game":
-        data["title"] = _rng("gtg-title|" + seed).choice(GTG_TITLES)
+        data["title"] = pick_gtg_title(seed, taken)
+    elif _norm_title(f"{label}: {data['title']}") in used_titles:
+        log.warning("%s title %r was used lately, asking for another", fmt, data["title"])
+        again = (f"{prompt}\n\nThe edition name \"{data['title']}\" was used on a recent video. Return the JSON again with a "
+                 f"different edition name and different content to match it.")
+        try:
+            second = validate(fmt, llm.generate_json(again, system=SYSTEM, temperature=0.9, max_tokens=1500), params)
+            if _norm_title(f"{label}: {second['title']}") not in used_titles:
+                data = second
+            else:
+                log.warning("%s title repeats again (%r); the first draft is kept", fmt, second["title"])
+        except (StoryError, LLMError) as exc:
+            log.warning("%s second title try failed (%s); the first draft is kept", fmt, str(exc)[:200])
     beats = make_beats(fmt, data, hold=hold)
     body = " ".join(b.say for b in beats if b.say)
-    label = FORMATS[fmt]["label"]
     title = data["title"] if fmt == "guess_the_game" else f"{label}: {data['title']}"
     tags = data["tags"] + ([r["game"].lower() for r in data["rounds"]] if fmt == "guess_the_game" else [])
     return Story(category=fmt, persona="", title=title, hook=beats[0].say, body=body, broll_queries=[], tags=tags[:10],
                  format=fmt, script=data)
+
+
+def recent_titles(rows: list[dict], fmt: str, *, limit: int = 20) -> list[str]:
+    """Titles of the last ``limit`` Shorts of ``fmt`` (about three weeks at one a day), for ``write(taken=)``."""
+    found = [s for r in rows for s in (r.get("stories") or []) if str(s.get("format") or "story") == fmt][-limit:]
+    return [str(s.get("title") or "") for s in found if s.get("title")]
 
 
 def recent_used(rows: list[dict], fmt: str, *, limit: int = 10) -> list[str]:
