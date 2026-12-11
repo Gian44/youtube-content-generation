@@ -2261,5 +2261,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48599117208"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "shorts",
+    "topic": "3 shorts: would_you_rather, guess_the_game, pick_one",
+    "video_id": "VqrFVlGyjlY",
+    "stories": [
+      {
+        "video_id": "VqrFVlGyjlY",
+        "title": "Roblox Would You Rather: Roleplay Role Call #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather run a bakery in Bloxburg that never closes, or build a dream house in Bloxburg with secret rooms?",
+        "words": 98,
+        "seconds": 43,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_023.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "C0Gg9W3gPpk",
+        "title": "Guess the Roblox Game in 3 Clues #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Brookhaven RP",
+          "Jailbreak",
+          "Theme Park Tycoon 2"
+        ],
+        "words": 96,
+        "seconds": 42,
+        "publish_at": "2026-12-12T00:40:23Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_032.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "6xdTAMej2sU",
+        "title": "Roblox Pick One: Sky Portal Surprise #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a portal: one, two, or three.",
+        "words": 60,
+        "seconds": 28,
+        "publish_at": "2026-12-12T08:40:23Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_002.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48826619092"
   }
 ]
