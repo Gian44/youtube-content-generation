@@ -63,7 +63,9 @@ class Config:
     # "stock" brings back Pexels/Pixabay b-roll; it is also what a run falls back to when the manifest lists no clip.
     background: str = "gameplay"
     gameplay_path: str = "gameplay.yml"
-    gameplay_avoid_recent: int = 30     # clips used in the last N Shorts are not drawn again
+    # 120 of the 140 clips (was 30): two of the four Shorts made on a clip an earlier Short had used were never shown
+    # by the feed (12-08, 12-09), against one of 58 on a first use; a clip now comes back after about 40 days at the earliest
+    gameplay_avoid_recent: int = 120
     upload_check_seconds: int = 240
     sof: SofConfig = field(default_factory=SofConfig)
 
