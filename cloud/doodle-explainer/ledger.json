@@ -785,5 +785,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48437919865"
+  },
+  {
+    "date": "2026-12-11",
+    "at": "2026-12-11T02:48:31Z",
+    "kind": "short",
+    "topic": "Why does the ocean have two high tides a day? / Why Octopus Blood Is Blue (It Uses Copper, Not Iron)",
+    "video_id": "fuaPnEUeoW4",
+    "videos": [
+      {
+        "video_id": "fuaPnEUeoW4",
+        "title": "Why does the ocean have two high tides a day?",
+        "question": "Why does the ocean have two high tides a day?",
+        "category": "the ocean and its extremes",
+        "words": 134,
+        "scenes": 8,
+        "seconds": 52,
+        "publish_at": null
+      },
+      {
+        "video_id": "F8ILCgRzZS4",
+        "title": "Why Octopus Blood Is Blue (It Uses Copper, Not Iron)",
+        "question": "Why do octopuses have blue blood?",
+        "category": "animals that break the rules",
+        "words": 114,
+        "scenes": 9,
+        "seconds": 49,
+        "publish_at": "2026-12-11T10:48:31Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48700801142"
   }
 ]
