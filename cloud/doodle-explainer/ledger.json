@@ -821,5 +821,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48700801142"
+  },
+  {
+    "date": "2026-12-11",
+    "at": "2026-12-11T16:25:20Z",
+    "kind": "long",
+    "topic": "Six Giant Engineering Projects That Quietly Died",
+    "video_id": "LreK_SxgcwY",
+    "videos": [
+      {
+        "video_id": "LreK_SxgcwY",
+        "title": "Six Giant Engineering Projects That Quietly Died",
+        "question": "Engineering projects that nearly happened, then got quietly cancelled",
+        "category": "engineering projects and inventions that almost happened",
+        "words": 1713,
+        "scenes": 55,
+        "seconds": 706,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 14,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48824351828"
   }
 ]
