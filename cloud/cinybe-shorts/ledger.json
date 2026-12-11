@@ -1980,5 +1980,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48586690420"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "video",
+    "film": "The Brain That Wouldn't Die",
+    "year": 1962,
+    "theme": "Public domain classics",
+    "topic": "The Brain That Wouldn't Die (1962)",
+    "video_id": "GUy68NNweTg",
+    "title": "Surgeon Keeps Fiancée's Head Alive and Hunts for a Body While a Monster Waits Behind a Locked Door",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T17:32:02+00:00",
+    "duration_seconds": 683,
+    "words": 2621,
+    "acts": 14,
+    "transcript": "archive-asr",
+    "cues": 433,
+    "plot_reference": true,
+    "beats": 105,
+    "shots": 278,
+    "film_file": "archive.org/the_brain_that_wouldnt_die/the_brain_that_wouldnt_die.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "1KVSyxi0cPw",
+        "title": "He Keeps His Dead Fiancée's Head Alive in a Tray #Shorts",
+        "seconds": 29,
+        "publish_at": "2026-12-11T18:32:02Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "IAFBxrMbe8k",
+        "title": "He Drugs a Woman to Give Her Body to a Severed Head #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-12T18:32:02Z",
+        "act_index": 12
+      },
+      {
+        "video_id": "JYcA3Kj884I",
+        "title": "A Locked Closet Monster Breaks Free and Burns Down the Lab #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-13T18:32:02Z",
+        "act_index": 13
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 10,
+        "after": 2,
+        "rewritten": 8
+      },
+      "shorts": {
+        "before": 2,
+        "after": 1,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48832592805"
   }
 ]
