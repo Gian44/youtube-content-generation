@@ -4218,5 +4218,89 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×9,gemini-3.8-flash-lite-tts×5)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48806110578"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "Submarine",
+    "category": "how things work (machines, materials, everyday engineering)",
+    "wiki_title": "Submarine",
+    "video_id": "xrWF4EHQSVw",
+    "title": "Why Is a Submarine Called a Boat? | 2-Hour Science Documentary for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-12-13T01:30:00Z",
+    "duration_seconds": 6346,
+    "words": 18641,
+    "images": 150,
+    "image_sources": {
+      "commons": 93,
+      "nasa": 0,
+      "pexels": 14,
+      "pixabay": 43
+    },
+    "story_format": "story",
+    "title_variant": 1,
+    "timeline": {
+      "slots": 318,
+      "thing_slots": 84,
+      "cue_slots": 82,
+      "things_shown": 29,
+      "distinct_photos": 253,
+      "lag_median": 3.25,
+      "footage_slots": 18,
+      "footage_clips": 6
+    },
+    "short": {
+      "video_id": "l0-1xrMgzGE",
+      "title": "How a Submarine Makes Its Own Oxygen From Water #Shorts",
+      "seconds": 30.9,
+      "publish_at": "2026-12-13T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "l0-1xrMgzGE",
+        "title": "How a Submarine Makes Its Own Oxygen From Water #Shorts",
+        "seconds": 30.9,
+        "publish_at": "2026-12-13T02:30:00Z"
+      },
+      {
+        "video_id": "T8JqBrITTec",
+        "title": "Why Submarines Switch to Batteries Underwater #Shorts",
+        "seconds": 25.8,
+        "publish_at": "2026-12-13T10:30:00Z"
+      },
+      {
+        "video_id": "V_3HDrU0Rxo",
+        "title": "How a 1747 Submarine Sank Using Leather Bags #Shorts",
+        "seconds": 21.7,
+        "publish_at": "2026-12-13T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 44,
+      "after": 9,
+      "paragraphs": 259,
+      "rewritten": 34,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 6,
+        "mood_words": 1,
+        "metadiscourse": 1,
+        "weasel": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 83,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 162,
+      "claude": 2,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×3)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48988152483"
   }
 ]
