@@ -2046,5 +2046,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48832592805"
+  },
+  {
+    "date": "2026-12-12",
+    "kind": "video",
+    "film": "The Big Combo",
+    "year": 1955,
+    "theme": "Public domain classics",
+    "topic": "The Big Combo (1955)",
+    "video_id": "4RCJ-9PuALM",
+    "title": "Cop Fights a Mob Boss Nobody Can Touch Until a Name on Foggy Glass Exposes a Buried Secret",
+    "privacy": "public",
+    "uploaded_at": "2026-12-12T16:33:59+00:00",
+    "duration_seconds": 791,
+    "words": 2941,
+    "acts": 14,
+    "transcript": "whisper",
+    "cues": 1406,
+    "plot_reference": true,
+    "beats": 98,
+    "shots": 309,
+    "film_file": "archive.org/The_Big_Combo_1955/Big_Combo_1955.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "E5IykX8NmSc",
+        "title": "They Tortured a Cop With Loud Music and Hair Tonic #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-12T17:33:59Z",
+        "act_index": 5
+      },
+      {
+        "video_id": "kwGX15SiMbY",
+        "title": "One Detail in a Photograph Shows a Gangster Lied About a Murder #Shorts",
+        "seconds": 29,
+        "publish_at": "2026-12-13T17:33:59Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "AxClauWBxuk",
+        "title": "A Crime Boss Removes His Man's Hearing Aid Before the Execution #Shorts",
+        "seconds": 21,
+        "publish_at": "2026-12-14T17:33:59Z",
+        "act_index": 10
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 11,
+        "after": 0,
+        "rewritten": 10
+      },
+      "shorts": {
+        "before": 2,
+        "after": 2,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48995189558"
   }
 ]
