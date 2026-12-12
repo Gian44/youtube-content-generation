@@ -847,5 +847,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48824351828"
+  },
+  {
+    "date": "2026-12-12",
+    "at": "2026-12-12T02:41:35Z",
+    "kind": "short",
+    "topic": "Does Sugar Really Make Kids Hyper? The Tests Say No / Astronauts Don't Come Back Taller. Here's the Twist",
+    "video_id": "YJZx8_SH1Nc",
+    "videos": [
+      {
+        "video_id": "YJZx8_SH1Nc",
+        "title": "Does Sugar Really Make Kids Hyper? The Tests Say No",
+        "question": "Does sugar really make kids hyper?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 122,
+        "scenes": 9,
+        "seconds": 50,
+        "publish_at": null
+      },
+      {
+        "video_id": "u72HcOl76GY",
+        "title": "Astronauts Don't Come Back Taller. Here's the Twist",
+        "question": "Why do astronauts come back to Earth taller?",
+        "category": "space and planets in human terms",
+        "words": 141,
+        "scenes": 9,
+        "seconds": 54,
+        "publish_at": "2026-12-12T10:41:35Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48920528175"
   }
 ]
