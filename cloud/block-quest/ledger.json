@@ -2329,5 +2329,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48826619092"
+  },
+  {
+    "date": "2026-12-12",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "DhKRjZEvnu8",
+    "stories": [
+      {
+        "video_id": "DhKRjZEvnu8",
+        "title": "Score 3 out of 3 on This Roblox Quiz #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Epic Minigames",
+          "Dress to Impress",
+          "Grow a Garden"
+        ],
+        "words": 94,
+        "seconds": 41,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_003.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      },
+      {
+        "video_id": "3ho3zRybj1s",
+        "title": "Roblox Pick One: Sparkle Hatch Heroes #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a chest: one, two, or three.",
+        "words": 62,
+        "seconds": 28,
+        "publish_at": "2026-12-13T01:02:25Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_038.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "TxCP-jH2PGk",
+        "title": "Roblox Would You Rather: Impossible Choices #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather hatch a legendary pet that sleeps all day, or hatch a common pet that gives you free Robux hugs?",
+        "words": 96,
+        "seconds": 41,
+        "publish_at": "2026-12-13T09:02:25Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_037.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49000751408"
   }
 ]
