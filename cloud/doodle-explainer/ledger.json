@@ -883,5 +883,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48920528175"
+  },
+  {
+    "date": "2026-12-13",
+    "at": "2026-12-13T01:23:57Z",
+    "kind": "short",
+    "topic": "Why You Put Things Off Even When It Hurts / Why Won't That Song Leave Your Head?",
+    "video_id": "jlcj4rksajw",
+    "videos": [
+      {
+        "video_id": "jlcj4rksajw",
+        "title": "Why You Put Things Off Even When It Hurts",
+        "question": "Why do we procrastinate even when we know it makes things worse?",
+        "category": "psychology of everyday life (why we procrastinate, deja vu, cringe)",
+        "words": 135,
+        "scenes": 8,
+        "seconds": 52,
+        "publish_at": null
+      },
+      {
+        "video_id": "lk7JJbZubXA",
+        "title": "Why Won't That Song Leave Your Head?",
+        "question": "Why do songs get stuck in your head?",
+        "category": "psychology of everyday life",
+        "words": 135,
+        "scenes": 9,
+        "seconds": 50,
+        "publish_at": "2026-12-13T09:23:57Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49050734768"
   }
 ]
