@@ -2112,5 +2112,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/48995189558"
+  },
+  {
+    "date": "2026-12-13",
+    "kind": "video",
+    "film": "Quicksand",
+    "year": 1950,
+    "theme": "Public domain classics",
+    "topic": "Quicksand (1950)",
+    "video_id": "2lsiPVMy8_U",
+    "title": "Broke Mechanic Steals Twenty Dollars for a Date and Ends Up Running From a Murder Charge",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T15:20:52+00:00",
+    "duration_seconds": 741,
+    "words": 2993,
+    "acts": 14,
+    "transcript": "archive-asr",
+    "cues": 648,
+    "plot_reference": true,
+    "beats": 106,
+    "shots": 304,
+    "film_file": "archive.org/Quicksand_clear/Quicksand.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "gJes1-7I1WQ",
+        "title": "He Has 24 Hours to Find $100 or Go to Prison #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-13T16:20:52Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "ECgyw9nWsr0",
+        "title": "Broke and Furious, He Takes Fifty Dollars by Force #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-14T16:20:52Z",
+        "act_index": 5
+      },
+      {
+        "video_id": "N13tLRwQOD8",
+        "title": "The One Question That Might Save a Killer From the Rope #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-15T16:20:52Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49124851665"
   }
 ]
