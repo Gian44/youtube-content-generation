@@ -919,5 +919,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49050734768"
+  },
+  {
+    "date": "2026-12-13",
+    "at": "2026-12-13T07:58:41Z",
+    "kind": "long",
+    "topic": "Seven Cooking Rules That Are Secretly Physics",
+    "video_id": "uJHrqsHoDYE",
+    "videos": [
+      {
+        "video_id": "uJHrqsHoDYE",
+        "title": "Seven Cooking Rules That Are Secretly Physics",
+        "question": "Cooking rules that look random but have physics",
+        "category": "food and cooking science",
+        "words": 1845,
+        "scenes": 65,
+        "seconds": 707,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 15,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49084448029"
   }
 ]
