@@ -2397,5 +2397,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49000751408"
+  },
+  {
+    "date": "2026-12-13",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, guess_the_game, would_you_rather",
+    "video_id": "dj1d2v2N0Mk",
+    "stories": [
+      {
+        "video_id": "dj1d2v2N0Mk",
+        "title": "Roblox Pick One: Moonlit Mix-Up #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a gift box: one, two, or three.",
+        "words": 62,
+        "seconds": 29,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_016.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "-kw_U9Jke4U",
+        "title": "Roblox Mystery Game Challenge #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Adopt Me!",
+          "Natural Disaster Survival",
+          "Bee Swarm Simulator"
+        ],
+        "words": 89,
+        "seconds": 40,
+        "publish_at": "2026-12-14T00:10:50Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_025.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "kDfp3B0e9AU",
+        "title": "Roblox Would You Rather: Tycoon Tycoon Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather build a pizza factory that makes pizza nonstop, or build a candy conveyor belt that never stops?",
+        "words": 94,
+        "seconds": 43,
+        "publish_at": "2026-12-14T08:10:50Z",
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_017.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49131887244"
   }
 ]
