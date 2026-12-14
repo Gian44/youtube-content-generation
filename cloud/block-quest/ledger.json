@@ -2465,5 +2465,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49131887244"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "GRk09pq7VBQ",
+    "stories": [
+      {
+        "video_id": "GRk09pq7VBQ",
+        "title": "The Roblox Game Guessing Round #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Work at a Pizza Place",
+          "Royale High",
+          "Build A Boat For Treasure"
+        ],
+        "words": 94,
+        "seconds": 45,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_028.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "7jUNtH6Vlfc",
+        "title": "Roblox Pick One: Door and Potion Party #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a door: one, two, or three.",
+        "words": 66,
+        "seconds": 30,
+        "publish_at": "2026-12-15T01:39:24Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_049.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "vm2zuGR-JWs",
+        "title": "Roblox Would You Rather: Tycoon Tycoon Showdown #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather build a tycoon where cash rains from the sky, or build a tycoon where your droppers hatch into pets?",
+        "words": 104,
+        "seconds": 45,
+        "publish_at": "2026-12-15T09:39:24Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_006.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49349172190"
   }
 ]
