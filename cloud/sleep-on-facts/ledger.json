@@ -4385,5 +4385,22 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×8,gemini-3.8-flash-lite-tts×6)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49116185853"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "marathon",
+    "topic": "Marathon: Sahara, Mount Fuji, Mauna Loa",
+    "category": "earth & geology (volcanoes, caves, glaciers, deserts)",
+    "video_id": "UKm5TQ9dpJI",
+    "title": "6 Hours of Earth Facts to Fall Asleep To | Sahara, Mount Fuji & Mauna Loa",
+    "privacy": "public",
+    "publish_at": null,
+    "duration_seconds": 21629,
+    "segments": [
+      "fTwOqHfzUQs",
+      "88Fhld-B1fw",
+      "_iQgTMpUeOk"
+    ],
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49207871392"
   }
 ]
