@@ -945,5 +945,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49084448029"
+  },
+  {
+    "date": "2026-12-14",
+    "at": "2026-12-14T01:13:38Z",
+    "kind": "short",
+    "topic": "The biggest wave ever recorded wasn't from a storm / Why Some Moments Feel Like You've Already Lived Them",
+    "video_id": "wsWQAq2NuVU",
+    "videos": [
+      {
+        "video_id": "wsWQAq2NuVU",
+        "title": "The biggest wave ever recorded wasn't from a storm",
+        "question": "What is the biggest wave ever recorded, and why wasn't a storm to blame?",
+        "category": "the ocean and its extremes",
+        "words": 136,
+        "scenes": 8,
+        "seconds": 56,
+        "publish_at": null
+      },
+      {
+        "video_id": "oMwC_RyZhNA",
+        "title": "Why Some Moments Feel Like You've Already Lived Them",
+        "question": "Why does a moment sometimes feel like you've lived it before?",
+        "category": "psychology of everyday life",
+        "words": 135,
+        "scenes": 8,
+        "seconds": 50,
+        "publish_at": "2026-12-14T09:13:38Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49190018333"
   }
 ]
