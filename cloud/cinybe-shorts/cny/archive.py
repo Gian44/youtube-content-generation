@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -20,6 +21,16 @@ VIDEO_EXTS = (".mp4", ".mkv", ".m4v", ".avi", ".mpeg", ".mpg", ".mov", ".ogv")
 PREFERRED = (".mp4", ".mkv", ".m4v")
 MIN_BYTES = 150_000_000               # smaller files on a feature-film item are trailers, clips or thumbnails
 LOW_RES_MARKS = ("512kb", ".ia.mp4", "preview", "trailer", "sample")      # the Archive's own derivatives, extras
+# A print ripped from a commercial Blu-ray, a streaming service or a scene release is a restoration its rights holder
+# registers with Content ID even when the film itself is public domain (manager, 2026-11-25 and 2026-12-14: Reefer
+# Madness was cut from "…1080p.WEBRip.x264-[YTS.AM].mp4", the only large file of its item). Such a file is never
+# taken; a DVD-era or broadcast transfer of the same item is. Prevention only: nothing here changes the footage.
+RIP_MARKS = re.compile(r"blu[-._ ]?ray|b[dr][-._ ]?rip|web[-._ ]?(?:rip|dl)|hd[-._ ]?rip|remux|criterion|yts|yify|rarbg", re.I)
+
+
+def is_rip(name: str) -> bool:
+    """Pure: the file or item name carries the mark of a Blu-ray, WEB or scene rip."""
+    return bool(RIP_MARKS.search(name or ""))
 
 
 @dataclass
@@ -53,14 +64,18 @@ def item_files(identifier: str) -> list[ArchiveFile]:
     return out
 
 
-def best_video(files: list[ArchiveFile], *, max_bytes: int = 6_000_000_000, min_bytes: int = MIN_BYTES) -> ArchiveFile | None:
-    """Pure: the largest proper video file (mp4/mkv first), skipping the Archive's low-res derivatives."""
+def best_video(files: list[ArchiveFile], *, max_bytes: int = 6_000_000_000, min_bytes: int = MIN_BYTES,
+               allow_rips: bool = False) -> ArchiveFile | None:
+    """Pure: the largest proper video file (mp4/mkv first), skipping the Archive's low-res derivatives and, unless
+    ``allow_rips``, any file named as a Blu-ray, WEB or scene rip (None when the item has nothing else)."""
     cands = []
     for f in files:
         low = f.name.lower()
         if f.ext not in VIDEO_EXTS or f.size < min_bytes or f.size > max_bytes:
             continue
         if f.ext == ".ogv" or any(m in low for m in LOW_RES_MARKS):
+            continue
+        if not allow_rips and is_rip(f.name):
             continue
         cands.append(((1 if f.ext in PREFERRED else 0), f.size, f))
     if not cands:
@@ -146,7 +161,13 @@ def fetch(identifier: str, work: Path, *, max_bytes: int = 6_000_000_000) -> tup
     """Download the item's best video (and its .srt when it has one) into ``work/film/``; returns
     (video_path, srt_path | None, the chosen file, whether that .srt is the Archive's ASR one)."""
     files = item_files(identifier)
-    video = best_video(files, max_bytes=max_bytes)
+    video = None if is_rip(identifier) else best_video(files, max_bytes=max_bytes)
+    passed = best_video(files, max_bytes=max_bytes, allow_rips=True)
+    if video is None and passed is not None:
+        raise RuntimeError(f"Internet Archive item {identifier} has only a Blu-ray, WEB or scene rip ({passed.name}); "
+                           "not used — name an older transfer of the film in films.yml")
+    if passed is not None and passed.name != video.name:
+        print(f"film file: passing over the rip {passed.name}", flush=True)
     if video is None:
         raise RuntimeError(f"Internet Archive item {identifier} has no usable video file "
                            f"({len(files)} files; videos: {[f.name for f in files if f.ext in VIDEO_EXTS][:6]})")

@@ -155,3 +155,36 @@ def test_fetch_film_from_archive(tmp_path, monkeypatch):
     assert files.video_path.endswith("source.mp4") and files.srt_asr and files.video_key == "archive.org/Detour/Detour.MPEG" and files.size == 1_783_000_000
     monkeypatch.setattr(archive, "fetch", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("item gone")))
     assert store.fetch_film(cfg, store.archive_files("detour-1945", "Detour"), work / "x") is None
+
+
+def test_rips_are_never_taken(tmp_path, monkeypatch):
+    rip = _f("Reefer.Madness.1936.1080p.WEBRip.x264-[YTS.AM].mp4", 1400, "h.264")
+    old = _f("reefer_madness.mp4", 450, "h.264")
+    assert archive.best_video([rip]) is None and archive.best_video([rip], allow_rips=True) is rip
+    assert archive.best_video([rip, old]) is old                                       # the smaller old transfer wins
+    for name in ("My.Man.Godfrey.1936.Criterion.BluRay.1080p.mkv", "A.Star.Is.Born.1937.720p.Blu-Ray.x264.mp4", "x.BRRip.mp4",
+                 "x.BDRip.mkv", "Film.WEB-DL.1080p.mkv", "film.1080p.web.rip.mp4", "Film.2160p.REMUX.mkv", "film-YIFY.mp4"):
+        assert archive.is_rip(name), name
+    for name in ("Quicksand.mp4", "the_brain_that_wouldnt_die.mp4", "Big_Combo_1955.mp4", "NightOfTheLivingDead_DVD5.mpg",
+                 "gullivers_travels1939.mp4", "Teenagers_from_Outer_Space.mp4", "TerrorByNight1946.mp4", "Africa_Screams_512kb.mp4",
+                 "his_girl_friday.mp4", "McLintock_widescreen.mp4", "bride_of_the_monster.avi", "Hitch_Hiker.mp4"):
+        assert not archive.is_rip(name), name
+    monkeypatch.setattr(archive, "item_files", lambda identifier: [rip])
+    try:
+        archive.fetch("reefer-madness-1936-by-louis-j.-gasnier", tmp_path)
+        raise AssertionError("a rip-only item must not be fetched")
+    except RuntimeError as exc:
+        assert "only a Blu-ray, WEB or scene rip" in str(exc)
+    cfg = config.Config(work_dir=str(tmp_path))
+    assert store.fetch_film(cfg, store.archive_files("reefer-madness-1936", "reefer-madness-1936-by-louis-j.-gasnier"), tmp_path / "w") is None
+    got = {}
+    monkeypatch.setattr(archive, "item_files", lambda identifier: [rip, old])
+    monkeypatch.setattr(archive, "download", lambda url, dest, **k: got.setdefault("url", url) and Path(dest).write_bytes(b"x") and dest)
+    video, srt, chosen, asr = archive.fetch("some_item", tmp_path / "ok")
+    assert chosen is old and got["url"].endswith("/reefer_madness.mp4")
+    monkeypatch.setattr(archive, "item_files", lambda identifier: [old])               # an item named as a rip is a rip throughout
+    try:
+        archive.fetch("the-man-with-the-golden-arm-1955-1080p-bluray-x265", tmp_path / "id")
+        raise AssertionError("an item named as a rip must not be fetched")
+    except RuntimeError as exc:
+        assert "rip" in str(exc)
