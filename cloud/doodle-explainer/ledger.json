@@ -981,5 +981,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49190018333"
+  },
+  {
+    "date": "2026-12-15",
+    "at": "2026-12-15T03:34:53Z",
+    "kind": "long",
+    "topic": "7 Accidents That Quietly Changed How We Live",
+    "video_id": "eefSA7HFgeE",
+    "videos": [
+      {
+        "video_id": "eefSA7HFgeE",
+        "title": "7 Accidents That Quietly Changed How We Live",
+        "question": "Accidental discoveries that changed how we live",
+        "category": "engineering projects and inventions that almost happened",
+        "words": 1781,
+        "scenes": 65,
+        "seconds": 724,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 15,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49455824367"
   }
 ]
