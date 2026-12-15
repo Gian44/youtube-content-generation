@@ -2178,5 +2178,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49124851665"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "video",
+    "film": "White Zombie",
+    "year": 1932,
+    "theme": "Public domain classics",
+    "topic": "White Zombie (1932)",
+    "video_id": "4jWsULcAOsY",
+    "title": "Man Pays a Voodoo Master to Steal a Bride, Then Begs to Undo It When She Is Dead",
+    "privacy": "public",
+    "uploaded_at": "2026-12-15T08:28:41+00:00",
+    "duration_seconds": 545,
+    "words": 2100,
+    "acts": 13,
+    "transcript": "whisper",
+    "cues": 304,
+    "plot_reference": true,
+    "beats": 94,
+    "shots": 225,
+    "film_file": "archive.org/white_zombie/white_zombie.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "N79LaPMQqoQ",
+        "title": "He Wants Her Gone Before the Wedding and Wants Everything #Shorts",
+        "seconds": 29,
+        "publish_at": "2026-12-15T09:28:41Z",
+        "act_index": 2
+      },
+      {
+        "video_id": "JRc7vH392pw",
+        "title": "The Bride Collapses Minutes After the Vow #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-16T09:28:41Z",
+        "act_index": 5
+      },
+      {
+        "video_id": "JCV8S0dA11M",
+        "title": "She Raises a Knife to Her Husband and Cannot Stop #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-17T09:28:41Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 4,
+        "after": 1,
+        "rewritten": 3
+      },
+      "shorts": {
+        "before": 1,
+        "after": 0,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 6,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49493862349"
   }
 ]
