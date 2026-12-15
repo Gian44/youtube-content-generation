@@ -1007,5 +1007,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49455824367"
+  },
+  {
+    "date": "2026-12-15",
+    "at": "2026-12-15T06:54:49Z",
+    "kind": "short",
+    "topic": "Why Metal Feels Colder Than Wood (It Isn't) / What If the Earth Suddenly Stopped Spinning?",
+    "video_id": "1oPAbc9mVw4",
+    "videos": [
+      {
+        "video_id": "1oPAbc9mVw4",
+        "title": "Why Metal Feels Colder Than Wood (It Isn't)",
+        "question": "Why does metal feel colder than wood when they're in the same room?",
+        "category": "Weird laws of nature",
+        "words": 136,
+        "scenes": 8,
+        "seconds": 54,
+        "publish_at": null
+      },
+      {
+        "video_id": "55St39ZSz1k",
+        "title": "What If the Earth Suddenly Stopped Spinning?",
+        "question": "What would happen if the Earth suddenly stopped spinning?",
+        "category": "What would happen if... (physics and survival thought experiments)",
+        "words": 125,
+        "scenes": 8,
+        "seconds": 52,
+        "publish_at": "2026-12-15T14:54:49Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 11,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49482981233"
   }
 ]
