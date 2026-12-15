@@ -97,6 +97,15 @@ def quicken(paths: list[str], out_dir: Path, cfg: Config) -> list[str]:
     return out
 
 
+def richer_transcript(cues: list, how: str, transcript: str, more: list, *, min_cues: int, max_chars: int) -> tuple[list, str, str]:
+    """A second transcript of the same file (whisper) replaces a thin one only when it has enough cues and more text."""
+    if len(more) >= min_cues:
+        text = align.transcript_lines(more, max_chars=max_chars)
+        if len(text) > len(transcript):
+            return more, "whisper", text
+    return cues, how, transcript
+
+
 def give_up(cfg: Config, film: films.Film, files: store.FilmFiles, *, today: str, reason: str) -> int:
     """A dead end (too few cues, no shots, planning failed). An Archive film gets a ``kind: skipped`` ledger row so
     the queue moves on instead of downloading it again tomorrow; Gian's own file stays queued (he fixes the file,
@@ -225,6 +234,15 @@ def run(cfg: Config, *, shorts_enabled: bool = True) -> int:
     if len(cues) < cfg.min_cues:
         return give_up(cfg, film, film_files, today=today, reason=f"only {len(cues)} dialogue cues ({how}); the recap is written from the dialogue")
     transcript = align.transcript_lines(cues, max_chars=cfg.transcript_max_chars)
+    if len(transcript) < cfg.min_transcript_chars and how == "archive-asr":
+        # the Archive's machine transcript misses most of the dialogue on some old prints: hear the film ourselves
+        print(f"transcript: only {len(transcript)} chars from the Archive's transcript; transcribing on the CPU (faster-whisper)…", flush=True)
+        cues, how, transcript = richer_transcript(cues, how, transcript,
+                                                  align.transcribe(film_files.video_path, work, model=cfg.whisper_model),
+                                                  min_cues=cfg.min_cues, max_chars=cfg.transcript_max_chars)
+    if len(transcript) < cfg.min_transcript_chars:
+        return give_up(cfg, film, film_files, today=today,
+                       reason=f"only {len(transcript)} characters of dialogue ({how}, {cfg.min_transcript_chars} needed); the recap is written from the dialogue")
     (work / "transcript.txt").write_text(transcript, encoding="utf-8")
     print(f"transcript: {len(cues)} cues ({how}) · {len(transcript) // 1000}k chars", flush=True)
     meta, plot = reference_plot(cfg, film, work)

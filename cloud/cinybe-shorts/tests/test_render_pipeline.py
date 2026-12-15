@@ -147,3 +147,18 @@ def test_quicken_caps_pauses_and_speeds_up_each_chunk(tmp_path):
     assert pipeline.quicken([src], tmp_path / "fast", cfg) == out                   # resumable
     cfg.voice_tempo, cfg.voice_tighten = 1.0, ""
     assert pipeline.quicken([src], tmp_path / "x", cfg) == [src]
+
+
+def test_a_thin_archive_transcript_is_replaced_only_by_a_richer_one():
+    from cny import align, pipeline
+    from cny.config import Config
+    thin = [align.Cue(float(i * 20), float(i * 20 + 2), "Yes.") for i in range(130)]
+    rich = [align.Cue(float(i * 10), float(i * 10 + 4), "They carried her out of the mill before sunrise.") for i in range(200)]
+    t = align.transcript_lines(thin, max_chars=90000)
+    cues, how, text = pipeline.richer_transcript(thin, "archive-asr", t, rich, min_cues=120, max_chars=90000)
+    assert how == "whisper" and cues is rich and len(text) > len(t)
+    for worse in ([], rich[:50], thin[:125]):                       # no whisper, too few cues, no more text: keep the first
+        assert pipeline.richer_transcript(thin, "archive-asr", t, worse, min_cues=120, max_chars=90000) == (thin, "archive-asr", t)
+    cfg = Config()
+    assert 7500 < cfg.min_transcript_chars < 8500                    # White Zombie 5k: out; Gulliver's Travels 10k: in
+    assert len(t) < cfg.min_transcript_chars < len(text)

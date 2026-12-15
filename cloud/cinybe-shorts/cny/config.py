@@ -100,6 +100,11 @@ class Config:
     whisper_model: str = "small"         # faster-whisper, CPU int8, only when there is no .srt
     min_cues: int = 120                  # fewer dialogue cues than this = not a usable transcript (nothing posted)
     transcript_max_chars: int = 90000    # ≈ 22k tokens of "[mm:ss] dialogue" lines for the acts call
+    min_transcript_chars_per_word: float = 2.7   # the recap is written from the dialogue: a transcript with fewer
+                                        # characters than this per target word (about 8,000 at 2,984 words) cannot carry
+                                        # the word floor. White Zombie's Archive transcript had 5k characters and nine
+                                        # drafts in three runs came in at 1,331 to 1,965 words against 2,088 (2026-12-14);
+                                        # the thinnest that made a recap had 10k (Gulliver's Travels, 2,196 words)
     film_dim: float = 1.0
     delete_after: bool = True            # the store is a queue: a published film's file is removed
     # films the pipeline fetches itself (Gian, 2026-11-08): public-domain prints on the Internet Archive, one
@@ -122,6 +127,11 @@ class Config:
     @property
     def target_words(self) -> int:
         return int(self.target_minutes * self.words_per_minute)
+
+    @property
+    def min_transcript_chars(self) -> int:
+        """Fewer characters of dialogue than this = too little to write the recap from (see the field's comment)."""
+        return int(self.target_words * self.min_transcript_chars_per_word)
 
     @property
     def max_long_words(self) -> int | None:
