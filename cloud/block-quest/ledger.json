@@ -2533,5 +2533,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49349172190"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, would_you_rather, guess_the_game",
+    "video_id": "JbkrFC1aztI",
+    "stories": [
+      {
+        "video_id": "JbkrFC1aztI",
+        "title": "Roblox Pick One: Glow Jungle Gems #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a chest: one, two, or three.",
+        "words": 66,
+        "seconds": 28,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_002.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      },
+      {
+        "video_id": "IN2NBvdU18g",
+        "title": "Roblox Would You Rather: Robux Rewards Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather spend all your Robux on one giant glowing wings accessory, or spend all your Robux on a hundred tiny silly hats?",
+        "words": 111,
+        "seconds": 45,
+        "publish_at": "2026-12-15T19:34:07Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_014.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "7yh0BQWuyeY",
+        "title": "How Fast Can You Name These Roblox Games #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Lumber Tycoon 2",
+          "Welcome to Bloxburg",
+          "Blox Fruits"
+        ],
+        "words": 89,
+        "seconds": 39,
+        "publish_at": "2026-12-16T03:34:07Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_031.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49529675498"
   }
 ]
