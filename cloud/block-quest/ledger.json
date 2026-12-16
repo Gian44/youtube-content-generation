@@ -2601,5 +2601,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49529675498"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "FaPJEASK9bQ",
+    "stories": [
+      {
+        "video_id": "FaPJEASK9bQ",
+        "title": "Roblox Clue Challenge: Name All 3 #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Brookhaven RP",
+          "Jailbreak",
+          "Theme Park Tycoon 2"
+        ],
+        "words": 91,
+        "seconds": 40,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_052.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "n_hnEohawvY",
+        "title": "Roblox Pick One: Mystery Egg Edition #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick an egg: one, two, or three.",
+        "words": 65,
+        "seconds": 30,
+        "publish_at": "2026-12-16T21:36:48Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_005.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "0rg2ozGuJFk",
+        "title": "Roblox Would You Rather: Trading Post Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather trade your rarest pet for a mystery egg, or trade your rarest pet for a golden crown?",
+        "words": 91,
+        "seconds": 39,
+        "publish_at": "2026-12-17T05:36:48Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_003.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49808523760"
   }
 ]
