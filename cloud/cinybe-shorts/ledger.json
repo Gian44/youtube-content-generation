@@ -2244,5 +2244,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49493862349"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "video",
+    "film": "The Red House",
+    "year": 1947,
+    "theme": "Public domain classics",
+    "topic": "The Red House (1947)",
+    "video_id": "MFXiHGhjvkg",
+    "title": "Farmer Hires a Teen Hand and Forbids the Woods but the Truth Buried There Gets His Sister Killed",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T13:18:16+00:00",
+    "duration_seconds": 636,
+    "words": 2545,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 681,
+    "plot_reference": true,
+    "beats": 114,
+    "shots": 267,
+    "film_file": "archive.org/TheRedHouse/The_Red_House.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "bGsgS_sNDa0",
+        "title": "She Went to Burn Down the Forbidden House and Never Came Back #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-16T14:18:16Z",
+        "act_index": 10
+      },
+      {
+        "video_id": "Vy3hQshzDHM",
+        "title": "The Man Who Raised Her Killed Her Parents and Buried Them Nearby #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-17T14:18:16Z",
+        "act_index": 11
+      },
+      {
+        "video_id": "5ptIJ9qL6zQ",
+        "title": "He Mistakes Her for the Woman He Killed and Tries to Do It Again #Shorts",
+        "seconds": 21,
+        "publish_at": "2026-12-18T14:18:16Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 2,
+        "after": 0,
+        "rewritten": 2
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49800962836"
   }
 ]
