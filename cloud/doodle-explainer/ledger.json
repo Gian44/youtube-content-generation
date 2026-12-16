@@ -1079,5 +1079,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49718425196"
+  },
+  {
+    "date": "2026-12-16",
+    "at": "2026-12-16T17:57:00Z",
+    "kind": "long",
+    "topic": "Seven Old Myths That Turned Out to Be True",
+    "video_id": "u6TCbdWwX24",
+    "videos": [
+      {
+        "video_id": "u6TCbdWwX24",
+        "title": "Seven Old Myths That Turned Out to Be True",
+        "question": "Old myths that turned out to be true",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 1983,
+        "scenes": 62,
+        "seconds": 796,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 14,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49865190447"
   }
 ]
