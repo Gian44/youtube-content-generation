@@ -2669,5 +2669,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49808523760"
+  },
+  {
+    "date": "2026-12-17",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, would_you_rather, guess_the_game",
+    "video_id": "FeHpin8jVzs",
+    "stories": [
+      {
+        "video_id": "FeHpin8jVzs",
+        "title": "Roblox Pick One: Bubble Nest Bonanza #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick an egg: one, two, or three.",
+        "words": 60,
+        "seconds": 27,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_008.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "jOCjvgooMyI",
+        "title": "Roblox Would You Rather: Pet Parade Picks #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather ride a giant pet turtle through Adopt Me, or fly a tiny pet bat around Adopt Me?",
+        "words": 86,
+        "seconds": 36,
+        "publish_at": "2026-12-17T21:10:39Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_020.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "QiJfDOntPgY",
+        "title": "Roblox Game Riddles: Round of 3 #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Dress to Impress",
+          "Grow a Garden",
+          "Epic Minigames"
+        ],
+        "words": 90,
+        "seconds": 40,
+        "publish_at": "2026-12-18T05:10:39Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_014.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50059705944"
   }
 ]
