@@ -1105,5 +1105,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49865190447"
+  },
+  {
+    "date": "2026-12-17",
+    "at": "2026-12-17T01:51:29Z",
+    "kind": "short",
+    "topic": "Can a frog freeze solid and come back to life? / Why a spinning top doesn't just fall over",
+    "video_id": "F5nlmSdfFxY",
+    "videos": [
+      {
+        "video_id": "F5nlmSdfFxY",
+        "title": "Can a frog freeze solid and come back to life?",
+        "question": "Can a frog freeze solid in winter and come back to life?",
+        "category": "animals that break the rules",
+        "words": 144,
+        "scenes": 8,
+        "seconds": 55,
+        "publish_at": null
+      },
+      {
+        "video_id": "QAzn7jpkdkk",
+        "title": "Why a spinning top doesn't just fall over",
+        "question": "Why does a spinning top stay upright instead of falling over?",
+        "category": "weird laws of nature",
+        "words": 130,
+        "scenes": 8,
+        "seconds": 53,
+        "publish_at": "2026-12-17T09:51:29Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49954050924"
   }
 ]
