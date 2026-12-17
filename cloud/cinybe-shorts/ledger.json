@@ -2310,5 +2310,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49800962836"
+  },
+  {
+    "date": "2026-12-17",
+    "kind": "video",
+    "film": "The Bat",
+    "year": 1959,
+    "theme": "Public domain classics",
+    "topic": "The Bat (1959)",
+    "video_id": "CMqXLHyLIeo",
+    "title": "Mystery Writer Rents a Country House Where a Masked Killer Hunts and Hides a Million",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T12:22:30+00:00",
+    "duration_seconds": 724,
+    "words": 2800,
+    "acts": 12,
+    "transcript": "archive-asr",
+    "cues": 676,
+    "plot_reference": true,
+    "beats": 106,
+    "shots": 296,
+    "film_file": "archive.org/The_Bat.mpeg/The_Bat.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "bZjFly7O828",
+        "title": "Banker Steals a Million and Forces a Doctor to Help Fake His Death #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-17T13:22:30Z",
+        "act_index": 2
+      },
+      {
+        "video_id": "cdRPL52YtbE",
+        "title": "Mystery Writer's Landlord Dies and Now His Nephew Is Torn Apart #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-18T13:22:30Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "G9YlFb2kolw",
+        "title": "Writer Hunting a Killer Vanishes From a Locked House #Shorts",
+        "seconds": 28,
+        "publish_at": "2026-12-19T13:22:30Z",
+        "act_index": 9
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 8,
+        "after": 3,
+        "rewritten": 5
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50046897653"
   }
 ]
