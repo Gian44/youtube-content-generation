@@ -2737,5 +2737,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50059705944"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, would_you_rather, guess_the_game",
+    "video_id": "lwMmCgntsJA",
+    "stories": [
+      {
+        "video_id": "lwMmCgntsJA",
+        "title": "Roblox Pick One: Cloud Carnival Quest #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a portal: one, two, or three.",
+        "words": 61,
+        "seconds": 29,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_009.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      },
+      {
+        "video_id": "rDAWJZgUVQI",
+        "title": "Roblox Would You Rather: Obby Adventure Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather climb an obby made entirely of bouncy pillows, or slide down an obby made entirely of rainbow slides?",
+        "words": 101,
+        "seconds": 44,
+        "publish_at": "2026-12-18T20:51:34Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_012.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "s3IZesqVMbY",
+        "title": "Bet You Miss the Last Roblox Game #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Adopt Me!",
+          "Natural Disaster Survival",
+          "Bee Swarm Simulator"
+        ],
+        "words": 91,
+        "seconds": 41,
+        "publish_at": "2026-12-19T04:51:34Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_030.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50298090780"
   }
 ]
