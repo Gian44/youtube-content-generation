@@ -1141,5 +1141,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/49954050924"
+  },
+  {
+    "date": "2026-12-18",
+    "at": "2026-12-18T00:49:28Z",
+    "kind": "short",
+    "topic": "Why Airplane Window Corners Are Round / Why Rainbows Are Really Full Circles",
+    "video_id": "x8X3WxF1E98",
+    "videos": [
+      {
+        "video_id": "x8X3WxF1E98",
+        "title": "Why Airplane Window Corners Are Round",
+        "question": "Why do airplane windows have rounded corners?",
+        "category": "engineering projects and inventions that almost happened",
+        "words": 128,
+        "scenes": 8,
+        "seconds": 49,
+        "publish_at": null
+      },
+      {
+        "video_id": "mAqsvZ666ps",
+        "title": "Why Rainbows Are Really Full Circles",
+        "question": "Why do rainbows form a circle?",
+        "category": "weird laws of nature",
+        "words": 150,
+        "scenes": 8,
+        "seconds": 54,
+        "publish_at": "2026-12-18T08:49:28Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50195539770"
   }
 ]
