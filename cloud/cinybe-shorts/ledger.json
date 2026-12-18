@@ -2376,5 +2376,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50046897653"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "video",
+    "film": "Woman on the Run",
+    "year": 1950,
+    "theme": "Public domain classics",
+    "topic": "Woman on the Run (1950)",
+    "video_id": "IpwnezWd76Q",
+    "title": "Only Witness to a Murder Vanishes and His Wife Discovers the Helpful Reporter Is the Killer",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T12:02:30+00:00",
+    "duration_seconds": 613,
+    "words": 2466,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 680,
+    "plot_reference": true,
+    "beats": 111,
+    "shots": 261,
+    "film_file": "archive.org/Woman_on_the_Run/Woman_on_the_Run.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "XZC8EHUVQtQ",
+        "title": "He Walks His Dog and Becomes the Only Witness to a Murder #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-18T13:02:30Z",
+        "act_index": 0
+      },
+      {
+        "video_id": "zKiTKxGklWM",
+        "title": "Police Cut Off a Fugitive's Heart Medicine to Force Him Out #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-19T13:02:30Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "EeOEjf6kRks",
+        "title": "A Wife Races a Reporter to Save Her Husband From a Killer #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-20T13:02:30Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 2,
+        "after": 1,
+        "rewritten": 1
+      },
+      "shorts": {
+        "before": 1,
+        "after": 1,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50287220065"
   }
 ]
