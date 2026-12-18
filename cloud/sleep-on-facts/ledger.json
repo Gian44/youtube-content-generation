@@ -4739,5 +4739,87 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×8,gemini-3.8-flash-lite-tts×9)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50038114717"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Andromeda Constellation",
+    "category": "space & astronomy",
+    "wiki_title": "Andromeda (constellation)",
+    "video_id": "KPSqQ2RBqoQ",
+    "title": "Andromeda Constellation: The Andromeda Galaxy Is Our Nearest Large Neighbor | Space Facts for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-12-19T01:30:00Z",
+    "duration_seconds": 7137,
+    "words": 19130,
+    "images": 118,
+    "image_sources": {
+      "commons": 93,
+      "nasa": 1,
+      "pexels": 12,
+      "pixabay": 12
+    },
+    "story_format": "parts",
+    "title_variant": 3,
+    "timeline": {
+      "slots": 357,
+      "thing_slots": 166,
+      "cue_slots": 75,
+      "things_shown": 51,
+      "distinct_photos": 274,
+      "lag_median": 2.87,
+      "footage_slots": 15,
+      "footage_clips": 10
+    },
+    "short": {
+      "video_id": "_P71HRd15DE",
+      "title": "How Two Stars in Andromeda Orbit a Shared Point #Shorts",
+      "seconds": 20.0,
+      "publish_at": "2026-12-19T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "_P71HRd15DE",
+        "title": "How Two Stars in Andromeda Orbit a Shared Point #Shorts",
+        "seconds": 20.0,
+        "publish_at": "2026-12-19T02:30:00Z"
+      },
+      {
+        "video_id": "WRBa0BgrNhs",
+        "title": "Why Andromeda Never Appears in Far-Southern Skies #Shorts",
+        "seconds": 53.5,
+        "publish_at": "2026-12-19T10:30:00Z"
+      },
+      {
+        "video_id": "1SbJ4eDSq7A",
+        "title": "How Johann Bayer Named Andromeda's Stars With Letters #Shorts",
+        "seconds": 26.2,
+        "publish_at": "2026-12-19T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 34,
+      "after": 6,
+      "paragraphs": 273,
+      "rewritten": 29,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 5,
+        "metadiscourse": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 91,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 218,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50278080753"
   }
 ]
