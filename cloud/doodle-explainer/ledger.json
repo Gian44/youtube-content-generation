@@ -1177,5 +1177,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50195539770"
+  },
+  {
+    "date": "2026-12-18",
+    "at": "2026-12-18T13:49:20Z",
+    "kind": "long",
+    "topic": "Six Ocean Records That Sound Completely Made Up",
+    "video_id": "N2nnSh3y-CM",
+    "videos": [
+      {
+        "video_id": "N2nnSh3y-CM",
+        "title": "Six Ocean Records That Sound Completely Made Up",
+        "question": "Ocean records that sound made up but aren't",
+        "category": "the ocean and its extremes",
+        "words": 1874,
+        "scenes": 55,
+        "seconds": 733,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 13,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50308356147"
   }
 ]
