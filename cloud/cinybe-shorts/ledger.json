@@ -2442,5 +2442,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50287220065"
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "video",
+    "film": "Africa Screams",
+    "year": 1949,
+    "theme": "Public domain classics",
+    "topic": "Africa Screams (1949)",
+    "video_id": "wyjfL8efCJQ",
+    "title": "Clerk Sells a Fake Jungle Map to an Expedition Leader and Ends Up Chased by Cannibals",
+    "privacy": "public",
+    "uploaded_at": "2026-12-19T11:31:19+00:00",
+    "duration_seconds": 787,
+    "words": 3073,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 625,
+    "plot_reference": true,
+    "beats": 119,
+    "shots": 320,
+    "film_file": "archive.org/AfricaScreams/Africa_Screams.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "EOGF7IXlT9Y",
+        "title": "He Sold a Jungle Map That Turns Out to Be His Walk to Work #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-19T12:31:19Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "hjK21ECfTdE",
+        "title": "A Trail of Diamonds in the Jungle Leads Two Friends Into a Cannibal Trap #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-20T12:31:19Z",
+        "act_index": 8
+      },
+      {
+        "video_id": "fslhqeM9twc",
+        "title": "A Giant Ape Scatters an Entire Expedition and Takes the Treasure #Shorts",
+        "seconds": 22,
+        "publish_at": "2026-12-21T12:31:19Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 3,
+        "after": 0,
+        "rewritten": 3
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50479105111"
   }
 ]
