@@ -1203,5 +1203,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50308356147"
+  },
+  {
+    "date": "2026-12-19",
+    "at": "2026-12-19T00:43:13Z",
+    "kind": "short",
+    "topic": "Why Birds Don't Get Shocked on Power Lines / Why Our Calendar Skips Year Zero",
+    "video_id": "gG3CVxVww7M",
+    "videos": [
+      {
+        "video_id": "gG3CVxVww7M",
+        "title": "Why Birds Don't Get Shocked on Power Lines",
+        "question": "Why don't birds get electrocuted sitting on power lines?",
+        "category": "animals that break the rules",
+        "words": 116,
+        "scenes": 8,
+        "seconds": 42,
+        "publish_at": null
+      },
+      {
+        "video_id": "OQKv4DgO6FU",
+        "title": "Why Our Calendar Skips Year Zero",
+        "question": "Why is there no year zero in our calendar?",
+        "category": "everyday things with surprising histories (forks, money, calendars, toilets)",
+        "words": 112,
+        "scenes": 9,
+        "seconds": 50,
+        "publish_at": "2026-12-19T08:43:13Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50419957452"
   }
 ]
