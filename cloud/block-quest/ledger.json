@@ -2805,5 +2805,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50298090780"
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, would_you_rather, guess_the_game",
+    "video_id": "E5zi_A0kt-8",
+    "stories": [
+      {
+        "video_id": "E5zi_A0kt-8",
+        "title": "Roblox Pick One: Crystal Gate Giggles #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a portal: one, two, or three.",
+        "words": 63,
+        "seconds": 29,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_002.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "74c7-HGgWEs",
+        "title": "Roblox Would You Rather: Superpower Obby Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather run super fast through every obby you play, or jump so high you can touch the clouds?",
+        "words": 89,
+        "seconds": 39,
+        "publish_at": "2026-12-19T20:11:37Z",
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_005.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      },
+      {
+        "video_id": "FNLktkaktE4",
+        "title": "Roblox Players: Name These 3 Games #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Work at a Pizza Place",
+          "Royale High",
+          "Build A Boat For Treasure"
+        ],
+        "words": 92,
+        "seconds": 41,
+        "publish_at": "2026-12-20T04:11:37Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_004.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50485430556"
   }
 ]
