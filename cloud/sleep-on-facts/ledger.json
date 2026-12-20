@@ -4904,5 +4904,87 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×13,gemini-3.8-flash-lite-tts×3)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50474668606"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Neptune",
+    "category": "space & astronomy",
+    "wiki_title": "Neptune",
+    "video_id": "p9cjbTqq0Yc",
+    "title": "How Neptune Was Predicted Before Anyone Saw It | 2-Hour Space Documentary for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-12-21T01:30:00Z",
+    "duration_seconds": 6853,
+    "words": 18792,
+    "images": 55,
+    "image_sources": {
+      "commons": 29,
+      "nasa": 25,
+      "pexels": 1,
+      "pixabay": 0
+    },
+    "story_format": "story",
+    "title_variant": 1,
+    "timeline": {
+      "slots": 343,
+      "thing_slots": 210,
+      "cue_slots": 72,
+      "things_shown": 27,
+      "distinct_photos": 138,
+      "lag_median": 5.49,
+      "footage_slots": 51,
+      "footage_clips": 18
+    },
+    "short": {
+      "video_id": "oKsSS2bwQ5I",
+      "title": "Why Neptune Gives Off More Heat Than It Gets #Shorts",
+      "seconds": 49.5,
+      "publish_at": "2026-12-21T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "oKsSS2bwQ5I",
+        "title": "Why Neptune Gives Off More Heat Than It Gets #Shorts",
+        "seconds": 49.5,
+        "publish_at": "2026-12-21T02:30:00Z"
+      },
+      {
+        "video_id": "RVSLgJXyMmU",
+        "title": "Neptune Was Found the Evening the Letter Arrived #Shorts",
+        "seconds": 31.3,
+        "publish_at": "2026-12-21T10:30:00Z"
+      },
+      {
+        "video_id": "i9dBgasZyn0",
+        "title": "Why Neptune Was Hard to Study From Earth #Shorts",
+        "seconds": 28.3,
+        "publish_at": "2026-12-21T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 29,
+      "after": 11,
+      "paragraphs": 287,
+      "rewritten": 18,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 10,
+        "robotic_rhythm": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 83,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 166,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50612122945"
   }
 ]
