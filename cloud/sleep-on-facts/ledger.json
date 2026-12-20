@@ -4986,5 +4986,22 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50612122945"
+  },
+  {
+    "date": "2026-12-20",
+    "kind": "marathon",
+    "topic": "Marathon: Venus, Andromeda Constellation, Neptune",
+    "category": "space & astronomy",
+    "video_id": "uj0xNFQ80L0",
+    "title": "6 Hours of Space Facts to Fall Asleep To | Venus, Andromeda Constellation & Neptune",
+    "privacy": "public",
+    "publish_at": "2026-12-21T00:30:00Z",
+    "duration_seconds": 20799,
+    "segments": [
+      "I5qeEC8y0zY",
+      "KPSqQ2RBqoQ",
+      "p9cjbTqq0Yc"
+    ],
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50656062925"
   }
 ]
