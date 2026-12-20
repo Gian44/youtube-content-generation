@@ -2508,5 +2508,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50479105111"
+  },
+  {
+    "date": "2026-12-20",
+    "kind": "video",
+    "film": "The Chase",
+    "year": 1946,
+    "theme": "Public domain classics",
+    "topic": "The Chase (1946)",
+    "video_id": "nrA1TCBjk-o",
+    "title": "Honest Drifter Returns a Gangster's Wallet and Ends Up Driving the Boss's Wife to Havana",
+    "privacy": "public",
+    "uploaded_at": "2026-12-20T11:40:08+00:00",
+    "duration_seconds": 740,
+    "words": 2838,
+    "acts": 13,
+    "transcript": "whisper",
+    "cues": 254,
+    "plot_reference": true,
+    "beats": 108,
+    "shots": 294,
+    "film_file": "archive.org/TheChase_/TheChase.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "4Na1iJbtdig",
+        "title": "Dinner Host Walks His Rival Down to the Wine Cellar #Shorts",
+        "seconds": 29,
+        "publish_at": "2026-12-20T12:40:08Z",
+        "act_index": 2
+      },
+      {
+        "video_id": "IY7LwCpyGSY",
+        "title": "Murder Suspect's Knife Doesn't Match the Shopkeeper's Story #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-21T12:40:08Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "w1NjroOiTuE",
+        "title": "Gangster's Secret Pedal Sends His Car Into a Train #Shorts",
+        "seconds": 22,
+        "publish_at": "2026-12-22T12:40:08Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 11,
+        "after": 3,
+        "rewritten": 8
+      },
+      "shorts": {
+        "before": 1,
+        "after": 1,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50617377766"
   }
 ]
