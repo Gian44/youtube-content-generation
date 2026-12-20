@@ -1275,5 +1275,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50556357885"
+  },
+  {
+    "date": "2026-12-20",
+    "at": "2026-12-20T06:18:37Z",
+    "kind": "long",
+    "topic": "7 Brain Glitches You've Felt but Never Had Names For",
+    "video_id": "ex4zXJS3OAU",
+    "videos": [
+      {
+        "video_id": "ex4zXJS3OAU",
+        "title": "7 Brain Glitches You've Felt but Never Had Names For",
+        "question": "Everyday brain glitches everyone has felt but never named",
+        "category": "psychology of everyday life",
+        "words": 1911,
+        "scenes": 62,
+        "seconds": 704,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 15,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50590241393"
   }
 ]
