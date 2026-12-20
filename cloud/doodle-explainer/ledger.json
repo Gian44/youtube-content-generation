@@ -1239,5 +1239,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50419957452"
+  },
+  {
+    "date": "2026-12-19",
+    "at": "2026-12-19T23:56:52Z",
+    "kind": "short",
+    "topic": "Falling Feet First Into a Black Hole: What Happens? / Swiss cheese holes may start with hay dust",
+    "video_id": "AZn3yZSJVQU",
+    "videos": [
+      {
+        "video_id": "AZn3yZSJVQU",
+        "title": "Falling Feet First Into a Black Hole: What Happens?",
+        "question": "What would happen if you fell feet-first into a black hole?",
+        "category": "what would happen if...",
+        "words": 141,
+        "scenes": 8,
+        "seconds": 51,
+        "publish_at": null
+      },
+      {
+        "video_id": "lIDYrO5J9n0",
+        "title": "Swiss cheese holes may start with hay dust",
+        "question": "Why does Swiss cheese have holes?",
+        "category": "food and cooking science",
+        "words": 141,
+        "scenes": 8,
+        "seconds": 56,
+        "publish_at": "2026-12-20T07:56:52Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50556357885"
   }
 ]
