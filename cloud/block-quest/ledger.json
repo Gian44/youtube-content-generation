@@ -2873,5 +2873,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50485430556"
+  },
+  {
+    "date": "2026-12-20",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "xIeFnPyioeg",
+    "stories": [
+      {
+        "video_id": "xIeFnPyioeg",
+        "title": "Do You Know These 3 Roblox Games #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Lumber Tycoon 2",
+          "Welcome to Bloxburg",
+          "Blox Fruits"
+        ],
+        "words": 89,
+        "seconds": 38,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_004.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      },
+      {
+        "video_id": "aPMqTu__Hh8",
+        "title": "Roblox Pick One: Treasure Trail Tumble #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a chest: one, two, or three.",
+        "words": 65,
+        "seconds": 30,
+        "publish_at": "2026-12-20T20:21:58Z",
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_016.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      },
+      {
+        "video_id": "Fl5uKTDepf4",
+        "title": "Roblox Would You Rather: Impossible Picks #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather hatch a pet that changes color every single day, or hatch a pet that does a backflip on command?",
+        "words": 97,
+        "seconds": 41,
+        "publish_at": "2026-12-21T04:21:58Z",
+        "slop": null,
+        "gameplay": "Ig0r4CZ-IpM_011.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=Ig0r4CZ-IpM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 5,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50623981649"
   }
 ]
