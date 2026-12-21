@@ -111,6 +111,19 @@ themes:
       - {title: Attack of the Giant Leeches, year: 1959, archive: AttackOfTheGiantLeeches}
       - {title: The Wasp Woman, year: 1959, archive: The_Wasp_Women}
       - {title: A Bucket of Blood, year: 1959, archive: ABucketofBlood}
+      # Added 2026-12-21 (manager): nine films were left before the higher-risk block. None of these is on Wikipedia's
+      # list; each film's own Wikipedia article says in a sentence that it is in the public domain in the US (read
+      # 12-21), and the Archive file the run takes is an old transfer of 0.4 to 0.7 GB with no rip mark. The first four
+      # and the last are independents or defunct distributors (Eagle-Lion, PRC, DCA, McLendon, Premier/UA); the two
+      # Sherlock Holmes films are Universal's, from the same four-film public-domain set as Dressed to Kill and
+      # Terror by Night, which ran 12-03 and 12-04 without a claim.
+      - {title: He Walked by Night, year: 1948, archive: He_Walked_By_Night.avi}
+      - {title: Bluebeard, year: 1944, archive: Bluebeard}
+      - {title: "Please Murder Me!", year: 1956, archive: Please_Murder_Me_movie}
+      - {title: The Killer Shrews, year: 1959, archive: The_Killer_Shrews_1959}
+      - {title: The Woman in Green, year: 1945, archive: TheWomanInGreen1945}
+      - {title: Sherlock Holmes and the Secret Weapon, year: 1942, archive: secret_weapon}
+      - {title: Angel on My Shoulder, year: 1946, archive: angel_on_my_shoulder}
       # Higher claim risk, run last (2026-11-25): studios that still own these outside the US and claim on YouTube
       # (Columbia/Sony, Warner incl. the MGM library, Batjac) or a non-US co-production. His Girl Friday (Columbia) drew
       # a Sony Pictures claim; the 11 unclaimed recaps so far were independents or small/defunct distributors.
