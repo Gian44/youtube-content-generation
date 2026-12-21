@@ -1363,5 +1363,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50905143832"
+  },
+  {
+    "date": "2026-12-21",
+    "at": "2026-12-21T22:41:18Z",
+    "kind": "short",
+    "topic": "Why Does Brain Freeze Hit You So Fast? / Why Your Body Jolts Just as You Fall Asleep",
+    "video_id": "-TpTpDC--NA",
+    "videos": [
+      {
+        "video_id": "-TpTpDC--NA",
+        "title": "Why Does Brain Freeze Hit You So Fast?",
+        "question": "Why does brain freeze hit you so fast?",
+        "category": "your body's weird habits (yawning, hiccups, goosebumps, sleep, senses)",
+        "words": 152,
+        "scenes": 8,
+        "seconds": 56,
+        "publish_at": null
+      },
+      {
+        "video_id": "hPUCgS3PEsQ",
+        "title": "Why Your Body Jolts Just as You Fall Asleep",
+        "question": "Why do you jolt awake right as you're falling asleep?",
+        "category": "your body's weird habits",
+        "words": 115,
+        "scenes": 8,
+        "seconds": 47,
+        "publish_at": "2026-12-22T06:41:18Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50916630293"
   }
 ]
