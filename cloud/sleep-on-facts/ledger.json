@@ -5003,5 +5003,86 @@
       "p9cjbTqq0Yc"
     ],
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50656062925"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Maya Civilization",
+    "category": "history & ancient civilisations",
+    "wiki_title": "Maya civilization",
+    "video_id": "cP8zM8Xsnew",
+    "title": "How the Maya Tracked Time With Stars and Mathematics | Fall Asleep to 2 Hours of History",
+    "privacy": "public",
+    "publish_at": "2026-12-22T01:30:00Z",
+    "duration_seconds": 6979,
+    "words": 18870,
+    "images": 150,
+    "image_sources": {
+      "commons": 72,
+      "nasa": 0,
+      "pexels": 78,
+      "pixabay": 0
+    },
+    "story_format": "day",
+    "title_variant": 2,
+    "timeline": {
+      "slots": 349,
+      "thing_slots": 218,
+      "cue_slots": 63,
+      "things_shown": 52,
+      "distinct_photos": 245,
+      "lag_median": 3.79,
+      "footage_slots": 15,
+      "footage_clips": 5
+    },
+    "short": {
+      "video_id": "pRue1HYjBLI",
+      "title": "How Maya Builders Used Stone That Hardens With Age #Shorts",
+      "seconds": 19.1,
+      "publish_at": "2026-12-22T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "pRue1HYjBLI",
+        "title": "How Maya Builders Used Stone That Hardens With Age #Shorts",
+        "seconds": 19.1,
+        "publish_at": "2026-12-22T02:30:00Z"
+      },
+      {
+        "video_id": "CIolY-p7t08",
+        "title": "Why Maya Homes Stood on Stone Platforms #Shorts",
+        "seconds": 53.4,
+        "publish_at": "2026-12-22T10:30:00Z"
+      },
+      {
+        "video_id": "uCzTWe1fHDU",
+        "title": "The First Maya Temples Were Thatched Huts #Shorts",
+        "seconds": 24.3,
+        "publish_at": "2026-12-22T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 39,
+      "after": 2,
+      "paragraphs": 279,
+      "rewritten": 35,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 2
+      }
+    },
+    "llm_calls": {
+      "claude": 82,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 185,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50795820659"
   }
 ]
