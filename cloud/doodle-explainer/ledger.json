@@ -1337,5 +1337,31 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50701297848"
+  },
+  {
+    "date": "2026-12-21",
+    "at": "2026-12-21T21:39:09Z",
+    "kind": "long",
+    "topic": "7 Giant Projects That Got Started, Then Quietly Died",
+    "video_id": "TbXk7f1SLQs",
+    "videos": [
+      {
+        "video_id": "TbXk7f1SLQs",
+        "title": "7 Giant Projects That Got Started, Then Quietly Died",
+        "question": "Megaprojects that nearly got built, then quietly died",
+        "category": "engineering projects and inventions that almost happened",
+        "words": 1620,
+        "scenes": 64,
+        "seconds": 666,
+        "publish_at": null
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 15,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50905143832"
   }
 ]
