@@ -1301,5 +1301,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50590241393"
+  },
+  {
+    "date": "2026-12-21",
+    "at": "2026-12-21T00:32:19Z",
+    "kind": "short",
+    "topic": "Does Your Drain Spin the Other Way in Australia? / Chameleons Don't Change Color to Hide (Mostly)",
+    "video_id": "xxQyR_xOVIA",
+    "videos": [
+      {
+        "video_id": "xxQyR_xOVIA",
+        "title": "Does Your Drain Spin the Other Way in Australia?",
+        "question": "Why does water spiral down a drain, and does it spin the other way in Australia?",
+        "category": "weird laws of nature",
+        "words": 130,
+        "scenes": 9,
+        "seconds": 53,
+        "publish_at": null
+      },
+      {
+        "video_id": "BK-C_SqmbDE",
+        "title": "Chameleons Don't Change Color to Hide (Mostly)",
+        "question": "Why do chameleons change color, and is it really about hiding?",
+        "category": "animals that break the rules",
+        "words": 120,
+        "scenes": 9,
+        "seconds": 51,
+        "publish_at": "2026-12-21T08:32:19Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50701297848"
   }
 ]
