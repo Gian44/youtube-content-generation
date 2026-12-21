@@ -2574,5 +2574,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50617377766"
+  },
+  {
+    "date": "2026-12-21",
+    "kind": "video",
+    "film": "The Screaming Skull",
+    "year": 1958,
+    "theme": "Public domain classics",
+    "topic": "The Screaming Skull (1958)",
+    "video_id": "bYoYJiEN33c",
+    "title": "Newlywed Moves Into Her Husband's House and Finds His Dead First Wife Is Still There",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T13:51:54+00:00",
+    "duration_seconds": 527,
+    "words": 2117,
+    "acts": 14,
+    "transcript": "archive-asr",
+    "cues": 388,
+    "plot_reference": true,
+    "beats": 95,
+    "shots": 221,
+    "film_file": "archive.org/TheScreamingSkull/TheScreamingSkull.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "-TRti_27beg",
+        "title": "Her Husband's First Wife Drowned in the Garden Pond #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-21T14:51:54Z",
+        "act_index": 3
+      },
+      {
+        "video_id": "sWED8moSgT4",
+        "title": "Husband Burns Her Mother's Portrait to Make Her Forget #Shorts",
+        "seconds": 21,
+        "publish_at": "2026-12-22T14:51:54Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "KrtNDyzLotM",
+        "title": "He Demands the Gardener Say Where the Skull Came From #Shorts",
+        "seconds": 21,
+        "publish_at": "2026-12-23T14:51:54Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 2,
+        "after": 0,
+        "rewritten": 2
+      },
+      "shorts": {
+        "before": 1,
+        "after": 0,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 5,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50811782171"
   }
 ]
