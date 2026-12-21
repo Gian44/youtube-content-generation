@@ -2941,5 +2941,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50623981649"
+  },
+  {
+    "date": "2026-12-21",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "ZU8CRshqK1w",
+    "stories": [
+      {
+        "video_id": "ZU8CRshqK1w",
+        "title": "Nobody Gets the Third Roblox Game #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Brookhaven RP",
+          "Jailbreak",
+          "Theme Park Tycoon 2"
+        ],
+        "words": 93,
+        "seconds": 40,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_024.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "x6vkzCI2fJE",
+        "title": "Roblox Pick One: Bubbly Brew Bonanza #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a potion: one, two, or three.",
+        "words": 61,
+        "seconds": 29,
+        "publish_at": "2026-12-21T23:27:01Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_040.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "GTfj4ATm2Y8",
+        "title": "Roblox Would You Rather: Avatar Powers Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather turn invisible during every game of hide and seek, or shrink tiny to hide inside a Bloxburg cupcake?",
+        "words": 93,
+        "seconds": 40,
+        "publish_at": "2026-12-22T07:27:01Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_009.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50832939531"
   }
 ]
