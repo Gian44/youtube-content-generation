@@ -494,7 +494,16 @@
         "words": 1880,
         "scenes": 63,
         "seconds": 743,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "Falling Through the Earth",
+          "Everyone Jumps at Once",
+          "Penny From a Skyscraper",
+          "Earth Stops Spinning",
+          "The Moon Disappears",
+          "Falling Into a Black Hole",
+          "The Sun Vanishes"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -579,7 +588,16 @@
         "words": 1941,
         "scenes": 64,
         "seconds": 780,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "The Frog That Freezes",
+          "The Greenland Shark",
+          "The Naked Mole-Rat",
+          "The Fish With Clear Blood",
+          "The Leaping Electric Eel",
+          "The Octopus That Edits Itself",
+          "The Jellyfish That Rewinds"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -677,7 +695,15 @@
         "words": 1860,
         "scenes": 59,
         "seconds": 747,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "Three Sisters Planting",
+          "Sleeping in Two Shifts",
+          "Desert Ice Houses",
+          "Self-Healing Roman Concrete",
+          "Navigating Without Instruments",
+          "Corn Soaked in Ash"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -739,7 +765,16 @@
         "words": 1742,
         "scenes": 65,
         "seconds": 717,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "Lascaux Cave",
+          "Svalbard Seed Vault",
+          "Fort Knox Gold Vault",
+          "Mount Athos",
+          "Surtsey Island",
+          "Snake Island",
+          "North Sentinel Island"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -837,7 +872,15 @@
         "words": 1713,
         "scenes": 55,
         "seconds": 706,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "Nuclear Cruise Missile",
+          "Ice Aircraft Carrier",
+          "Atomic Harbor Plan",
+          "Draining the Mediterranean",
+          "Texas Super Collider",
+          "Spaceship Powered by Bombs"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -935,7 +978,16 @@
         "words": 1845,
         "scenes": 65,
         "seconds": 707,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "Pat Meat Dry",
+          "Start Potatoes Cold",
+          "Cold Butter Pastry",
+          "Salt in Pasta Water",
+          "Baking Soda and Onions",
+          "Boiling Point Isn't Fixed",
+          "The Water Drop Test"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -997,7 +1049,16 @@
         "words": 1781,
         "scenes": 65,
         "seconds": 724,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "X-Rays Behind Cardboard",
+          "The Candy Bar Microwave",
+          "Velcro From Burrs",
+          "Teflon in a Cylinder",
+          "Post-it Notes",
+          "Pasteur's Forgotten Chickens",
+          "Penicillin on a Dirty Dish"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -1095,7 +1156,16 @@
         "words": 1983,
         "scenes": 62,
         "seconds": 796,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "Rocks Falling From Heaven",
+          "Walls of Water",
+          "The African Unicorn",
+          "The Glowing Ocean",
+          "Vikings in Newfoundland",
+          "Lightning Above the Clouds",
+          "The Kraken"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -1193,7 +1263,15 @@
         "words": 1874,
         "scenes": 55,
         "seconds": 733,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "The Immortal Jellyfish",
+          "Challenger Deep",
+          "The Greenland Shark",
+          "The Blue Whale Heart",
+          "Lakes On The Seafloor",
+          "The Underwater Waterfall"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -1291,7 +1369,16 @@
         "words": 1911,
         "scenes": 62,
         "seconds": 704,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "The Doorway Effect",
+          "Tip of the Tongue",
+          "The Frequency Illusion",
+          "Phantom Phone Vibrations",
+          "When Words Go Strange",
+          "The Sleep Jolt",
+          "The Stopped Clock Illusion"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",
@@ -1353,7 +1440,16 @@
         "words": 1620,
         "scenes": 64,
         "seconds": 666,
-        "publish_at": null
+        "publish_at": null,
+        "items": [
+          "The Texas Super Collider",
+          "London's Eiffel Tower",
+          "Cincinnati's Ghost Subway",
+          "America's Supersonic Jumbo",
+          "The Victorian Channel Tunnel",
+          "Stalin's Dead Road",
+          "The Palace of Soviets"
+        ]
       }
     ],
     "voice": "kokoro am_michael:0.5,am_puck:0.5",

@@ -38,6 +38,8 @@ class Config:
     max_long_seconds: float = 885.0     # hard stop under YouTube's 15:00 for unverified channels (0 = no limit)
     max_squeeze: float = 1.12           # a longer narration is sped up by at most this much to fit, else the run fails
     long_format: str = "list"           # "list" | "question"
+    long_category_rest: int = 6         # a category is not drawn again for a list while one of the last 6 lists used it
+    # (2026-12-21 "7 Giant Projects That Got Started, Then Quietly Died" was the 12-11 list again, one item included)
     short_words: tuple = (105, 140)     # ≈ 40-50 s
     batch_long: int = 7                 # scenes per drawing request
     batch_short: int = 9

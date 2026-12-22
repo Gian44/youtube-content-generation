@@ -109,7 +109,7 @@ def style_guide(kind: str) -> str:
 # ------------------------------------------------------------------ question
 
 def pick_questions(llm, *, kind: str, categories: list[str], used: list[str], seed: str, fast_model: str | None = None,
-                   long_format: str = "list", n: int = 6) -> list[dict]:
+                   long_format: str = "list", n: int = 6, lists_made: list[str] | tuple = ()) -> list[dict]:
     """``n`` candidate questions, best first; the caller takes the first that repeats nothing already made.
     Several at once, and no ready-made example in the prompt: asked for one question with examples, the writer kept
     handing back the examples and its own old ones (the tickle question twice in November; on 2026-12-04 three
@@ -130,6 +130,12 @@ def pick_questions(llm, *, kind: str, categories: list[str], used: list[str], se
     else:
         want = "a 9-minute explainer"
         shape = "One deep question, enough for nine minutes."
+    if kind == "long" and long_format == "list" and lists_made:
+        # the word check cannot see that "megaprojects that nearly got built, then quietly died" is "engineering
+        # projects that nearly happened, then got quietly cancelled" (made twice, 2026-12-11 and 12-21)
+        shape += ("\nLists this channel has already made. A new frame must be a different KIND of thing from every one of"
+                  " these: the same list in other words, a bigger or narrower version of it, or a frame whose best items"
+                  " would be the same ones, is a repeat:\n" + "\n".join("- " + f for f in lists_made[-40:]))
     prompt = f"""Propose {n} DIFFERENT {"list frames" if kind == "long" and long_format == "list" else "questions"} for {want} on the channel, best first.
 
 Categories to draw from today: {", ".join(cats)}.
@@ -159,7 +165,8 @@ def pick_question(llm, **kw) -> dict:
 
 # ------------------------------------------------------------------ script
 
-def write_script(llm, *, kind: str, question: str, words_min: int, words_max: int, long_format: str = "list") -> dict:
+def write_script(llm, *, kind: str, question: str, words_min: int, words_max: int, long_format: str = "list",
+                 told: list[str] | tuple = ()) -> dict:
     if kind == "long" and long_format == "list":
         shape = f"""A {words_min // 150}-{words_max // 150} minute narrated LIST video, {words_min}-{words_max} words in total: 6 to 8 items, each
 item its own section. A section's heading is the item's name (2-5 words, used as a YouTube chapter) and it has 7 to 11
@@ -187,11 +194,21 @@ the last line lands the answer or a twist (no "follow for more")."""
 
 {shape}
 Title: under 60 characters, curiosity without lying, no clickbait caps, no emoji, no hashtags.{" It names the whole list, never one item alone." if kind == "long" and long_format == "list" else ""}
-Return JSON exactly in this shape: {schema}"""
+{_told_line(told) if kind == "long" and long_format == "list" else ""}Return JSON exactly in this shape: {schema}"""
     out = llm.generate_json(prompt, system=CHANNEL_VOICE, max_tokens=12000 if kind == "long" else 8000)
     if not out.get("sections"):
         raise WriterError("script has no sections")
     return out
+
+
+def _told_line(told) -> str:
+    """Items earlier lists already told (the Greenland shark, the immortal jellyfish and the Texas collider were each
+    told twice by 2026-12-21, in lists with different frames)."""
+    told = [t for t in told if t]
+    if not told:
+        return ""
+    return ("Items the channel's earlier lists already told; none of them may be an item here, under any name: "
+            + "; ".join(told[-150:]) + ".\n")
 
 
 def fact_check(llm, script: dict) -> dict:

@@ -254,3 +254,37 @@ def test_eleven_without_key_falls_back(tmp_path):
     from dx import eleven
     paths, note = eleven.synthesize(["a"], str(tmp_path), key="", voice_id="v", model="m", settings={}, floor=0)
     assert paths is None and "ELEVENLABS_API_KEY" in note
+
+
+def test_a_list_is_not_made_again_in_other_words():
+    def row(q, title, cat, items):
+        return {"kind": "long", "videos": [{"question": q, "title": title, "category": cat, "items": items}]}
+    cats = [f"category number {i} (x)" for i in range(9)] + ["engineering projects and inventions that almost happened",
+                                                               "your body's weird habits (yawning, hiccups)", "the ocean and its extremes"]
+    rows = [row("Engineering projects that nearly happened, then got quietly cancelled", "Six Giant Engineering Projects That Quietly Died",
+                "engineering projects and inventions that almost happened", ["Texas Super Collider", "Ice Aircraft Carrier"]),
+            {"kind": "short", "videos": [{"question": "Why does ice float?", "title": "Why Ice Floats", "category": "the ocean and its extremes"}]},
+            row("Everyday brain glitches", "7 Brain Glitches", "your body's weird habits", ["The Sleep Jolt", "texas super collider"])]
+    rested = pipeline.rested_categories(cats, rows, 6)
+    assert len(rested) == 10 and not any(c.startswith(("engineering", "your body")) for c in rested)
+    assert "the ocean and its extremes" in rested                       # a Short does not rest a category
+    assert pipeline.rested_categories(cats, rows, 1) == [c for c in cats if not c.startswith("your body")]
+    assert pipeline.rested_categories(cats[-3:], rows, 6) == cats[-3:]   # never fewer than three to draw from
+    assert pipeline.rested_categories(cats, rows, 0) == cats
+    assert pipeline.lists_made(rows)[0] == ("Engineering projects that nearly happened, then got quietly cancelled"
+                                            " (Six Giant Engineering Projects That Quietly Died)")
+    assert pipeline.items_told(rows) == ["Texas Super Collider", "Ice Aircraft Carrier", "The Sleep Jolt"]
+
+    llm = _FakeLLM([{"questions": [{"question": "Bridges that fell", "category": "a"}]}])
+    writer.pick_questions(llm, kind="long", categories=["a", "b", "c"], used=[], seed="s", lists_made=pipeline.lists_made(rows))
+    assert "Six Giant Engineering Projects That Quietly Died" in llm.prompts[0][0] and "different KIND" in llm.prompts[0][0]
+    llm = _FakeLLM([{"questions": [{"question": "Why X?", "category": "a"}]}])
+    writer.pick_questions(llm, kind="short", categories=["a"], used=[], seed="s", lists_made=["Old list"])
+    assert "Old list" not in llm.prompts[0][0]
+
+    llm = _FakeLLM([{"sections": [{"heading": "h", "scenes": [{"say": "x"}]}]}])
+    writer.write_script(llm, kind="long", question="Bridges that fell", words_min=1800, words_max=2100, told=pipeline.items_told(rows))
+    assert "Texas Super Collider; Ice Aircraft Carrier; The Sleep Jolt" in llm.prompts[0][0]
+    llm = _FakeLLM([{"sections": [{"heading": "h", "scenes": [{"say": "x"}]}]}])
+    writer.write_script(llm, kind="long", question="Bridges that fell", words_min=1800, words_max=2100)
+    assert "earlier lists" not in llm.prompts[0][0]

@@ -121,6 +121,48 @@ def used_questions(rows: list[dict]) -> list[str]:
     return [q for q in out if q]
 
 
+def _long_videos(rows: list[dict]) -> list[dict]:
+    return [v for r in rows if r.get("kind") == "long" for v in (r.get("videos") or [])[:1]]
+
+
+def lists_made(rows: list[dict]) -> list[str]:
+    """Every long video so far as "frame (title)", oldest first, for the picker."""
+    out = []
+    for v in _long_videos(rows):
+        q, t = str(v.get("question") or "").strip(), str(v.get("title") or "").strip()
+        if q or t:
+            out.append(f"{q} ({t})" if q and t and q != t else q or t)
+    return out
+
+
+def items_told(rows: list[dict]) -> list[str]:
+    """The items (chapter headings) of every list so far, oldest first, each once."""
+    seen, out = set(), []
+    for v in _long_videos(rows):
+        for it in v.get("items") or []:
+            it = str(it).strip()
+            if it and it.lower() not in seen:
+                seen.add(it.lower())
+                out.append(it)
+    return out
+
+
+def _same_category(a: str, b: str) -> bool:
+    """The ledger keeps the category as the writer gave it back, often cut short ("your body's weird habits")."""
+    a, b = a.lower().strip(), b.lower().strip()
+    n = min(len(a), len(b), 18)
+    return n >= 8 and a[:n] == b[:n]
+
+
+def rested_categories(categories: list[str], rows: list[dict], rest: int) -> list[str]:
+    """The categories none of the last ``rest`` long videos used. With fewer than 3 left, all of them."""
+    if rest <= 0:
+        return list(categories)
+    recent = [str(v.get("category") or "") for v in _long_videos(rows)[-rest:]]
+    free = [c for c in categories if not any(_same_category(c, r) for r in recent)]
+    return free if len(free) >= 3 else list(categories)
+
+
 def publish_at(k: int, *, spacing_hours: float, now: datetime) -> str | None:
     if k == 0:
         return None
@@ -139,7 +181,8 @@ def chapters(script: writer.Script, starts: list[float]) -> str:
     return "\n".join(f"{int(t // 60)}:{int(t % 60):02d} {h}" for t, h in marks)
 
 
-def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work: Path, seed: str) -> tuple[writer.Script, str, float, list[float]]:
+def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work: Path, seed: str,
+             told: list[str] | tuple = ()) -> tuple[writer.Script, str, float, list[float]]:
     """Script (+drawings) → mp4. Returns (script, mp4 path, seconds, scene start times)."""
     w, h = (1920, 1080) if kind == "long" else (1080, 1920)
     work.mkdir(parents=True, exist_ok=True)
@@ -149,7 +192,7 @@ def make_one(cfg: Config, llm, *, kind: str, question: str, category: str, work:
     else:
         lo, hi = cfg.long_words if kind == "long" else cfg.short_words
         raw = writer.write_script(llm, kind=kind, question=question, words_min=lo, words_max=hi,
-                                  long_format=cfg.long_format)
+                                  long_format=cfg.long_format, told=told)
         raw = writer.fact_check(llm, raw)
         script = writer.build(kind, question, raw, category)
         _say(f"{kind}: \"{script.title}\" · {script.words} words · {len(script.scenes)} scenes · {raw.get('_fact_fixes', 0)} fact fixes")
@@ -266,6 +309,13 @@ def run(cfg: Config) -> int:
     topics = yaml.safe_load(Path(cfg.topics_path).read_text(encoding="utf-8"))
     cats = list(topics.get("categories") or [])
     used = used_questions(rows)
+    is_list = kind == "long" and cfg.long_format == "list"
+    if is_list:
+        rested = rested_categories(cats, rows, cfg.long_category_rest)
+        if len(rested) < len(cats):
+            _say(f"categories resting (used by one of the last {cfg.long_category_rest} lists): "
+                 + "; ".join(c.split(" (")[0] for c in cats if c not in rested))
+        cats = rested
     base = Path(cfg.work_dir) / f"{today}-{kind}{'-smoke' if cfg.smoke else ''}"
     n = 1 if kind == "long" else cfg.count
     made: list[dict] = []
@@ -282,7 +332,8 @@ def run(cfg: Config) -> int:
                 for attempt in range(3):
                     cands = writer.pick_questions(llm, kind=kind, categories=cats, used=used, seed=f"{today}|{k}|{attempt}"
                                                   if attempt else f"{today}|{k}", fast_model=cfg.sof.fast_model,
-                                                  long_format=cfg.long_format)
+                                                  long_format=cfg.long_format,
+                                                  lists_made=lists_made(rows) if is_list else ())
                     q = first_new(cands, used)
                     if q:
                         break
@@ -294,7 +345,8 @@ def run(cfg: Config) -> int:
             used.append(q["question"])
             _say(f"── {kind} {k + 1}/{n}: {q['question']} [{q['category']}]")
             script, path, secs, starts = make_one(cfg, llm, kind=kind, question=q["question"], category=q["category"],
-                                                   work=work, seed=f"{today}|{kind}|{k}")
+                                                   work=work, seed=f"{today}|{kind}|{k}",
+                                                   told=items_told(rows) if is_list else ())
             meta = writer.metadata(llm, script, fast_model=cfg.sof.fast_model, long_format=cfg.long_format)
         except Exception as exc:  # noqa: BLE001 — one failed Short must not cost the other
             log.exception("%s %d failed", kind, k + 1)
@@ -331,6 +383,8 @@ def run(cfg: Config) -> int:
         entries.append({"video_id": vid, "title": body["snippet"]["title"], "question": m["q"]["question"],
                         "category": m["q"]["category"], "words": s.words, "scenes": len(s.scenes),
                         "seconds": round(m["secs"]), "publish_at": at})
+        if kind == "long":
+            entries[-1]["items"] = [h for h in s.sections if h]
         _say(f"{kind} {k + 1} uploaded https://youtu.be/{vid}" + (f" · live at {at}" if at else f" · {cfg.privacy}"))
     if not entries:
         return EXIT_FAIL
