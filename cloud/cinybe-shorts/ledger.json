@@ -2640,5 +2640,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50811782171"
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "video",
+    "film": "Too Late for Tears",
+    "year": 1949,
+    "theme": "Public domain classics",
+    "topic": "Too Late for Tears (1949)",
+    "video_id": "RL9jSxENjEQ",
+    "title": "Wife Finds a Fortune Thrown Into Her Car and Will Kill Anyone Who Makes Her Give It Back",
+    "privacy": "public",
+    "uploaded_at": "2026-12-22T13:31:42+00:00",
+    "duration_seconds": 754,
+    "words": 2934,
+    "acts": 13,
+    "transcript": "whisper",
+    "cues": 522,
+    "plot_reference": true,
+    "beats": 156,
+    "shots": 323,
+    "film_file": "archive.org/TooLateForTears1949/Too Late for Tears (1949).mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "bQoGGJKrRuk",
+        "title": "She Boards a Boat With Her Husband and Leaves With Another Man #Shorts",
+        "seconds": 22,
+        "publish_at": "2026-12-22T14:31:42Z",
+        "act_index": 5
+      },
+      {
+        "video_id": "j79YU_vt1ug",
+        "title": "The War Buddy Is a Fake and She Has a Gun #Shorts",
+        "seconds": 21,
+        "publish_at": "2026-12-23T14:31:42Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "z0d8pYWKaK0",
+        "title": "He Buys the Poison and She Serves It to Him #Shorts",
+        "seconds": 22,
+        "publish_at": "2026-12-24T14:31:42Z",
+        "act_index": 10
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51063366752"
   }
 ]
