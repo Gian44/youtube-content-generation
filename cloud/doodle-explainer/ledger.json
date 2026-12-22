@@ -1495,5 +1495,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/50916630293"
+  },
+  {
+    "date": "2026-12-22",
+    "at": "2026-12-22T21:02:33Z",
+    "kind": "short",
+    "topic": "How Can a Whale Be Heard Across an Ocean? / Why the Eiffel Tower Grows Taller in Summer",
+    "video_id": "_qjGtn5xNAQ",
+    "videos": [
+      {
+        "video_id": "_qjGtn5xNAQ",
+        "title": "How Can a Whale Be Heard Across an Ocean?",
+        "question": "How can a whale's song be heard across an entire ocean?",
+        "category": "the ocean and its extremes",
+        "words": 140,
+        "scenes": 8,
+        "seconds": 57,
+        "publish_at": null
+      },
+      {
+        "video_id": "s2E-mql0zbc",
+        "title": "Why the Eiffel Tower Grows Taller in Summer",
+        "question": "Why does the Eiffel Tower grow taller in summer?",
+        "category": "weird laws of nature",
+        "words": 127,
+        "scenes": 8,
+        "seconds": 48,
+        "publish_at": "2026-12-23T05:02:33Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51167050718"
   }
 ]
