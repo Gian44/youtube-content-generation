@@ -9,7 +9,7 @@ from dataclasses import dataclass, field
 
 from sof.config import Config as SofConfig
 
-BRAND = "sylusnix"
+BRAND = "Doodle Why"
 
 
 @dataclass
