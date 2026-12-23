@@ -1566,5 +1566,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51360883690"
+  },
+  {
+    "date": "2026-12-23",
+    "at": "2026-12-23T20:47:03Z",
+    "kind": "short",
+    "topic": "Did Vikings Really Wear Horned Helmets? / The Puddle in Your Toilet Is a Locked Door",
+    "video_id": "blwBJthn7TE",
+    "videos": [
+      {
+        "video_id": "blwBJthn7TE",
+        "title": "Did Vikings Really Wear Horned Helmets?",
+        "question": "Did Vikings really wear horned helmets into battle?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 124,
+        "scenes": 7,
+        "seconds": 52,
+        "publish_at": null
+      },
+      {
+        "video_id": "7HoNDyiz9l4",
+        "title": "The Puddle in Your Toilet Is a Locked Door",
+        "question": "Why does your toilet always keep a puddle of water in the bowl?",
+        "category": "Everyday things with surprising histories",
+        "words": 118,
+        "scenes": 7,
+        "seconds": 45,
+        "publish_at": "2026-12-24T04:47:03Z"
+      }
+    ],
+    "voice": "elevenlabs charlie (eleven_multilingual_v2)",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51434206150"
   }
 ]
