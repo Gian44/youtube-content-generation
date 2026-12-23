@@ -1531,5 +1531,40 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51167050718"
+  },
+  {
+    "date": "2026-12-23",
+    "at": "2026-12-23T14:52:30Z",
+    "kind": "long",
+    "topic": "7 Animal Names That Are Completely Wrong",
+    "video_id": "UBel2nhVJBc",
+    "videos": [
+      {
+        "video_id": "UBel2nhVJBc",
+        "title": "7 Animal Names That Are Completely Wrong",
+        "question": "Animal names that are completely wrong",
+        "category": "animals that break the rules",
+        "words": 1655,
+        "scenes": 60,
+        "seconds": 633,
+        "publish_at": null,
+        "items": [
+          "The Mountain Chicken",
+          "The Flying Lemur",
+          "The Killer Whale",
+          "The Horned Toad",
+          "The Bombay Duck",
+          "The Guinea Pig",
+          "The Turkey"
+        ]
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 14,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51360883690"
   }
 ]
