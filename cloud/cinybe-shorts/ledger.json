@@ -2706,5 +2706,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51063366752"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "video",
+    "film": "Indestructible Man",
+    "year": 1956,
+    "theme": "Public domain classics",
+    "topic": "Indestructible Man (1956)",
+    "video_id": "nWx6K2VvkmI",
+    "title": "Executed Killer Is Brought Back to Life and Bullets Can't Stop His Revenge on His Betrayers",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T13:12:48+00:00",
+    "duration_seconds": 771,
+    "words": 2835,
+    "acts": 14,
+    "transcript": "archive-asr",
+    "cues": 524,
+    "plot_reference": true,
+    "beats": 159,
+    "shots": 341,
+    "film_file": "archive.org/indestructible_man/indestructible_man.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "od1B6x4Jzh8",
+        "title": "Scientist Revives an Executed Killer and Instantly Regrets It #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-23T14:12:48Z",
+        "act_index": 3
+      },
+      {
+        "video_id": "YE2ZOVQCNrI",
+        "title": "Police Discover Their Unstoppable Killer Is Already Dead #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-24T14:12:48Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "zR-2ejlSQLI",
+        "title": "He Begged to Stay in Jail Because a Dead Man Was Waiting Outside #Shorts",
+        "seconds": 22,
+        "publish_at": "2026-12-25T14:12:48Z",
+        "act_index": 11
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 1
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51334673567"
   }
 ]
