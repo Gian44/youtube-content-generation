@@ -3077,5 +3077,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51076256678"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, would_you_rather, pick_one",
+    "video_id": "GlWozfKS2AQ",
+    "stories": [
+      {
+        "video_id": "GlWozfKS2AQ",
+        "title": "Name That Roblox Game in 3 Seconds #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Adopt Me!",
+          "Natural Disaster Survival",
+          "Bee Swarm Simulator"
+        ],
+        "words": 96,
+        "seconds": 41,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_007.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "3tT2MM7Nq70",
+        "title": "Roblox Would You Rather: Trading Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather trade with a penguin who only offers shiny rocks, or trade with a duck who only offers tiny hats?",
+        "words": 95,
+        "seconds": 41,
+        "publish_at": "2026-12-23T21:54:46Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_012.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "IiIJ5eWw990",
+        "title": "Roblox Pick One: Pancake Planet Picks #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a potion: one, two, or three.",
+        "words": 66,
+        "seconds": 30,
+        "publish_at": "2026-12-24T05:54:46Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_001.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51348081295"
   }
 ]
