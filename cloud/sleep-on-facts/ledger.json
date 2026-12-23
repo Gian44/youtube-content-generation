@@ -5165,5 +5165,87 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×8,gemini-3.8-flash-lite-tts×8)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51049689994"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Serengeti",
+    "category": "nature & animals",
+    "wiki_title": "Serengeti",
+    "video_id": "fCN25RcyDKo",
+    "title": "How Wildebeest Cross the Serengeti's Rivers | 2 Hours of Nature Facts to Fall Asleep To",
+    "privacy": "public",
+    "publish_at": "2026-12-24T01:30:00Z",
+    "duration_seconds": 6524,
+    "words": 18542,
+    "images": 123,
+    "image_sources": {
+      "commons": 123,
+      "nasa": 0,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "journey",
+    "title_variant": 0,
+    "timeline": {
+      "slots": 327,
+      "thing_slots": 241,
+      "cue_slots": 86,
+      "things_shown": 33,
+      "distinct_photos": 179,
+      "lag_median": 2.32,
+      "footage_slots": 62,
+      "footage_clips": 22
+    },
+    "short": {
+      "video_id": "z9dRfK-DErc",
+      "title": "Why Wildebeest Migrations Begin in the South #Shorts",
+      "seconds": 19.3,
+      "publish_at": "2026-12-24T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "z9dRfK-DErc",
+        "title": "Why Wildebeest Migrations Begin in the South #Shorts",
+        "seconds": 19.3,
+        "publish_at": "2026-12-24T02:30:00Z"
+      },
+      {
+        "video_id": "oqk1J2rKF8k",
+        "title": "How a Shallow Dip Becomes a Serengeti Waterhole #Shorts",
+        "seconds": 46.7,
+        "publish_at": "2026-12-24T10:30:00Z"
+      },
+      {
+        "video_id": "kYMu3_832Mw",
+        "title": "Why Serengeti Buffalo Stay Within Reach of Water #Shorts",
+        "seconds": 39.0,
+        "publish_at": "2026-12-24T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 39,
+      "after": 8,
+      "paragraphs": 239,
+      "rewritten": 30,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 7,
+        "weasel": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 86,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 170,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×3)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51322998817"
   }
 ]
