@@ -1602,5 +1602,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51434206150"
+  },
+  {
+    "date": "2026-12-24",
+    "at": "2026-12-24T20:43:28Z",
+    "kind": "short",
+    "topic": "Can Tardigrades Really Survive Space? / Why Roman Concrete Outlasts Ours",
+    "video_id": "IqfBTI_X6kU",
+    "videos": [
+      {
+        "video_id": "IqfBTI_X6kU",
+        "title": "Can Tardigrades Really Survive Space?",
+        "question": "Can tardigrades really survive the vacuum of space?",
+        "category": "animals that break the rules",
+        "words": 125,
+        "scenes": 8,
+        "seconds": 46,
+        "publish_at": null
+      },
+      {
+        "video_id": "7-eZH3n55og",
+        "title": "Why Roman Concrete Outlasts Ours",
+        "question": "Why does Roman concrete last 2,000 years when modern concrete often cracks in decades?",
+        "category": "ancient people and how they actually lived",
+        "words": 132,
+        "scenes": 8,
+        "seconds": 55,
+        "publish_at": "2026-12-25T04:43:28Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51663560779"
   }
 ]
