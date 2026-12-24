@@ -3145,5 +3145,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51348081295"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "shorts",
+    "topic": "3 shorts: pick_one, would_you_rather, guess_the_game",
+    "video_id": "fFntio-jUx8",
+    "stories": [
+      {
+        "video_id": "fFntio-jUx8",
+        "title": "Roblox Pick One: Dino Disco Loot #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a gift box: one, two, or three.",
+        "words": 73,
+        "seconds": 32,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_007.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "H1nn2WpxC38",
+        "title": "Roblox Would You Rather: Snow Day Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather ride a rocket sled through every obby you play, or bounce through every obby on a giant marshmallow?",
+        "words": 93,
+        "seconds": 43,
+        "publish_at": "2026-12-24T21:59:12Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_043.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "ZvLqy8nqBWw",
+        "title": "Guess the Roblox Game From the First Clue #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Work at a Pizza Place",
+          "Royale High",
+          "Build A Boat For Treasure"
+        ],
+        "words": 101,
+        "seconds": 42,
+        "publish_at": "2026-12-25T05:59:12Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_006.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51598867732"
   }
 ]
