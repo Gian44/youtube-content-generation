@@ -2772,5 +2772,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51334673567"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "video",
+    "film": "The Amazing Mr. X",
+    "year": 1948,
+    "theme": "Public domain classics",
+    "topic": "The Amazing Mr. X (1948)",
+    "video_id": "qaYkbpIOmt0",
+    "title": "A Widow Turns to a Fake Psychic to Reach Her Husband, Then He Turns Up Alive",
+    "privacy": "public",
+    "uploaded_at": "2026-12-24T13:15:54+00:00",
+    "duration_seconds": 794,
+    "words": 2969,
+    "acts": 13,
+    "transcript": "whisper",
+    "cues": 674,
+    "plot_reference": true,
+    "beats": 146,
+    "shots": 336,
+    "film_file": "archive.org/TheAmazingMr.X1948Avi/The_Amazing_Mr_X.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "16iBTKF-Bog",
+        "title": "A Stranger on the Beach Knows Exactly How Her Husband Died #Shorts",
+        "seconds": 23,
+        "publish_at": "2026-12-24T14:15:54Z",
+        "act_index": 1
+      },
+      {
+        "video_id": "uVZWhl2xzn8",
+        "title": "The Fake Medium Gets a Visit From a Very Alive Dead Man #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-25T14:15:54Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "qCGfJpXDxm8",
+        "title": "The Con Man Takes a Bullet for the Girl He Was Sent to Cheat #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-26T14:15:54Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 1,
+        "after": 1,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51588189363"
   }
 ]
