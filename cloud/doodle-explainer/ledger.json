@@ -1638,5 +1638,40 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51663560779"
+  },
+  {
+    "date": "2026-12-25",
+    "at": "2026-12-25T07:40:41Z",
+    "kind": "long",
+    "topic": "7 Everyday Things Where Time Runs at Different Speeds",
+    "video_id": "0W04Hjcvpx4",
+    "videos": [
+      {
+        "video_id": "0W04Hjcvpx4",
+        "title": "7 Everyday Things Where Time Runs at Different Speeds",
+        "question": "Everyday things where time runs at different speeds",
+        "category": "what would happen if... (physics and survival thought experiments)",
+        "words": 1783,
+        "scenes": 61,
+        "seconds": 701,
+        "publish_at": null,
+        "items": [
+          "Your Head and Feet",
+          "The Fly You Can't Swat",
+          "The Clock On Your Oven",
+          "A Very Long Fall",
+          "Why Years Speed Up",
+          "Your Last Flight",
+          "The Map On Your Phone"
+        ]
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 15,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51748933184"
   }
 ]
