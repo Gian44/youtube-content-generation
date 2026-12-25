@@ -3213,5 +3213,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51598867732"
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "fP-Q8fdE09c",
+    "stories": [
+      {
+        "video_id": "fP-Q8fdE09c",
+        "title": "Which Roblox Game Is This #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Lumber Tycoon 2",
+          "Welcome to Bloxburg",
+          "Blox Fruits"
+        ],
+        "words": 96,
+        "seconds": 41,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_010.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "IpIoOjH6zUU",
+        "title": "Roblox Pick One: Moon Garden Magic #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a door: one, two, or three.",
+        "words": 72,
+        "seconds": 32,
+        "publish_at": "2026-12-25T21:51:22Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_015.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "a-lZjqoXfSU",
+        "title": "Roblox Would You Rather: Checkpoint Chaos Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather place your own checkpoint anywhere in every obby, or skip any three stages with one magic button?",
+        "words": 95,
+        "seconds": 43,
+        "publish_at": "2026-12-26T05:51:22Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_011.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51794732669"
   }
 ]
