@@ -2838,5 +2838,64 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51588189363"
+  },
+  {
+    "date": "2026-12-25",
+    "kind": "video",
+    "film": "Blood on the Sun",
+    "year": 1945,
+    "theme": "Public domain classics",
+    "topic": "Blood on the Sun (1945)",
+    "video_id": "NTygU4w_ZWw",
+    "title": "Editor Prints a Secret Plan to Crush America, Then the People Around Him Start Dying",
+    "privacy": "public",
+    "uploaded_at": "2026-12-25T13:00:49+00:00",
+    "duration_seconds": 783,
+    "words": 2872,
+    "acts": 14,
+    "transcript": "whisper",
+    "cues": 1272,
+    "plot_reference": true,
+    "beats": 152,
+    "shots": 342,
+    "film_file": "archive.org/BloodontheSun/BloodontheSun.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "UjTPptCv9t8",
+        "title": "He Came to Wave Goodbye and Found a Murder in the Cabin #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-25T14:00:49Z",
+        "act_index": 2
+      },
+      {
+        "video_id": "VGQtJipTqhY",
+        "title": "Her Boss Discovers She Is a Spy and Gives Her Two Hours #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-26T14:00:49Z",
+        "act_index": 10
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 1,
+        "after": 1,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51786139626"
   }
 ]
