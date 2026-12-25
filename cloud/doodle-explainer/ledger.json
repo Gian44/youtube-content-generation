@@ -1673,5 +1673,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51748933184"
+  },
+  {
+    "date": "2026-12-25",
+    "at": "2026-12-25T20:38:45Z",
+    "kind": "short",
+    "topic": "Why Your Funny Bone Isn't a Bone (or Funny) / Why the Room Keeps Spinning After You Stop",
+    "video_id": "f84YbV0xjlM",
+    "videos": [
+      {
+        "video_id": "f84YbV0xjlM",
+        "title": "Why Your Funny Bone Isn't a Bone (or Funny)",
+        "question": "Why is it called the funny bone when it isn't a bone?",
+        "category": "your body's weird habits (yawning, hiccups, goosebumps, sleep, senses)",
+        "words": 124,
+        "scenes": 7,
+        "seconds": 38,
+        "publish_at": null
+      },
+      {
+        "video_id": "ieVF3fnOszc",
+        "title": "Why the Room Keeps Spinning After You Stop",
+        "question": "Why do we get dizzy after spinning around?",
+        "category": "your body's weird habits (yawning, hiccups, goosebumps, sleep, senses)",
+        "words": 131,
+        "scenes": 8,
+        "seconds": 44,
+        "publish_at": "2026-12-26T04:38:45Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51844619386"
   }
 ]
