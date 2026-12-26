@@ -1709,5 +1709,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51844619386"
+  },
+  {
+    "date": "2026-12-26",
+    "at": "2026-12-26T19:28:58Z",
+    "kind": "short",
+    "topic": "Was Napoleon really short? Blame the cartoonists / Do Goldfish Really Have a Three-Second Memory?",
+    "video_id": "_K3pVEf0Zeo",
+    "videos": [
+      {
+        "video_id": "_K3pVEf0Zeo",
+        "title": "Was Napoleon really short? Blame the cartoonists",
+        "question": "Did Napoleon really have a short-man problem?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 126,
+        "scenes": 7,
+        "seconds": 50,
+        "publish_at": null
+      },
+      {
+        "video_id": "eASYvt9dS7I",
+        "title": "Do Goldfish Really Have a Three-Second Memory?",
+        "question": "Do goldfish really have a three-second memory?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 136,
+        "scenes": 8,
+        "seconds": 46,
+        "publish_at": "2026-12-27T03:28:58Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51997047163"
   }
 ]
