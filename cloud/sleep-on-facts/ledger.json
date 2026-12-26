@@ -5412,5 +5412,87 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×2,gemini-3.8-flash-lite-tts×11)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51779194046"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Pluto",
+    "category": "space & astronomy",
+    "wiki_title": "Pluto",
+    "video_id": "akeG5IXV-3E",
+    "title": "Why Pluto Is No Longer Counted as a Planet | Space Facts for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-12-27T01:30:00Z",
+    "duration_seconds": 6846,
+    "words": 19409,
+    "images": 82,
+    "image_sources": {
+      "commons": 41,
+      "nasa": 41,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "parts",
+    "title_variant": 3,
+    "timeline": {
+      "slots": 343,
+      "thing_slots": 225,
+      "cue_slots": 65,
+      "things_shown": 34,
+      "distinct_photos": 192,
+      "lag_median": 3.79,
+      "footage_slots": 35,
+      "footage_clips": 13
+    },
+    "short": {
+      "video_id": "JaLNsvb-87E",
+      "title": "Pluto's Name Came From an Eleven-Year-Old at Breakfast #Shorts",
+      "seconds": 19.0,
+      "publish_at": "2026-12-27T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "JaLNsvb-87E",
+        "title": "Pluto's Name Came From an Eleven-Year-Old at Breakfast #Shorts",
+        "seconds": 19.0,
+        "publish_at": "2026-12-27T02:30:00Z"
+      },
+      {
+        "video_id": "yZ-JUN2ytA8",
+        "title": "Why Pluto and Neptune Never Crash Into Each Other #Shorts",
+        "seconds": 29.5,
+        "publish_at": "2026-12-27T10:30:00Z"
+      },
+      {
+        "video_id": "55NP2nZqquE",
+        "title": "How Scientists Weigh a World Too Far to Touch #Shorts",
+        "seconds": 59.6,
+        "publish_at": "2026-12-27T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 16,
+      "after": 3,
+      "paragraphs": 276,
+      "rewritten": 13,
+      "rounds": 1,
+      "remaining": {
+        "robotic_rhythm": 2,
+        "kicker": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 79,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 188,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×3)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51938854305"
   }
 ]
