@@ -3281,5 +3281,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51794732669"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "shorts",
+    "topic": "3 shorts: would_you_rather, pick_one, guess_the_game",
+    "video_id": "rE5TqwcmjsU",
+    "stories": [
+      {
+        "video_id": "rE5TqwcmjsU",
+        "title": "Roblox Would You Rather: Impossible Choices Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather hatch a legendary pet from every egg you open, or get 100 Robux every time you finish an obby?",
+        "words": 96,
+        "seconds": 43,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_019.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "u2n0Ok-1Cm8",
+        "title": "Roblox Pick One: Toy Factory Frenzy #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a door: one, two, or three.",
+        "words": 66,
+        "seconds": 30,
+        "publish_at": "2026-12-26T21:06:57Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_018.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "FyG0FEt0hXg",
+        "title": "Spot the Roblox Game Before the Answer #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Theme Park Tycoon 2",
+          "Brookhaven RP",
+          "Jailbreak"
+        ],
+        "words": 93,
+        "seconds": 42,
+        "publish_at": "2026-12-27T05:06:57Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_028.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51951580101"
   }
 ]
