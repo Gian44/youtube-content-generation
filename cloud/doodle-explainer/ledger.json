@@ -1745,5 +1745,40 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/51997047163"
+  },
+  {
+    "date": "2026-12-26",
+    "at": "2026-12-26T22:46:35Z",
+    "kind": "long",
+    "topic": "7 Foods That Fool Your Tongue and Nose",
+    "video_id": "PqEX-OslBeM",
+    "videos": [
+      {
+        "video_id": "PqEX-OslBeM",
+        "title": "7 Foods That Fool Your Tongue and Nose",
+        "question": "Common foods that fool your tongue and nose",
+        "category": "food and cooking science",
+        "words": 1810,
+        "scenes": 59,
+        "seconds": 692,
+        "publish_at": null,
+        "items": [
+          "White Wine Dyed Red",
+          "Sichuan Pepper's Electric Buzz",
+          "Toothpaste Versus Orange Juice",
+          "The Wasabi Stand-In",
+          "Tomato Juice at Altitude",
+          "Parmesan or Vomit",
+          "The Miracle Berry"
+        ]
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 14,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52020017790"
   }
 ]
