@@ -1780,5 +1780,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52020017790"
+  },
+  {
+    "date": "2026-12-27",
+    "at": "2026-12-27T16:25:57Z",
+    "kind": "short",
+    "topic": "Why Tea Leaves Pile Up in the Middle of Your Cup / Why Drinking Seawater Leaves You Thirstier",
+    "video_id": "tdtbkZomKQE",
+    "videos": [
+      {
+        "video_id": "tdtbkZomKQE",
+        "title": "Why Tea Leaves Pile Up in the Middle of Your Cup",
+        "question": "Why do tea leaves always pile up in the middle of the cup?",
+        "category": "weird laws of nature",
+        "words": 121,
+        "scenes": 7,
+        "seconds": 40,
+        "publish_at": null
+      },
+      {
+        "video_id": "XmbvtImFhOY",
+        "title": "Why Drinking Seawater Leaves You Thirstier",
+        "question": "What would happen if you drank seawater?",
+        "category": "the ocean and its extremes",
+        "words": 127,
+        "scenes": 8,
+        "seconds": 42,
+        "publish_at": "2026-12-28T00:25:57Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52137217177"
   }
 ]
