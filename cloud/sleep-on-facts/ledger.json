@@ -5576,5 +5576,22 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×3)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52100307805"
+  },
+  {
+    "date": "2026-12-27",
+    "kind": "marathon",
+    "topic": "Marathon: Terracotta Army, Maya Civilization, Petra",
+    "category": "history & ancient civilisations",
+    "video_id": "930yqDa7GsA",
+    "title": "6 Hours of History to Fall Asleep To | Terracotta Army, Maya Civilization & Petra",
+    "privacy": "public",
+    "publish_at": "2026-12-28T00:30:00Z",
+    "duration_seconds": 20028,
+    "segments": [
+      "lWkej2gQAfs",
+      "cP8zM8Xsnew",
+      "tXMUQ81A-7M"
+    ],
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52149658623"
   }
 ]
