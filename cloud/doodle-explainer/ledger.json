@@ -1816,5 +1816,40 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52137217177"
+  },
+  {
+    "date": "2026-12-28",
+    "at": "2026-12-28T17:44:21Z",
+    "kind": "long",
+    "topic": "The Body Parts and Royals Hiding in Your Measurements",
+    "video_id": "03w3dQyAbUM",
+    "videos": [
+      {
+        "video_id": "03w3dQyAbUM",
+        "title": "The Body Parts and Royals Hiding in Your Measurements",
+        "question": "Everyday measurements borrowed from human bodies and kings",
+        "category": "everyday things with surprising histories",
+        "words": 1702,
+        "scenes": 63,
+        "seconds": 687,
+        "publish_at": null,
+        "items": [
+          "The Queen's Longer Mile",
+          "The Horse-Measuring Hand",
+          "The Sailor's Arm-Span Fathom",
+          "The Pharaoh's Royal Cubit",
+          "The Thumb-Sized Inch",
+          "The Many Feet of Kings",
+          "The Armpit in Fahrenheit"
+        ]
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 16,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52350198189"
   }
 ]
