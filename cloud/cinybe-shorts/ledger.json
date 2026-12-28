@@ -3029,5 +3029,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52105865380"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "video",
+    "film": "The Wasp Woman",
+    "year": 1959,
+    "theme": "Public domain classics",
+    "topic": "The Wasp Woman (1959)",
+    "video_id": "ICyWJLGJsZM",
+    "title": "A Beauty Boss Tests Wasp Extract to Look Young Again, Then Her Staff Start Vanishing",
+    "privacy": "public",
+    "uploaded_at": "2026-12-28T15:38:21+00:00",
+    "duration_seconds": 661,
+    "words": 2486,
+    "acts": 12,
+    "transcript": "archive-asr",
+    "cues": 390,
+    "plot_reference": false,
+    "beats": 121,
+    "shots": 280,
+    "film_file": "archive.org/The_Wasp_Women/The_Wasp_Women.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "t6988f9CBZo",
+        "title": "Wasp Extract Makes a Boss Young Again, But Will It Last? #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-28T16:38:21Z",
+        "act_index": 7
+      },
+      {
+        "video_id": "LNT8clkUGaU",
+        "title": "Her Staff Start Vanishing as the Boss Gets Younger #Shorts",
+        "seconds": 25,
+        "publish_at": "2026-12-29T16:38:21Z",
+        "act_index": 10
+      },
+      {
+        "video_id": "ge0aeyvB18U",
+        "title": "Fired for Studying Wasps, He Holds the Secret to Staying Young #Shorts",
+        "seconds": 27,
+        "publish_at": "2026-12-30T16:38:21Z",
+        "act_index": 0
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 2,
+        "after": 1,
+        "rewritten": 1
+      },
+      "shorts": {
+        "before": 1,
+        "after": 0,
+        "rewritten": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52319239154"
   }
 ]
