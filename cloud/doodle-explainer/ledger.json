@@ -1851,5 +1851,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52350198189"
+  },
+  {
+    "date": "2026-12-28",
+    "at": "2026-12-28T20:14:08Z",
+    "kind": "short",
+    "topic": "Why Cold and Fear Give You Goosebumps / Why does a candle flame point up if gravity pulls down?",
+    "video_id": "EQU_HcIExro",
+    "videos": [
+      {
+        "video_id": "EQU_HcIExro",
+        "title": "Why Cold and Fear Give You Goosebumps",
+        "question": "Why do you get goosebumps when you're cold or scared?",
+        "category": "your body's weird habits (yawning, hiccups, goosebumps, sleep, senses)",
+        "words": 136,
+        "scenes": 7,
+        "seconds": 44,
+        "publish_at": null
+      },
+      {
+        "video_id": "FpVHA92bwZ0",
+        "title": "Why does a candle flame point up if gravity pulls down?",
+        "question": "Why does a candle flame point upward?",
+        "category": "weird laws of nature",
+        "words": 141,
+        "scenes": 8,
+        "seconds": 49,
+        "publish_at": "2026-12-29T04:14:08Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52376477596"
   }
 ]
