@@ -5593,5 +5593,89 @@
       "tXMUQ81A-7M"
     ],
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52149658623"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "Bioluminescence",
+    "category": "oceans & the deep sea",
+    "wiki_title": "Bioluminescence",
+    "video_id": "fTVHHHzN3T0",
+    "title": "How Bioluminescence Lets Living Things Make Light | 2-Hour Ocean Documentary for Sleep",
+    "privacy": "public",
+    "publish_at": "2026-12-29T01:30:00Z",
+    "duration_seconds": 6944,
+    "words": 19262,
+    "images": 116,
+    "image_sources": {
+      "commons": 116,
+      "nasa": 0,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "story",
+    "title_variant": 1,
+    "timeline": {
+      "slots": 348,
+      "thing_slots": 154,
+      "cue_slots": 92,
+      "things_shown": 40,
+      "distinct_photos": 242,
+      "lag_median": 2.6,
+      "footage_slots": 17,
+      "footage_clips": 6
+    },
+    "short": {
+      "video_id": "3AlHbN1U2LE",
+      "title": "Why Some Squid Glow on Their Bellies #Shorts",
+      "seconds": 51.2,
+      "publish_at": "2026-12-29T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "3AlHbN1U2LE",
+        "title": "Why Some Squid Glow on Their Bellies #Shorts",
+        "seconds": 51.2,
+        "publish_at": "2026-12-29T02:30:00Z"
+      },
+      {
+        "video_id": "_13jpvE2f4Q",
+        "title": "Robert Boyle Found That Glowing Needs Air #Shorts",
+        "seconds": 22.9,
+        "publish_at": "2026-12-29T10:30:00Z"
+      },
+      {
+        "video_id": "oaVVO5n8GdU",
+        "title": "Female Anglerfish Dangle a Glowing Bait #Shorts",
+        "seconds": 29.5,
+        "publish_at": "2026-12-29T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 32,
+      "after": 9,
+      "paragraphs": 275,
+      "rewritten": 21,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 4,
+        "empty_phrase": 2,
+        "metadiscourse": 2,
+        "question": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 92,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 181,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52304465102"
   }
 ]
