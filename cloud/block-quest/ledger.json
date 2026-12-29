@@ -3485,5 +3485,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52338979338"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "hPWdEsvtulE",
+    "stories": [
+      {
+        "video_id": "hPWdEsvtulE",
+        "title": "One Clue at a Time: Guess the Roblox Game #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Work at a Pizza Place",
+          "Royale High",
+          "Build A Boat For Treasure"
+        ],
+        "words": 97,
+        "seconds": 42,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_024.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "vIRQD1Al-Z0",
+        "title": "Roblox Pick One: Robot Aquarium Edition #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a potion: one, two, or three.",
+        "words": 72,
+        "seconds": 32,
+        "publish_at": "2026-12-29T23:05:01Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_009.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      },
+      {
+        "video_id": "69llRqM-eZg",
+        "title": "Roblox Would You Rather: Avatar Style Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather wear a giant banana suit that squeaks with every step, or wear a tiny crown that pops confetti every time you jump?",
+        "words": 106,
+        "seconds": 47,
+        "publish_at": "2026-12-30T07:05:01Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_026.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52547371613"
   }
 ]
