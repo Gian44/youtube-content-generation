@@ -5677,5 +5677,88 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52304465102"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "Coast Redwood",
+    "category": "nature & animals",
+    "wiki_title": "Sequoia sempervirens",
+    "video_id": "1VNIKrDEvd0",
+    "title": "How Coast Redwoods Drink Water From Fog | Fall Asleep to 2 Hours of Nature Facts",
+    "privacy": "public",
+    "publish_at": "2026-12-30T01:30:00Z",
+    "duration_seconds": 6950,
+    "words": 19385,
+    "images": 121,
+    "image_sources": {
+      "commons": 121,
+      "nasa": 0,
+      "pexels": 0,
+      "pixabay": 0
+    },
+    "story_format": "day",
+    "title_variant": 2,
+    "timeline": {
+      "slots": 348,
+      "thing_slots": 98,
+      "cue_slots": 94,
+      "things_shown": 27,
+      "distinct_photos": 212,
+      "lag_median": 3.57,
+      "footage_slots": 19,
+      "footage_clips": 9
+    },
+    "short": {
+      "video_id": "bO5DmPNMrIM",
+      "title": "Cut Coast Redwoods Sprout New Growth From Stumps #Shorts",
+      "seconds": 45.1,
+      "publish_at": "2026-12-30T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "bO5DmPNMrIM",
+        "title": "Cut Coast Redwoods Sprout New Growth From Stumps #Shorts",
+        "seconds": 45.1,
+        "publish_at": "2026-12-30T02:30:00Z"
+      },
+      {
+        "video_id": "KcBmxq6cvkQ",
+        "title": "How Coast Redwoods Drink Water From Passing Fog #Shorts",
+        "seconds": 40.5,
+        "publish_at": "2026-12-30T10:30:00Z"
+      },
+      {
+        "video_id": "he_QhDjaUvg",
+        "title": "How Coast Redwood Bark Shields Its Trunk From Fire #Shorts",
+        "seconds": 61.4,
+        "publish_at": "2026-12-30T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 22,
+      "after": 8,
+      "paragraphs": 274,
+      "rewritten": 14,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 6,
+        "weasel": 1,
+        "fragmentation": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 85,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 188,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×11,gemini-3.8-flash-lite-tts×6)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52524146405"
   }
 ]
