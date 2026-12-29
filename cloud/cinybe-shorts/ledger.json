@@ -3095,5 +3095,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52319239154"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "video",
+    "film": "A Bucket of Blood",
+    "year": 1959,
+    "theme": "Public domain classics",
+    "topic": "A Bucket of Blood (1959)",
+    "video_id": "byelfllhQbo",
+    "title": "Lonely Busboy Hides a Dead Cat in Clay, Becomes an Art Star, Then Needs Bigger Bodies",
+    "privacy": "public",
+    "uploaded_at": "2026-12-29T14:19:14+00:00",
+    "duration_seconds": 701,
+    "words": 2648,
+    "acts": 14,
+    "transcript": "archive-asr",
+    "cues": 455,
+    "plot_reference": true,
+    "beats": 120,
+    "shots": 298,
+    "film_file": "archive.org/ABucketofBlood/Bucket_1959.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "UiLcmhLhtMM",
+        "title": "He Kills a Cat by Accident and Turns It Into Art #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-29T15:19:14Z",
+        "act_index": 1
+      },
+      {
+        "video_id": "ZYEC8TsEEkI",
+        "title": "She Mocked His Art, Then Agreed to Pose for Him #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-30T15:19:14Z",
+        "act_index": 7
+      },
+      {
+        "video_id": "F8QJ6s3wt10",
+        "title": "Guests Praise His Statues Until a Real Finger Shows #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-31T15:19:14Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 4,
+        "after": 3,
+        "rewritten": 1
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52535877972"
   }
 ]
