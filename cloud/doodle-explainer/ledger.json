@@ -1887,5 +1887,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52376477596"
+  },
+  {
+    "date": "2026-12-29",
+    "at": "2026-12-29T17:28:34Z",
+    "kind": "short",
+    "topic": "Why the Moon never shows you its back / Why a Hotter Pan Can Keep Water Alive Longer",
+    "video_id": "Y50dyljNOzE",
+    "videos": [
+      {
+        "video_id": "Y50dyljNOzE",
+        "title": "Why the Moon never shows you its back",
+        "question": "Why do we only ever see one face of the Moon?",
+        "category": "space and planets in human terms",
+        "words": 137,
+        "scenes": 8,
+        "seconds": 50,
+        "publish_at": null
+      },
+      {
+        "video_id": "WZL8rKJN73Q",
+        "title": "Why a Hotter Pan Can Keep Water Alive Longer",
+        "question": "Why does a drop of water skitter across a hot pan instead of sizzling away?",
+        "category": "food and cooking science",
+        "words": 143,
+        "scenes": 8,
+        "seconds": 49,
+        "publish_at": "2026-12-30T01:28:34Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52574689033"
   }
 ]
