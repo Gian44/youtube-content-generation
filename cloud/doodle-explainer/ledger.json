@@ -1958,5 +1958,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52706775161"
+  },
+  {
+    "date": "2026-12-30",
+    "at": "2026-12-30T17:13:26Z",
+    "kind": "short",
+    "topic": "How Geckos Walk on Ceilings Without Glue / Why Manhole Covers Are Round (A Square Would Fall In)",
+    "video_id": "pskqtpIrKBo",
+    "videos": [
+      {
+        "video_id": "pskqtpIrKBo",
+        "title": "How Geckos Walk on Ceilings Without Glue",
+        "question": "How does a gecko stick to a ceiling without any glue or suction?",
+        "category": "animals that break the rules",
+        "words": 127,
+        "scenes": 7,
+        "seconds": 45,
+        "publish_at": null
+      },
+      {
+        "video_id": "IaJezpuJFTA",
+        "title": "Why Manhole Covers Are Round (A Square Would Fall In)",
+        "question": "Why are manhole covers round?",
+        "category": "everyday things with surprising histories",
+        "words": 134,
+        "scenes": 8,
+        "seconds": 46,
+        "publish_at": "2026-12-31T01:13:26Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52799622781"
   }
 ]
