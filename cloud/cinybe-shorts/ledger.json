@@ -3161,5 +3161,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52535877972"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "video",
+    "film": "He Walked by Night",
+    "year": 1948,
+    "theme": "Public domain classics",
+    "topic": "He Walked by Night (1948)",
+    "video_id": "gv7YO1050CU",
+    "title": "A Quiet Electronics Genius Shoots a Cop and Vanishes Into the Tunnels Beneath the City",
+    "privacy": "public",
+    "uploaded_at": "2026-12-30T13:38:53+00:00",
+    "duration_seconds": 842,
+    "words": 3052,
+    "acts": 14,
+    "transcript": "whisper",
+    "cues": 985,
+    "plot_reference": true,
+    "beats": 168,
+    "shots": 366,
+    "film_file": "archive.org/He_Walked_By_Night.avi/He_Walked_By_Night.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "At0DpGeCcz0",
+        "title": "A Simple ID Check Turns Deadly in Seconds #Shorts",
+        "seconds": 26,
+        "publish_at": "2026-12-30T14:38:53Z",
+        "act_index": 0
+      },
+      {
+        "video_id": "w0G4X8cuM1o",
+        "title": "The House Is Surrounded, but the Killer Still Gets In #Shorts",
+        "seconds": 24,
+        "publish_at": "2026-12-31T14:38:53Z",
+        "act_index": 8
+      },
+      {
+        "video_id": "cd-CznguxsA",
+        "title": "His Perfect Escape Route Fails Because of One Parked Wheel #Shorts",
+        "seconds": 22,
+        "publish_at": "2027-01-01T14:38:53Z",
+        "act_index": 13
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 3,
+        "after": 2,
+        "rewritten": 1
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52756777872"
   }
 ]
