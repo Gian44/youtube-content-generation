@@ -1923,5 +1923,40 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52574689033"
+  },
+  {
+    "date": "2026-12-30",
+    "at": "2026-12-30T07:55:08Z",
+    "kind": "long",
+    "topic": "7 Things Everyone Knows That Turned Out Wrong",
+    "video_id": "oZJUQbwNNXE",
+    "videos": [
+      {
+        "video_id": "oZJUQbwNNXE",
+        "title": "7 Things Everyone Knows That Turned Out Wrong",
+        "question": "Famous myths that lab tests and records finally busted",
+        "category": "myths and old beliefs",
+        "words": 1641,
+        "scenes": 61,
+        "seconds": 655,
+        "publish_at": null,
+        "items": [
+          "Knuckle Cracking and Arthritis",
+          "Einstein Failing Math",
+          "Shaving Makes Hair Thicker",
+          "Napoleon Was Short",
+          "Toilets Flush Backwards Down Under",
+          "The Sugar Rush",
+          "Lemmings Jumping Off Cliffs"
+        ]
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 16,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52706775161"
   }
 ]
