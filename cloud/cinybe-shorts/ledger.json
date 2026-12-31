@@ -3227,5 +3227,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52756777872"
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "video",
+    "film": "Bluebeard",
+    "year": 1944,
+    "theme": "Public domain classics",
+    "topic": "Bluebeard (1944)",
+    "video_id": "JJ10l1Q3nOI",
+    "title": "Police Use a Portrait to Trap a Strangely Gifted Killer, but the Sitting Goes Horribly Wrong",
+    "privacy": "public",
+    "uploaded_at": "2026-12-31T13:53:40+00:00",
+    "duration_seconds": 697,
+    "words": 2662,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 562,
+    "plot_reference": false,
+    "beats": 137,
+    "shots": 292,
+    "film_file": "archive.org/Bluebeard/Bluebeard.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "TGBtOBELpms",
+        "title": "She Poses for a Portrait to Trap the Man Who May Kill Her #Shorts",
+        "seconds": 21,
+        "publish_at": "2026-12-31T14:53:40Z",
+        "act_index": 9
+      },
+      {
+        "video_id": "U5vK3aXZN8M",
+        "title": "He Saved Her Life, Then She Shattered His Perfect Painting #Shorts",
+        "seconds": 25,
+        "publish_at": "2027-01-01T14:53:40Z",
+        "act_index": 11
+      },
+      {
+        "video_id": "PoO5VMFIgew",
+        "title": "A Singer Vanishes After a Puppet Show and the Maker Hires a New Girl #Shorts",
+        "seconds": 23,
+        "publish_at": "2027-01-02T14:53:40Z",
+        "act_index": 3
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 1,
+        "after": 1,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52973194078"
   }
 ]
