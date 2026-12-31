@@ -1994,5 +1994,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52799622781"
+  },
+  {
+    "date": "2026-12-31",
+    "at": "2026-12-31T17:26:09Z",
+    "kind": "short",
+    "topic": "Why the Leaning Tower of Pisa Hasn't Fallen / How a 2,000-Year-Old Bronze Gadget Predicted Eclipses",
+    "video_id": "pvRJnuvW9Dg",
+    "videos": [
+      {
+        "video_id": "pvRJnuvW9Dg",
+        "title": "Why the Leaning Tower of Pisa Hasn't Fallen",
+        "question": "Why hasn't the Leaning Tower of Pisa fallen over yet?",
+        "category": "engineering projects and inventions that almost happened",
+        "words": 140,
+        "scenes": 8,
+        "seconds": 53,
+        "publish_at": null
+      },
+      {
+        "video_id": "2UJ0VWmcnc0",
+        "title": "How a 2,000-Year-Old Bronze Gadget Predicted Eclipses",
+        "question": "How did a 2,000-year-old Greek bronze device predict eclipses?",
+        "category": "ancient people and how they actually lived",
+        "words": 118,
+        "scenes": 7,
+        "seconds": 48,
+        "publish_at": "2027-01-01T01:26:09Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53007909140"
   }
 ]
