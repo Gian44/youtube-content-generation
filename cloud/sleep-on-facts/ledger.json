@@ -5843,5 +5843,88 @@
     "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×4)",
     "cost_estimate_usd": 0.11,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52745445082"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Ancient Greece",
+    "category": "history & ancient civilisations",
+    "wiki_title": "Ancient Greece",
+    "video_id": "enXpC9RTdgI",
+    "title": "Ancient Greece: How Ancient Greeks Kept Time | 2 Hours of History to Fall Asleep To",
+    "privacy": "public",
+    "publish_at": "2027-01-01T01:30:00Z",
+    "duration_seconds": 6577,
+    "words": 18682,
+    "images": 150,
+    "image_sources": {
+      "commons": 82,
+      "nasa": 0,
+      "pexels": 68,
+      "pixabay": 0
+    },
+    "story_format": "journey",
+    "title_variant": 0,
+    "timeline": {
+      "slots": 329,
+      "thing_slots": 217,
+      "cue_slots": 67,
+      "things_shown": 55,
+      "distinct_photos": 237,
+      "lag_median": 2.82,
+      "footage_slots": 52,
+      "footage_clips": 21
+    },
+    "short": {
+      "video_id": "Vw7V2LU8lOI",
+      "title": "Why Ancient Greek Poetry Was Meant to Be Heard #Shorts",
+      "seconds": 18.2,
+      "publish_at": "2027-01-01T02:30:00Z"
+    },
+    "shorts": [
+      {
+        "video_id": "Vw7V2LU8lOI",
+        "title": "Why Ancient Greek Poetry Was Meant to Be Heard #Shorts",
+        "seconds": 18.2,
+        "publish_at": "2027-01-01T02:30:00Z"
+      },
+      {
+        "video_id": "Xgjg68Auh7g",
+        "title": "How Athenians Named Their Years After Magistrates #Shorts",
+        "seconds": 25.4,
+        "publish_at": "2027-01-01T10:30:00Z"
+      },
+      {
+        "video_id": "DLOXBJ8h2h4",
+        "title": "Goats and Sheep Grazed Hillsides No Plough Could Work #Shorts",
+        "seconds": 54.2,
+        "publish_at": "2027-01-01T18:30:00Z"
+      }
+    ],
+    "slop": {
+      "before": 32,
+      "after": 7,
+      "paragraphs": 240,
+      "rewritten": 22,
+      "rounds": 2,
+      "remaining": {
+        "kicker": 4,
+        "robotic_rhythm": 2,
+        "puffery": 1
+      }
+    },
+    "llm_calls": {
+      "claude": 88,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 237,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "voice": "gemini Charon (gemini-3.8-flash-tts×10,gemini-3.8-flash-lite-tts×3)",
+    "cost_estimate_usd": 0.11,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52964923318"
   }
 ]
