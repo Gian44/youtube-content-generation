@@ -3621,5 +3621,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52768541831"
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, would_you_rather, pick_one",
+    "video_id": "UcLr0rlzmxM",
+    "stories": [
+      {
+        "video_id": "UcLr0rlzmxM",
+        "title": "Name the Roblox Game From 3 Clues #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Brookhaven RP",
+          "Jailbreak",
+          "Theme Park Tycoon 2"
+        ],
+        "words": 94,
+        "seconds": 41,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_020.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "lX2rNV00mhM",
+        "title": "Roblox Would You Rather: Obby Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather get a double jump that only works while you dance, or get super speed that never lets you stand still?",
+        "words": 95,
+        "seconds": 43,
+        "publish_at": "2026-12-31T22:36:55Z",
+        "slop": null,
+        "gameplay": "ZqFgDAwthUM_021.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=ZqFgDAwthUM"
+      },
+      {
+        "video_id": "BDwT2kQ_W_4",
+        "title": "Roblox Pick One: Sunny Farm Surprise #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick an egg: one, two, or three.",
+        "words": 65,
+        "seconds": 29,
+        "publish_at": "2027-01-01T06:36:55Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_003.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52982411560"
   }
 ]
