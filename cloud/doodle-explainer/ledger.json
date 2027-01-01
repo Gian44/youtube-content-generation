@@ -2065,5 +2065,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53061431785"
+  },
+  {
+    "date": "2027-01-01",
+    "at": "2027-01-01T17:38:46Z",
+    "kind": "short",
+    "topic": "Where the 10% Brain Myth Came From / Why Your Teenage Years Stick in Your Head",
+    "video_id": "xEKArz-Q6eM",
+    "videos": [
+      {
+        "video_id": "xEKArz-Q6eM",
+        "title": "Where the 10% Brain Myth Came From",
+        "question": "Do we really only use 10% of our brain?",
+        "category": "myths and old beliefs that turned out true (or famously false)",
+        "words": 139,
+        "scenes": 8,
+        "seconds": 51,
+        "publish_at": null
+      },
+      {
+        "video_id": "bp3mLhppd0I",
+        "title": "Why Your Teenage Years Stick in Your Head",
+        "question": "Why do you remember your teenage years better than any other decade?",
+        "category": "psychology of everyday life",
+        "words": 130,
+        "scenes": 7,
+        "seconds": 45,
+        "publish_at": "2027-01-02T01:38:46Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53174430787"
   }
 ]
