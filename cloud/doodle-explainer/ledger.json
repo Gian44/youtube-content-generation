@@ -2030,5 +2030,40 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53007909140"
+  },
+  {
+    "date": "2027-01-01",
+    "at": "2027-01-01T00:22:27Z",
+    "kind": "long",
+    "topic": "7 Ancient Jobs That Sound Made Up But Were Real",
+    "video_id": "dVZqkLnc2VA",
+    "videos": [
+      {
+        "video_id": "dVZqkLnc2VA",
+        "title": "7 Ancient Jobs That Sound Made Up But Were Real",
+        "question": "Ancient Jobs That Sound Invented But Were Real",
+        "category": "ancient people and how they actually lived",
+        "words": 1694,
+        "scenes": 64,
+        "seconds": 654,
+        "publish_at": null,
+        "items": [
+          "The Sacred Chicken Keeper",
+          "The Name Whisperer",
+          "The Armpit Plucker",
+          "The Mummy's First Cutter",
+          "The Professional Crier",
+          "The Urine Laundryman",
+          "The Substitute King"
+        ]
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 16,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53061431785"
   }
 ]
