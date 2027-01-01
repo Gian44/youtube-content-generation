@@ -3689,5 +3689,73 @@
       "unanswered": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52982411560"
+  },
+  {
+    "date": "2027-01-01",
+    "kind": "shorts",
+    "topic": "3 shorts: guess_the_game, pick_one, would_you_rather",
+    "video_id": "U3IRcSUKr6w",
+    "stories": [
+      {
+        "video_id": "U3IRcSUKr6w",
+        "title": "Guess the Roblox Game Before the Timer #roblox #Shorts",
+        "format": "guess_the_game",
+        "category": "guess_the_game",
+        "persona": "",
+        "hook": "Guess the Roblox game.",
+        "games": [
+          "Epic Minigames",
+          "Dress to Impress",
+          "Grow a Garden"
+        ],
+        "words": 100,
+        "seconds": 42,
+        "publish_at": null,
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_006.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "QEEV6LM2jq0",
+        "title": "Roblox Pick One: Music Mountain Edition #roblox #Shorts",
+        "format": "pick_one",
+        "category": "pick_one",
+        "persona": "",
+        "hook": "Pick a portal: one, two, or three.",
+        "words": 65,
+        "seconds": 29,
+        "publish_at": "2027-01-01T23:03:15Z",
+        "slop": null,
+        "gameplay": "wQ7WgNBpufo_046.mp4",
+        "gameplay_credit": "Gameplay: OrbitalNCG + (CC BY) https://www.youtube.com/watch?v=wQ7WgNBpufo"
+      },
+      {
+        "video_id": "TsKxuYsJBKs",
+        "title": "Roblox Would You Rather: Robux Edition #roblox #Shorts",
+        "format": "would_you_rather",
+        "category": "would_you_rather",
+        "persona": "",
+        "hook": "Would you rather collect 1 Robux every time your avatar jumps, or collect 500 Robux every time you earn a badge?",
+        "words": 98,
+        "seconds": 45,
+        "publish_at": "2027-01-02T07:03:15Z",
+        "slop": null,
+        "gameplay": "oeT-HdpkHYM_024.mp4",
+        "gameplay_credit": "Gameplay: Dope Gameplays (CC BY) https://www.youtube.com/watch?v=oeT-HdpkHYM"
+      }
+    ],
+    "voice": "kokoro af_heart",
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "vision_calls": {
+      "codex": 0,
+      "claude": 0,
+      "openai": 0,
+      "unanswered": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53155183936"
   }
 ]
