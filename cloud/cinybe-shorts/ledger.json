@@ -3293,5 +3293,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/52973194078"
+  },
+  {
+    "date": "2027-01-01",
+    "kind": "video",
+    "film": "Please Murder Me!",
+    "year": 1956,
+    "theme": "Public domain classics",
+    "topic": "Please Murder Me! (1956)",
+    "video_id": "R4yYw9YFpFw",
+    "title": "Lawyer Frees His Lover From a Murder Charge, Then Learns She Played Him for a Fool",
+    "privacy": "public",
+    "uploaded_at": "2027-01-01T14:23:58+00:00",
+    "duration_seconds": 719,
+    "words": 2672,
+    "acts": 14,
+    "transcript": "archive-asr",
+    "cues": 616,
+    "plot_reference": true,
+    "beats": 162,
+    "shots": 322,
+    "film_file": "archive.org/Please_Murder_Me_movie/Please_Murder_Me.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "X9vfIC2w6GU",
+        "title": "He Wins Her Murder Trial, Then a Dead Man's Letter Arrives #Shorts",
+        "seconds": 20,
+        "publish_at": "2027-01-01T15:23:58Z",
+        "act_index": 8
+      },
+      {
+        "video_id": "bR-qj-AYPfM",
+        "title": "Lawyer Vows His Lover Will Murder Him So She Finally Pays #Shorts",
+        "seconds": 21,
+        "publish_at": "2027-01-02T15:23:58Z",
+        "act_index": 10
+      },
+      {
+        "video_id": "oaKitC11nBw",
+        "title": "He Dares a Killer to Shoot Him While the Tape Is Rolling #Shorts",
+        "seconds": 22,
+        "publish_at": "2027-01-03T15:23:58Z",
+        "act_index": 12
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 3,
+        "after": 2,
+        "rewritten": 1
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 4,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53148265706"
   }
 ]
