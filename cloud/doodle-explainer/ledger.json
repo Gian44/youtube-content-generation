@@ -2101,5 +2101,40 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53174430787"
+  },
+  {
+    "date": "2027-01-02",
+    "at": "2027-01-02T14:27:14Z",
+    "kind": "long",
+    "topic": "What Your Household Stuff Would Do in Orbit",
+    "video_id": "q2rTkE2eghU",
+    "videos": [
+      {
+        "video_id": "q2rTkE2eghU",
+        "title": "What Your Household Stuff Would Do in Orbit",
+        "question": "Ordinary household objects, and how they'd act in orbit",
+        "category": "space and planets in human terms",
+        "words": 1790,
+        "scenes": 63,
+        "seconds": 699,
+        "publish_at": null,
+        "items": [
+          "The Wet Washcloth",
+          "The Ballpoint Pen",
+          "The Can of Soda",
+          "The Salt Shaker",
+          "The Bathroom Scale",
+          "The Candle",
+          "The Wing Nut"
+        ]
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 14,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53310343865"
   }
 ]
