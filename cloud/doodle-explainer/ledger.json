@@ -2136,5 +2136,41 @@
       "gemini": 0
     },
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53310343865"
+  },
+  {
+    "date": "2027-01-02",
+    "at": "2027-01-02T16:30:00Z",
+    "kind": "short",
+    "topic": "Why Stars Twinkle But Planets Mostly Don't / Why Coffee Stains Dry as Rings",
+    "video_id": "DCjX6Zxjmkg",
+    "videos": [
+      {
+        "video_id": "DCjX6Zxjmkg",
+        "title": "Why Stars Twinkle But Planets Mostly Don't",
+        "question": "Why do stars twinkle but planets mostly don't?",
+        "category": "space and planets in human terms",
+        "words": 127,
+        "scenes": 8,
+        "seconds": 44,
+        "publish_at": null
+      },
+      {
+        "video_id": "Tx8lsJacmKM",
+        "title": "Why Coffee Stains Dry as Rings",
+        "question": "Why does coffee leave a ring-shaped stain instead of an even one?",
+        "category": "food and cooking science",
+        "words": 128,
+        "scenes": 8,
+        "seconds": 46,
+        "publish_at": "2027-01-03T00:30:00Z"
+      }
+    ],
+    "voice": "kokoro am_michael:0.5,am_puck:0.5",
+    "llm_calls": {
+      "claude": 10,
+      "openai": 0,
+      "gemini": 0
+    },
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53324730511"
   }
 ]
