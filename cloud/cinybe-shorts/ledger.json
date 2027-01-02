@@ -3359,5 +3359,71 @@
     "voice_tempo": 1.15,
     "film_sound": false,
     "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53148265706"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "video",
+    "film": "The Killer Shrews",
+    "year": 1959,
+    "theme": "Public domain classics",
+    "topic": "The Killer Shrews (1959)",
+    "video_id": "eRzt0nIfI6c",
+    "title": "A Boat Captain Delivers Supplies to a Quiet Island, Then Learns Why No One Goes Out After Dark",
+    "privacy": "public",
+    "uploaded_at": "2027-01-02T13:02:36+00:00",
+    "duration_seconds": 748,
+    "words": 2882,
+    "acts": 13,
+    "transcript": "archive-asr",
+    "cues": 509,
+    "plot_reference": true,
+    "beats": 128,
+    "shots": 311,
+    "film_file": "archive.org/The_Killer_Shrews_1959/The_Killer_Shrews.mp4",
+    "source": "archive",
+    "shorts": [
+      {
+        "video_id": "SZOGfiw183E",
+        "title": "She Pulls a Gun to Keep Him Inside, and She's Saving His Life #Shorts",
+        "seconds": 25,
+        "publish_at": "2027-01-02T14:02:36Z",
+        "act_index": 4
+      },
+      {
+        "video_id": "10bruQ7GDtI",
+        "title": "One Bite in the Cellar and He Has Only Moments to Live #Shorts",
+        "seconds": 23,
+        "publish_at": "2027-01-03T14:02:36Z",
+        "act_index": 6
+      },
+      {
+        "video_id": "yWEIr8oIc6I",
+        "title": "His Rival Locks the Gate and Leaves Him Outside With the Monsters #Shorts",
+        "seconds": 26,
+        "publish_at": "2027-01-04T14:02:36Z",
+        "act_index": 9
+      }
+    ],
+    "slop": {
+      "long_form": {
+        "before": 3,
+        "after": 3,
+        "rewritten": 0
+      },
+      "shorts": {
+        "before": 0,
+        "after": 0,
+        "rewritten": 0
+      }
+    },
+    "llm_calls": {
+      "claude": 3,
+      "openai": 0,
+      "gemini": 0
+    },
+    "voice": "pocket narrator.wav",
+    "voice_tempo": 1.15,
+    "film_sound": false,
+    "run_url": "https://github.com/Gian44/youtube-content-generation/actions/runs/53298504004"
   }
 ]
